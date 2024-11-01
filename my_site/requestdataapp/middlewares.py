@@ -30,19 +30,19 @@ class CountRequestsMiddleware:
         self.user_ip_and_time = {}
 
     def __call__(self, request: HttpRequest):
-        time_delay = 10
-
-        if not self.user_ip_and_time:
-            print("First time")
-
-        else:
-            if (round(time.time()) + 1) - self.user_ip_and_time['time'] < time_delay \
-            and self.user_ip_and_time['ip_address'] == request.META.get("REMOTE_ADDR"):
-
-                print("It took less than 10 seconds to request from your IP address")
-                return render(request, 'requestdataapp/enter_error.html')
-
-        self.user_ip_and_time = {"time": round(time.time()), "ip_address": request.META.get("REMOTE_ADDR")}
+        # time_delay = 10
+        #
+        # if not self.user_ip_and_time:
+        #     print("First time")
+        #
+        # else:
+        #     if (round(time.time()) + 1) - self.user_ip_and_time['time'] < time_delay \
+        #     and self.user_ip_and_time['ip_address'] == request.META.get("REMOTE_ADDR"):
+        #
+        #         print("It took less than 10 seconds to request from your IP address")
+        #         return render(request, 'requestdataapp/enter_error.html')
+        #
+        # self.user_ip_and_time = {"time": round(time.time()), "ip_address": request.META.get("REMOTE_ADDR")}
 
         self.requests_count += 1
         print("requests count", self.requests_count)

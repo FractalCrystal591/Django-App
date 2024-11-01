@@ -4,6 +4,8 @@ from django.contrib.auth.models import Group
 from django.http import HttpResponse, HttpRequest
 from django.shortcuts import render
 
+from .forms import UserBioForm, UploadFileForm
+
 
 def process_get_view(request: HttpRequest) -> HttpResponse:
 
@@ -21,7 +23,10 @@ def process_get_view(request: HttpRequest) -> HttpResponse:
 
 
 def user_form(request: HttpRequest) -> HttpResponse:
-    return render(request, 'requestdataapp/user-bio-form.html')
+    context = {
+        "form": UserBioForm(),
+    }
+    return render(request, 'requestdataapp/user-bio-form.html', context=context)
 
 
 def handle_file_upload(request: HttpRequest) -> HttpResponse:
@@ -29,18 +34,32 @@ def handle_file_upload(request: HttpRequest) -> HttpResponse:
     # Max size 1 MB
     max_size = 1 * 1024 * 1024
 
-    if request.method == "POST" and request.FILES.get("myfile"):
+    if request.method == "POST":
 
-        myfile = request.FILES["myfile"]
-        file_size = myfile.size
+        form = UploadFileForm(request.POST, request.FILES)
 
-        if file_size > max_size:
-            return render(request, 'requestdataapp/upload_error.html')
+        if form.is_valid():
 
-        fs = FileSystemStorage()
-        filename = fs.save(myfile.name, myfile)
+            # myfile = request.FILES["myfile"]
 
-        print("saved file", filename)
+            myfile = form.cleaned_data["file"]
 
-    return render(request, 'requestdataapp/file-upload.html')
+            file_size = myfile.size
+
+            if file_size > max_size:
+                return render(request, 'requestdataapp/upload_error.html')
+
+            fs = FileSystemStorage()
+            filename = fs.save(myfile.name, myfile)
+
+            print("saved file", filename)
+
+    else:
+        form = UploadFileForm()
+
+    context = {
+        "form": form
+    }
+
+    return render(request, 'requestdataapp/file-upload.html', context=context)
 

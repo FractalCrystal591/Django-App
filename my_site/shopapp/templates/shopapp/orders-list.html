@@ -41,4 +41,11 @@ Orders list
     <h1>No orders yet</h1>
 
     {% endif %}
+
+    <div>
+        <a href="{% url 'shopapp:order_create' %}">
+            Create a new order
+        </a>
+    </div>
+
 {% endblock %}
