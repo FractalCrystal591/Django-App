@@ -1,0 +1,374 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,400;0,700;1,400;1,700&display=swap" rel="stylesheet">
+        
+        <title>Смарт-экспресс - официальный сайт</title>
+       
+        <style>
+
+            * {
+                    font-family: 'Roboto', sans-serif;
+                }
+            
+            a {
+                color: black;
+                text-decoration: none;
+            }
+
+            a:hover {
+                text-decoration: underline;
+            }
+
+            html, body {
+                margin: 0;
+                padding: 0;
+                background-color: white;
+            }
+
+            header {
+                height: 100px;
+                padding: 0 40px;
+            }
+
+            header > div {
+                display: flex;
+                justify-content: space-between;
+                align-items: center;
+            }
+
+            .fixed-container {
+                max-width: 1000px;
+                height: 100%;
+                margin-left: auto;
+                margin-right: auto;
+            }
+
+            .fixed-container > div > a {
+                color: black;
+                margin: 25px;
+                text-decoration: none;
+                margin-left: auto;
+            }
+
+            .fixed-container > div > a:hover {
+                text-decoration: underline;
+            }
+
+            .fixed-container > div > div > a {
+                margin: 10px;
+                display: flex;
+                justify-content: space-between;
+            }
+
+            .fixed-container > div > span {
+                margin: 20px;
+            }
+            
+            section {
+                padding: 40px;
+            }
+
+            .first-block {
+                height: 300px;
+            }
+
+            .first-block > div {
+                text-decoration: none;
+                display: flex;
+                flex-direction: column;
+                justify-content: center;
+                align-items: flex-start;
+                background-image: url('img/man.png');
+                background-size: contain;
+                background-repeat: no-repeat;
+                background-position: right center;
+            }
+            
+            .services {
+                display: flex;
+                justify-content: space-between;
+                flex-wrap: wrap;
+                margin-bottom: 30px;
+            }
+
+            .services > div {
+                width: 200px;
+            }
+
+            .services img {
+                width: 150px;
+            }
+
+            .works {
+                display: flex;
+                justify-content: space-between;
+                margin-bottom: 30px;
+            }
+
+            .works > div {
+                width: 500px;
+            }
+
+            .works > div > div {
+                margin-top: 20px;
+            }
+
+            .works img {
+                width: 300px;
+            }
+
+            .works > img {
+                display: flex;
+                justify-content: space-between;
+                padding: 10px 30px;
+            }
+
+            .foot {
+                display: flex;
+                justify-content: space-between;
+                flex-wrap: wrap;
+            }
+
+            .foot > div {
+                width: 200px;
+            }
+
+            .logos {
+                    
+                    display: flex;
+                    flex-wrap: wrap;
+                    align-items: center; 
+                    justify-content: space-between;
+                    gap: 10px;
+                    padding: 10px auto;
+            }
+            
+            .logos > div {
+                display: flex;
+                justify-content: center;
+                align-items: center;
+                padding: 5px;
+            }
+
+            .logos > div img {
+                margin-top: 30px;
+                width: 20px;
+                height: auto;
+            }
+            
+            .price-info {
+                background-color: #3d52fe;
+                color: white;
+            }
+
+            .light-button {
+                border: 1px solid black;
+                background-color: transparent;
+            }
+
+            .dark-button {
+                background-color: #3d52fe;
+                border: 1px solid #3d52fe;
+                color: white;
+            }
+
+            button {
+                padding: 10px 30px;
+                cursor: pointer;
+                border-radius: 5px;
+            }
+
+            footer {
+                padding: 40px;
+            }
+
+            .popup-container {
+                background-color: #000000b3;
+                position: fixed;
+                width: 100%;
+                height: 100%;
+                display: none;
+                justify-content: center;
+                align-items: center;
+            }
+
+            .popup {
+                background-color: white;
+                width: 300px;
+                height: 300px;
+                padding: 30px;
+                border-radius: 5px;
+            }
+
+        </style>
+        
+        <script>
+            document.addEventListener("DOMContentLoaded", function(){
+                var container = document.querySelector('.popup-container');
+                var popupButtons = document.querySelectorAll('.open-popup');
+                for (let i = 0; i < popupButtons.length; i++) {
+                    popupButtons[i].addEventListener('click', function(){
+                        container.style.display = 'flex';
+                    })
+                };
+            });
+
+            container.addEventListener('click', function(event){
+                if(event.target == container) {
+                    container.style.display = 'none';
+                    }
+            });
+        </script>
+
+    </head>
+    <body>
+        <div class="popup-container">
+            <form class="popup">
+                <input type="text" placeholder="Введите ваше имя">
+                <input type="email" placeholder="Введите вашу почту">
+                <input type="submit" placeholder="Отправить">
+            </form>
+        </div>
+        <header>
+            <div class="fixed-container">
+                
+                <div>
+                    <a href="#">Услуги</a>
+                    <a href="#">Портфолио</a>
+                    <a href="#">Стоимость</a> 
+                </div>
+                
+                
+                <div>
+                    <span>+7 (499) 995-77-55</span>
+                    <button class="light-button open-popup">Заказать звонок</button>
+                </div>
+                
+            </div>
+        </header>
+        
+        <section class="first-block">
+            <div class="fixed-container">
+                <h1>Дмитрий Алексеев</h1>
+                <p>Frontend-разработчик и веб-верстальщик</p>
+                <button class="dark-button open-popup">Узнать больше</button>
+            </div>
+        </section>
+        
+        <section>
+            <div class="fixed-container">
+                <h2>Что я делаю</h2>
+                <div class="services">
+                    <div>
+                        <img src="img/1.png" alt="">
+                        Верстка-лэндинг страниц и сайтов любой сложности
+                    </div> 
+                    <div>
+                        <img src="img/2.png" alt="">
+                        Адаптивная вёрстка под все браузеры и устройства
+                    </div> 
+                    <div>
+                        <img src="img/3.png" alt="">
+                        Frontend-разработка и программирование
+                    </div>
+                    <div>
+                        <img src="img/4.png" alt="">
+                        Исправление и доработка существующей вёрстки
+                    </div> 
+                </div>
+                <button class="light-button open-popup">Узнать стоимость</button>
+            </div>
+        </section>
+        
+        <section>
+            <div class="fixed-container">
+            
+                <h2>Примеры работ</h2>
+
+                <div class="works">
+
+                    <div>
+                        <img src="img/e1.png" alt="">
+                        <div>Сайт психолога Веры Антоновой</div>
+                    </div>
+
+                    <div>
+                        <img src="img/e2.png" alt="">
+                        <div>Сайт магазина детской одежды</div> 
+                    </div>
+
+                    <div>
+                        <img src="img/e3.png" alt="">
+                        <div>Сайт магазина «Рыболов»</div>
+                    </div>
+                    
+                </div>
+
+                <button class="light-button open-popup">Заказать проект</button>
+
+            </div>
+        </section>
+        
+        <section class="price-info">
+            <div class="fixed-container">
+                <h1>Адаптивная вёрстка под все устройства и браузеры от 1000 р. всего за 4 часа.</h1>
+                <h6>* Срок и стоимость могут отличаться от заявленных и рассчитываются индивидуально, 
+                    в зависимости от сложности задач</h6>
+            </div>
+        </section>
+        
+        <footer>
+
+            <div class="fixed-container">
+                
+                <div class="foot">
+                    
+                    <div>
+                        <a href="#">Услуги</a>
+                        <a href="#">Портфолио</a>
+                        <a href="#">Стоимость</a>
+                    </div>
+
+                    <div>
+                        dmitry@alekseev.com
+                        <div>+7 (499) 995 77 55</div>
+                    </div>
+                    
+                    <div>
+                        <button class="light-button open-popup">Заказать звонок</button>
+                        <div class="logos">
+                            <div>
+                                <img src="img/fb.png" alt="">
+                            </div>
+
+                            <div>
+                                <img src="img/vk.png" alt="">
+                            </div>
+
+                            <div>
+                                <img src="img/you.png" alt="">
+                            </div>
+
+                            <div>
+                                <img src="img/telegram.png" alt="">
+                            </div>
+
+                            <div>
+                                <img src="img/inst.png" alt="">
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+
+            
+        </footer>
+
+    </body>
+
+</html>
