@@ -1,0 +1,30 @@
+{% extends 'shopapp/base.html' %}
+
+{% block title %}
+
+    Create product
+
+{% endblock %}
+
+{% block body %}
+
+    <form method="post">
+
+        {% csrf_token %}
+
+        {{ form.as_p }}
+
+        <button type="submit">
+            create
+        </button>
+
+    </form>
+
+
+    <div>
+
+        <a href="{% url 'shopapp:products_list' %}">Back to products list</a>
+
+    </div>
+
+{% endblock %}
