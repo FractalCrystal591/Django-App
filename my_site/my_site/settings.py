@@ -39,7 +39,8 @@ INSTALLED_APPS = [
     "django.contrib.staticfiles",
 
     "shopapp.apps.ShopappConfig",
-    "requestdataapp.apps.RequestdataappConfig"
+    "requestdataapp.apps.RequestdataappConfig",
+    "myauth.apps.MyauthConfig"
 ]
 
 MIDDLEWARE = [
@@ -50,6 +51,7 @@ MIDDLEWARE = [
     "django.contrib.auth.middleware.AuthenticationMiddleware",
     "django.contrib.messages.middleware.MessageMiddleware",
     "django.middleware.clickjacking.XFrameOptionsMiddleware",
+
     "requestdataapp.middlewares.set_useragent_as_request_middleware",
     "requestdataapp.middlewares.CountRequestsMiddleware",
 ]
@@ -126,3 +128,5 @@ STATIC_URL = "static/"
 # https://docs.djangoproject.com/en/5.1/ref/settings/#default-auto-field
 
 DEFAULT_AUTO_FIELD = "django.db.models.BigAutoField"
+
+LOGIN_REDIRECT_URL = "/admin/"
