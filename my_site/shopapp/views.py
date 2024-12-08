@@ -1,5 +1,6 @@
 from timeit import default_timer
 
+from django.contrib.auth.mixins import LoginRequiredMixin, PermissionRequiredMixin
 from django.contrib.auth.models import Group
 from django.urls import reverse_lazy
 from django.http import HttpResponse, HttpRequest, HttpResponseRedirect
@@ -61,7 +62,7 @@ class ProductListView(ListView):
 
 class ProductCreateView(CreateView):
     model = Product
-    fields = "name", "price", "description", "discount"
+    fields = "name", "price", "description", "discount", "created_by"
     success_url = reverse_lazy("shopapp:products_list")
 
 
@@ -88,7 +89,7 @@ class ProductDeleteView(DeleteView):
         return HttpResponseRedirect(success_url)
 
 
-class OrdersListView(ListView):
+class OrdersListView(LoginRequiredMixin, ListView):
     queryset = (
         Order.objects.
         select_related("user").
@@ -96,7 +97,9 @@ class OrdersListView(ListView):
     )
 
 
-class OrderDetailView(DetailView):
+class OrderDetailView(PermissionRequiredMixin, DetailView):
+    permission_required = "view_order"
+
     queryset = (
         Order.objects.
         select_related("user").
@@ -104,13 +107,17 @@ class OrderDetailView(DetailView):
     )
 
 
-class OrderCreateView(CreateView):
+class OrderCreateView(PermissionRequiredMixin, CreateView):
+    permission_required = "view_order"
+
     model = Order
     fields = "__all__"
     success_url = reverse_lazy("shopapp:orders_list")
 
 
-class OrderUpdateView(UpdateView):
+class OrderUpdateView(PermissionRequiredMixin, UpdateView):
+    permission_required = "view_order"
+
     model = Order
     fields = "__all__"
     template_name_suffix = "_update_form"

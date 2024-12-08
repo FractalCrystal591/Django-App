@@ -15,6 +15,8 @@ class Product(models.Model):
     created_at = models.DateTimeField(auto_now_add=True)
     archived = models.BooleanField(default=False)
 
+    created_by = models.ForeignKey(User, on_delete=models.PROTECT, default=None)
+
     # @property
     # def short_description(self) -> str:
     #     if len(self.description) < 40:

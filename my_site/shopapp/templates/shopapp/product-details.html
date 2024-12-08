@@ -11,24 +11,60 @@
     <h1>Product <strong>{{ product.name }}</strong></h1>
 
     <div>
-
+        <div>Created by: {{ product.created_by }}</div>
         <div>Description: {{ product.description }}</div>
         <div>Price: {{ product.price }}$</div>
         <div>Discount: {{ product.discount }}%</div>
         <div>Archived: {{ product.archived }}</div>
+        <div>Asgd: {{ user.username }}</div>
 
     </div>
 
-    <div>
-        <a href="{% url 'shopapp:product_update' pk=product.pk %}">Update product</a>
-    </div>
+    {% if perms.Shopapp.Can_change_product %}
 
-    <div>
-        <a href="{% url 'shopapp:product_delete' pk=product.pk %}">Archive product</a>
-    </div>
+        <div>
+            <a href="{% url 'shopapp:product_update' pk=product.pk %}">Update product</a>
+        </div>
 
-    <div>
-        <a href="{% url 'shopapp:products_list' %}">Back to products list</a>
-    </div>
+        {% if perms.Shopapp.Can_delete_product %}
+
+            <div>
+                <a href="{% url 'shopapp:product_delete' pk=product.pk %}">Archive product</a>
+            </div>
+
+        {% endif %}
+
+    {% elif product.created_by == user %}
+
+        <div>
+            <a href="{% url 'shopapp:product_update' pk=product.pk %}">Update product</a>
+        </div>
+
+        {% if perms.Shopapp.Can_delete_product %}
+
+            <div>
+                <a href="{% url 'shopapp:product_delete' pk=product.pk %}">Archive product</a>
+            </div>
+
+        {% elif product.created_by == user %}
+
+            <div>
+                <a href="{% url 'shopapp:product_delete' pk=product.pk %}">Archive product</a>
+            </div>
+
+        {% else %}
+            You have no permission to delete the product
+
+        {% endif %}
+    {% else %}
+            You have no permission to change the product
+
+    {% endif %}
+
+        <div>
+            <a href="{% url 'shopapp:products_list' %}">Back to products list</a>
+        </div>
+
+
 
 {% endblock %}
