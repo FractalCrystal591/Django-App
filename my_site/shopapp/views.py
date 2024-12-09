@@ -60,13 +60,19 @@ class ProductListView(ListView):
     queryset = Product.objects.filter(archived=False)
 
 
-class ProductCreateView(CreateView):
+class ProductCreateView(PermissionRequiredMixin, LoginRequiredMixin, CreateView):
+    permission_required = "shopapp.create_product"
     model = Product
     fields = "name", "price", "description", "discount", "created_by"
     success_url = reverse_lazy("shopapp:products_list")
 
+    def form_valid(self, form):
+        form.instance.created_by = self.request.user
+        return super().form_valid(form)
 
-class ProductUpdateView(UpdateView):
+
+class ProductUpdateView(PermissionRequiredMixin, UpdateView):
+    permission_required = "shopapp.change_product"
     model = Product
     fields = "name", "price", "description", "discount"
     template_name_suffix = "_update_form"
@@ -78,7 +84,8 @@ class ProductUpdateView(UpdateView):
         )
 
 
-class ProductDeleteView(DeleteView):
+class ProductDeleteView(PermissionRequiredMixin, DeleteView):
+    permission_required = "shopapp.delete_product"
     model = Product
     success_url = reverse_lazy("shopapp:products_list")
 
@@ -108,7 +115,7 @@ class OrderDetailView(PermissionRequiredMixin, DetailView):
 
 
 class OrderCreateView(PermissionRequiredMixin, CreateView):
-    permission_required = "view_order"
+    permission_required = "create_order"
 
     model = Order
     fields = "__all__"
@@ -116,7 +123,7 @@ class OrderCreateView(PermissionRequiredMixin, CreateView):
 
 
 class OrderUpdateView(PermissionRequiredMixin, UpdateView):
-    permission_required = "view_order"
+    permission_required = "update_order"
 
     model = Order
     fields = "__all__"
