@@ -3,7 +3,7 @@ from timeit import default_timer
 from django.contrib.auth.mixins import LoginRequiredMixin, PermissionRequiredMixin
 from django.contrib.auth.models import Group
 from django.urls import reverse_lazy
-from django.http import HttpResponse, HttpRequest, HttpResponseRedirect
+from django.http import HttpResponse, HttpRequest, HttpResponseRedirect, JsonResponse
 from django.shortcuts import render, redirect, reverse, get_object_or_404
 from django.views.generic import (TemplateView, ListView, DetailView, CreateView,
                                   UpdateView, DeleteView)
@@ -104,7 +104,7 @@ class OrdersListView(LoginRequiredMixin, ListView):
     )
 
 
-class OrderDetailView(PermissionRequiredMixin, DetailView):
+class OrderDetailsView(PermissionRequiredMixin, DetailView):
     permission_required = "view_order"
 
     queryset = (
@@ -112,6 +112,23 @@ class OrderDetailView(PermissionRequiredMixin, DetailView):
         select_related("user").
         prefetch_related("products")
     )
+
+    def get(self, request: HttpRequest, *args, **kwargs) -> JsonResponse:
+        order = self.get_object()
+
+        order_data = {
+            "order_id": order.pk,
+            "delivery_address": order.delivery_address,
+            "promocode": order.promocode,
+            "created_at": order.created_at,
+            "user": str(order.user),
+            "products": [product for product in order.products.all()]
+        }
+
+        return JsonResponse({"Order": order_data})
+
+    def get_context_data(self, **kwargs):
+        return {}
 
 
 class OrderCreateView(PermissionRequiredMixin, CreateView):
@@ -140,3 +157,20 @@ class OrderUpdateView(PermissionRequiredMixin, UpdateView):
 class OrderDeleteView(DeleteView):
     model = Order
     success_url = reverse_lazy("shopapp:orders_list")
+
+
+class ProductDataExportView(View):
+    def get(self, request: HttpRequest) -> JsonResponse:
+        products = Product.objects.order_by("pk").all()
+
+        products_data = [
+                {
+                    "pk": product.pk,
+                    "name": product.name,
+                    "price": product.price,
+                    "archived": product.archived,
+                }
+                for product in products
+        ]
+
+        return JsonResponse({"products": products_data})

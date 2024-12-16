@@ -4,8 +4,10 @@ from django.contrib.auth.forms import UserCreationForm
 from django.contrib.auth.views import LogoutView
 from django.contrib.auth import authenticate, login, logout
 from django.views.generic import TemplateView, CreateView
-from django.http import HttpResponse, HttpRequest
+from django.views import View
+from django.http import HttpResponse, HttpRequest, JsonResponse
 from django.urls import reverse_lazy
+
 from .models import Profile
 
 
@@ -89,3 +91,8 @@ def get_session_view(request: HttpRequest) -> HttpResponse:
     value = request.session.get("foobar", "default value")
 
     return HttpResponse(f"Session value: {value!r}")
+
+
+class FooBarView(View):
+    def get(self, request: HttpRequest) -> JsonResponse:
+        return JsonResponse({"foo": "bar", "spam": "eggs"})

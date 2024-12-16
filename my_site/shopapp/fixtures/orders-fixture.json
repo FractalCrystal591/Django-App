@@ -1,0 +1,41 @@
+[
+  {
+    "model": "shopapp.order",
+    "pk": 1,
+    "fields": {
+      "delivery_address": "ul carl the great 146 London",
+      "promocode": "SALE39",
+      "created_at": "2024-12-16T04:10:36.961Z",
+      "user": 3,
+      "products": [
+        3
+      ]
+    }
+  },
+  {
+    "model": "shopapp.order",
+    "pk": 2,
+    "fields": {
+      "delivery_address": "ul Tolstova 39 Omsk",
+      "promocode": "SALE011",
+      "created_at": "2024-12-16T04:12:18.325Z",
+      "user": 2,
+      "products": [
+        4
+      ]
+    }
+  },
+  {
+    "model": "shopapp.order",
+    "pk": 3,
+    "fields": {
+      "delivery_address": "ul Lermontova 51 St.Petersburg",
+      "promocode": "promocode15sale",
+      "created_at": "2024-12-16T04:13:32.138Z",
+      "user": 1,
+      "products": [
+        2
+      ]
+    }
+  }
+]

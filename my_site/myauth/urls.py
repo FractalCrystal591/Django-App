@@ -11,6 +11,7 @@ from .views import (
     MyLogoutView,
     AboutMeView,
     RegisterView,
+    FooBarView
 )
 
 app_name = "myauth"
@@ -34,4 +35,6 @@ urlpatterns = [
 
     path("session/get/", get_session_view, name="session-get"),
     path("session/set/", set_session_view, name="session-set"),
+
+    path("foo-bar/", FooBarView.as_view(), name="foo-bar")
 ]
