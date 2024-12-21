@@ -10,7 +10,7 @@ from django.views.generic import (TemplateView, ListView, DetailView, CreateView
 from django.views import View
 
 from .forms import ProductForm, OrderForm, GroupForm
-from .models import Product, Order
+from .models import Product, Order, ProductImage
 
 
 class ShopIndexView(View):
@@ -49,7 +49,8 @@ class GroupsListView(View):
 
 class ProductDetailsView(DetailView):
     template_name = 'shopapp/product-details.html'
-    model = Product
+    # model = Product
+    queryset = Product.objects.prefetch_related("images")
     context_object_name = 'product'
 
 
@@ -63,8 +64,9 @@ class ProductListView(ListView):
 class ProductCreateView(PermissionRequiredMixin, LoginRequiredMixin, CreateView):
     permission_required = "shopapp.create_product"
     model = Product
-    fields = "name", "price", "description", "discount", "created_by"
+    # fields = "name", "price", "description", "discount", "created_by", "preview"
     success_url = reverse_lazy("shopapp:products_list")
+    form_class = ProductForm
 
     def form_valid(self, form):
         form.instance.created_by = self.request.user
@@ -74,14 +76,28 @@ class ProductCreateView(PermissionRequiredMixin, LoginRequiredMixin, CreateView)
 class ProductUpdateView(PermissionRequiredMixin, UpdateView):
     permission_required = "shopapp.change_product"
     model = Product
-    fields = "name", "price", "description", "discount"
+    # fields = "name", "price", "description", "discount", "preview"
     template_name_suffix = "_update_form"
+    form_class = ProductForm
 
     def get_success_url(self):
         return reverse(
             "shopapp:product_details",
             kwargs={"pk": self.object.pk}
         )
+
+    def form_valid(self, form):
+        response = super().form_valid(form)
+
+        images = form.files.getlist("images")
+
+        for image in images:
+            ProductImage.objects.create(
+                product=self.object,
+                image=image,
+            )
+
+        return response
 
 
 class ProductDeleteView(PermissionRequiredMixin, DeleteView):

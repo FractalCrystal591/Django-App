@@ -3,7 +3,7 @@ from django.contrib.auth.decorators import login_required
 from django.contrib.auth.forms import UserCreationForm
 from django.contrib.auth.views import LogoutView
 from django.contrib.auth import authenticate, login, logout
-from django.views.generic import TemplateView, CreateView
+from django.views.generic import TemplateView, CreateView, ListView
 from django.views import View
 from django.http import HttpResponse, HttpRequest, JsonResponse
 from django.urls import reverse_lazy
@@ -13,6 +13,12 @@ from .models import Profile
 
 class AboutMeView(TemplateView):
     template_name = "myauth/about-me.html"
+
+
+class UsersList(ListView):
+    template_name = "myauth/users-list.html"
+    context_object_name = "profiles"
+    queryset = Profile.objects.all()
 
 
 class RegisterView(CreateView):

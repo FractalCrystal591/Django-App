@@ -1,22 +1,27 @@
 from django.contrib.auth.models import Group
-from django.forms import ModelForm
+from django import forms
 
 from .models import Product, Order
 
 
-class GroupForm(ModelForm):
+class GroupForm(forms.ModelForm):
     class Meta:
         model = Group
         fields = ["name"]
 
 
-class ProductForm(ModelForm):
+class ProductForm(forms.ModelForm):
     class Meta:
         model = Product
-        fields = "name", "price", "description", "discount"
+        fields = ["name", "price", "description", "discount", "created_by", "preview"]
+
+    images = forms.ImageField(
+        widget=forms.ClearableFileInput(attrs={"multiple": ""}),
+        required=False
+    )
 
 
-class OrderForm(ModelForm):
+class OrderForm(forms.ModelForm):
     class Meta:
         model = Order
         fields = "__all__"

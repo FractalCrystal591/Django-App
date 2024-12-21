@@ -3,11 +3,15 @@ from django.http import HttpRequest
 from django.db.models import QuerySet
 
 from .admin_mixins import ExportAnCSVMixin
-from .models import Product, Order
+from .models import Product, Order, ProductImage
 
 
 class OrderInline(admin.TabularInline):
     model = Product.orders.through
+
+
+class ImageInline(admin.StackedInline):
+    model = ProductImage
 
 
 @admin.action(description="Archive products")
@@ -29,6 +33,7 @@ class ProductAdmin(admin.ModelAdmin, ExportAnCSVMixin):
     ]
     inlines = [
         OrderInline,
+        ImageInline
     ]
 
     list_display = "pk", "name", "short_description", "price", "discount", "archived"
@@ -43,6 +48,9 @@ class ProductAdmin(admin.ModelAdmin, ExportAnCSVMixin):
         ("Price options", {
             "fields": ("price", "discount"),
             "classes": ("wide", "collapse",),
+        }),
+        ("Images", {
+            "fields": ("preview", ),
         }),
         ("Extra options", {
             "fields": ("archived",),

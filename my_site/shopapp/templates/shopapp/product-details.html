@@ -17,6 +17,30 @@
         <div>Discount: {{ product.discount }}%</div>
         <div>Archived: {{ product.archived }}</div>
 
+        {% if product.preview %}
+            <img src="{{ product.preview.url }}" alt="{{ product.preview.name }}">
+        {% endif %}
+
+        <h1>Images:</h1>
+
+        <div>
+
+            {% for img in product.images.all %}
+
+                <div>
+                    <img src="{{ img.image.url }}" alt="{{ img.image.name }}">
+                    <br>
+                    <div>{{ img.description }}</div>
+                    <br>
+                </div>
+
+            {% empty %}
+                <div>No images uploaded yet</div>
+
+            {% endfor %}
+
+        </div>
+
     </div>
 
     {% if perms.Shopapp.Can_change_product %}
