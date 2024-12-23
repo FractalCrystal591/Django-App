@@ -1,10 +1,10 @@
 
 from django import forms
 
-from .models import User
+from .models import Profile
 
 
 class UserForm(forms.ModelForm):
     class Meta:
-        model = User
+        model = Profile
         fields = ["user", "bio", "agreement_accepted", "avatar"]

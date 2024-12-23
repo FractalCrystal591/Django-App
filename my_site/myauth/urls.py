@@ -12,6 +12,8 @@ from .views import (
     AboutMeView,
     RegisterView,
     UsersList,
+    UsersDetail,
+    UsersUpdate,
     FooBarView
 )
 
@@ -32,6 +34,8 @@ urlpatterns = [
     path("about-me/", AboutMeView.as_view(), name="about-me"),
 
     path("users-list/", UsersList.as_view(), name="users-list"),
+    path("users-detail/<int:pk>/", UsersDetail.as_view(), name="users-detail"),
+    path("users-update/<int:pk>/", UsersUpdate.as_view(), name="users-update"),
 
     path("cookie/get/", get_cookie_view, name="cookie-get"),
     path("cookie/set/", set_cookie_view, name="cookie-set"),

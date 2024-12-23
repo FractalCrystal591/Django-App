@@ -10,6 +10,12 @@
 
     {% if user.is_authenticated %}
         <p>Details</p>
+
+        {% if user.profile.avatar %}
+            <p>Avatar: <img src="{{ user.profile.avatar.url }}"></p>
+        {% else %}
+            <p>Avatar: No avatar yet</p>
+        {% endif %}
         <p>Name: {{ user.username }}</p>
         <p>Firstname: {{ user.first_name }}</p>
         <p>Lastname: {{ user.last_name }}</p>
@@ -21,5 +27,11 @@
         <h2>User is anonymous</h2>
 
     {% endif %}
+
+    <div>
+        <a href="{% url 'myauth:users-list' %}">
+                        Back to users list
+        </a>
+    </div>
 
 {% endblock %}

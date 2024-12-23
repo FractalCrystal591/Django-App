@@ -5,17 +5,34 @@
 {% endblock %}
 
 {% block body %}
-    <h1>Users</h1>
+    <h1>Users:</h1>
     {% if profiles %}
 
         <div>
 
-            {% for user in profiles %}
+            {% for info in profiles %}
+            <br>
 
-                <div>User: {{ user.user_id }}</div>
-                <div>Bio: {{ user.bio }}</div>
-                <div>Agreement: {{ user.agreement_accepted }}</div>
+                <div>
+                    <a href="{% url 'myauth:users-detail' pk=info.pk %}">
 
+                        {% if info.avatar %}
+
+                            <p>Avatar : <img src="{{ info.avatar.url }}"></p>
+
+                        {% else %}
+
+                            <p>Avatar: No avatar yet</p>
+
+                        {% endif %}
+
+                        <div>User #{{ info.pk }}: {{ info.user }}</div>
+
+                    </a>
+                </div>
+
+
+            <br>
             {% endfor %}
 
         </div>

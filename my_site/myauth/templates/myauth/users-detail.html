@@ -1,0 +1,53 @@
+{% extends 'myauth/base.html' %}
+
+{% block title %}
+    User #{{ object.pk }} details
+{% endblock %}
+
+{% block body %}
+
+        <p>Details</p>
+
+            {% if object.avatar %}
+
+                <p>Avatar: <img src="{{ object.avatar.url }}"></p>
+
+            {% else %}
+
+                <p>Avatar: No avatar yet</p>
+
+            {% endif %}
+
+            <p>Name: {{ object.user }}</p>
+
+            <p>Bio: {{ object.bio }}</p>
+
+            <p>Agreement accepted: {{ object.agreement_accepted }}</p>
+
+            {% if user.id == object.user_id %}
+
+                <div>
+                    <a href="{% url 'myauth:users-update' pk=object.pk %}">
+                        Update your profile
+                    </a>
+                </div>
+
+            {% elif user.is_superuser %}
+
+                <div>
+
+                    <p>Admin</p>
+
+                    <a href="{% url 'myauth:users-update' pk=object.pk %}">
+                        Update your profile
+                    </a>
+                </div>
+
+            {% endif %}
+            <br>
+            <div>
+                <a href="{% url 'myauth:users-list' %}">
+                                Back to users list
+                </a>
+            </div>
+{% endblock %}

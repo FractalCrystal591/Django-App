@@ -3,12 +3,13 @@ from django.contrib.auth.decorators import login_required
 from django.contrib.auth.forms import UserCreationForm
 from django.contrib.auth.views import LogoutView
 from django.contrib.auth import authenticate, login, logout
-from django.views.generic import TemplateView, CreateView, ListView
+from django.views.generic import TemplateView, CreateView, ListView, UpdateView, DetailView
 from django.views import View
 from django.http import HttpResponse, HttpRequest, JsonResponse
 from django.urls import reverse_lazy
 
 from .models import Profile
+from .forms import UserForm
 
 
 class AboutMeView(TemplateView):
@@ -19,6 +20,23 @@ class UsersList(ListView):
     template_name = "myauth/users-list.html"
     context_object_name = "profiles"
     queryset = Profile.objects.all()
+
+
+class UsersDetail(DetailView):
+    template_name = "myauth/users-detail.html"
+    queryset = Profile.objects.all()
+
+
+class UsersUpdate(UpdateView):
+    template_name = "myauth/about-me_update_form.html"
+    model = Profile
+    form_class = UserForm
+
+    def get_success_url(self):
+        return reverse(
+            "myauth:users-detail",
+            kwargs={"pk": self.object.pk}
+        )
 
 
 class RegisterView(CreateView):

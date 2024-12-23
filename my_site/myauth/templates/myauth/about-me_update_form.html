@@ -1,0 +1,31 @@
+{% extends 'myauth/base.html' %}
+
+{% block title %}
+    Update your profile
+{% endblock %}
+
+{% block body %}
+
+    <form method="post" enctype="multipart/form-data">
+
+        {% csrf_token %}
+
+        {{ form.as_p }}
+
+        <button type="submit">
+            update
+        </button>
+
+    </form>
+
+    <br>
+
+    <div>
+
+        <a href="{% url 'myauth:users-detail' pk=object.pk %}">
+            Back to user details
+        </a>
+
+    </div>
+
+{% endblock %}

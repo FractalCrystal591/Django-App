@@ -3,7 +3,7 @@ from django.contrib.auth.models import User
 from django.db import models
 
 
-def avatar_directory_path(instance: "User", filename: str) -> str:
+def avatar_directory_path(instance: "Profile", filename: str) -> str:
     return "users/user_{pk}/avatar/{filename}".format(
         pk=instance.pk,
         filename=filename
