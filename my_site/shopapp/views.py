@@ -23,7 +23,8 @@ class ShopIndexView(View):
 
         context = {
             "time_running": default_timer,
-            "products": products
+            "products": products,
+            "items": 9,
         }
 
         return render(request, 'shopapp/shop-index.html', context=context)

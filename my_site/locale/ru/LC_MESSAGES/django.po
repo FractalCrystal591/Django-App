@@ -1,0 +1,196 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) YEAR THE PACKAGE'S COPYRIGHT HOLDER
+# This file is distributed under the same license as the PACKAGE package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: PACKAGE VERSION\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2024-12-25 16:42+0000\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"Language: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=4; plural=(n%10==1 && n%100!=11 ? 0 : n%10>=2 && "
+"n%10<=4 && (n%100<12 || n%100>14) ? 1 : n%10==0 || (n%10>=5 && n%10<=9) || "
+"(n%100>=11 && n%100<=14)? 2 : 3);\n"
+
+#: my_site/settings.py:134
+msgid "English"
+msgstr ""
+
+#: my_site/settings.py:135
+msgid "Russian"
+msgstr "Русский"
+
+#: myauth/views.py:17
+msgid "Welcome hello world!"
+msgstr "Привет мир!"
+
+#: myauth/views.py:24
+#, python-brace-format
+msgid "one product"
+msgid_plural "{count} products"
+msgstr[0] "{count} товар"
+msgstr[1] "{count} товара"
+msgstr[2] "{count} товаров"
+msgstr[3] ""
+
+#: shopapp/templates/shopapp/product-details.html:7
+#: shopapp/templates/shopapp/product-details.html:13
+msgid "Product"
+msgstr "Товар"
+
+#: shopapp/templates/shopapp/product-details.html:17
+msgid "Created by"
+msgstr "Создано"
+
+#: shopapp/templates/shopapp/product-details.html:18
+msgid "Description"
+msgstr "Описание"
+
+#: shopapp/templates/shopapp/product-details.html:19
+#: shopapp/templates/shopapp/products_list.html:38
+msgid "Price"
+msgstr "Цена"
+
+#: shopapp/templates/shopapp/product-details.html:20
+#: shopapp/templates/shopapp/products_list.html:42
+msgid "Discount"
+msgstr "Скидка"
+
+#: shopapp/templates/shopapp/product-details.html:21
+msgid "Archived"
+msgstr "Архивирован"
+
+#: shopapp/templates/shopapp/product-details.html:27
+msgid "Images"
+msgstr "Изображения"
+
+#: shopapp/templates/shopapp/product-details.html:41
+msgid "No images uploaded yet"
+msgstr "Пока нет изображений"
+
+#: shopapp/templates/shopapp/product-details.html:53
+#: shopapp/templates/shopapp/product-details.html:69
+msgid "Update product"
+msgstr "Обновить товар"
+
+#: shopapp/templates/shopapp/product-details.html:60
+#: shopapp/templates/shopapp/product-details.html:76
+#: shopapp/templates/shopapp/product-details.html:83
+msgid "Archive product"
+msgstr "Архивировать товар"
+
+#: shopapp/templates/shopapp/product-details.html:88
+msgid "You have no permission to delete the product"
+msgstr "У вас нету разрешения для удаления товара"
+
+#: shopapp/templates/shopapp/product-details.html:94
+msgid "You have no permission to change the product"
+msgstr "У вас нету разрешения для изменения товара"
+
+#: shopapp/templates/shopapp/product-details.html:100
+msgid "Back to products list"
+msgstr "Вернутся к списку товаров"
+
+#: shopapp/templates/shopapp/products_list.html:6
+msgid "Products list"
+msgstr "Список товаров"
+
+#: shopapp/templates/shopapp/products_list.html:10
+msgid "Products"
+msgstr "Товары"
+
+#: shopapp/templates/shopapp/products_list.html:16
+#, python-format
+msgid ""
+"\n"
+"            There is only one product\n"
+"\n"
+"            "
+msgid_plural ""
+"\n"
+"\n"
+"            There are %(products_count)s products.\n"
+"\n"
+"        "
+msgstr[0] ""
+"\n"
+"\n"
+"            Доступен %(products_count)s товар.\n"
+"\n"
+"        "
+msgstr[1] ""
+"\n"
+"\n"
+"            Доступно %(products_count)s товара.\n"
+"\n"
+"        "
+msgstr[2] ""
+"\n"
+"\n"
+"            Доступно %(products_count)s товаров.\n"
+"\n"
+"        "
+
+#: shopapp/templates/shopapp/products_list.html:35
+msgctxt "product name"
+msgid "Name"
+msgstr "Название"
+
+#: shopapp/templates/shopapp/products_list.html:40
+msgid "no discount"
+msgstr "нет скидки"
+
+#: shopapp/templates/shopapp/products_list.html:57
+msgid "Create a new one"
+msgstr "Создать новый"
+
+#: shopapp/templates/shopapp/products_list.html:63
+msgid "No products yet"
+msgstr "Пока нет товаров"
+
+#: shopapp/templates/shopapp/products_list.html:69
+#, python-format
+msgid ""
+"\n"
+"                    <h1>No products yet</h1>\n"
+"                    <div>\n"
+"                        <a href=\"%(create_product_url)s\">\n"
+"                            Create a new one\n"
+"                        </a>\n"
+"                    </div>\n"
+"            "
+msgstr ""
+"\n"
+"                <h1>Пока нет товаров</h1>\n"
+"                <div>\n"
+"                    <a href=\"%(create_product_url)s\">\n"
+"                        Создать новый\n"
+"                    </a>\n"
+"                </div>\n"
+"        "
+
+#, python-format
+#~ msgid ""
+#~ "\n"
+#~ "        <div>Created by: %(product.created_by)s</div>\n"
+#~ "        <div>Description: %(product.description)s</div>\n"
+#~ "        <div>Price: %(product.price)s$</div>\n"
+#~ "        <div>Discount: %(product.discount)s%%</div>\n"
+#~ "        <div>Archived: %(product.archived)s</div>\n"
+#~ "        "
+#~ msgstr ""
+#~ "\n"
+#~ "        <div>Создано: %(product.created_by)s</div>\n"
+#~ "        <div>Описание: %(product.description)s</div>\n"
+#~ "        <div>Цена: %(product.price)s$</div>\n"
+#~ "        <div>Скидка: %(product.discount)s%%</div>\n"
+#~ "        <div>Архивировано: %(product.archived)s</div>\n"
+#~ "        "

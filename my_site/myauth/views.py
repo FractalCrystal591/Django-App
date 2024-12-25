@@ -7,9 +7,31 @@ from django.views.generic import TemplateView, CreateView, ListView, UpdateView,
 from django.views import View
 from django.http import HttpResponse, HttpRequest, JsonResponse
 from django.urls import reverse_lazy
+from django.utils.translation import gettext_lazy as _, ngettext
 
 from .models import Profile
 from .forms import UserForm
+
+
+class HelloView(View):
+    welcome_message = _("Welcome hello world!")
+
+    def get(self, request: HttpRequest) -> HttpResponse:
+        items_str = request.GET.get("items") or 0
+        items = int(items_str)
+
+        product_line = ngettext(
+            "one product",
+            "{count} products",
+            items,
+        )
+
+        product_line = product_line.format(count=items)
+
+        return HttpResponse(
+            f"<h1>{self.welcome_message}</h1>"
+            f"\n<h2>{product_line}</h2>"
+        )
 
 
 class AboutMeView(TemplateView):

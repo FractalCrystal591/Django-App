@@ -1,32 +1,45 @@
 {% extends 'shopapp/base.html' %}
 
+{% load i18n %}
+
 {% block title %}
-    Products list
+    {% translate 'Products list' %}
 {% endblock%}
 
 {% block body %}
-    <h1>Products</h1>
+    <h1>{% translate 'Products' %}</h1>
 
     {% if products %}
+
+    <div>
+
+        {% blocktranslate count products_count=789 %}
+            There is only one product
+
+            {% plural %}
+
+            There are {{ products_count }} products.
+
+        {% endblocktranslate %}
+
+    </div>
+
     <div>
 
         {% for product in products %}
+
             <div>
                 <p>Created by: {{ product.created_by }}</p>
 
                 <p><a href="{% url 'shopapp:product_details' pk=product.pk %}">
-                    Name: {{ product.name }}</a></p>
-                <p>Price: {{ product.price }}$</p>
+                    {% translate 'Name' context 'product name' %}: {{ product.name }}</a>
+                </p>
 
-                {% if product.discount == 0 %}
+                <p>{% translate 'Price' %}: {{ product.price }}$</p>
 
-                <p>Discount: {{ 'No discount' }}</p>
+                {% translate 'no discount' as no_discount %}
 
-                {% else %}
-
-                <p>Discount: {{ product.discount }}%</p>
-
-                {% endif %}
+                <p>{% translate 'Discount' %}: {% firstof product.discount no discount %}%</p>
 
                 {% if product.preview %}
 
@@ -38,17 +51,30 @@
         {% endfor %}
 
     </div>
-    {% else %}
-    <h1>No products</h1>
 
-    {% endif %}
-
-    {% if perms.Can_add_product %}
-        <div>
-            <a href="{% url 'shopapp:product_create' %}">
-                Create a new product
+    <div>
+            <a href="{{ create_product_url }}">
+                {% translate 'Create a new one' %}
             </a>
-        </div>
-    {% endif %}
+    </div>
 
+    {% else %}
+
+    <h1>{% translate 'No products yet' %}</h1>
+
+        {% if perms.Can_add_product %}
+
+            {% url 'shopapp:product_create' as create_product_url %}
+
+            {% blocktranslate %}
+                    <h1>No products yet</h1>
+                    <div>
+                        <a href="{{ create_product_url }}">
+                            Create a new one
+                        </a>
+                    </div>
+            {% endblocktranslate %}
+
+        {% endif %}
+    {% endif %}
 {% endblock %}
