@@ -1,5 +1,10 @@
-from django.urls import path
+
+from django.urls import path, include
+
+from rest_framework.routers import DefaultRouter
+
 from .views import (
+    ProductViewSet,
     ProductDataExportView,
     ProductDeleteView,
     ProductUpdateView,
@@ -8,6 +13,7 @@ from .views import (
     ProductDetailsView,
     ShopIndexView,
     GroupsListView,
+    OrderViewSet,
     OrdersListView,
     OrderDetailsView,
     OrderDeleteView,
@@ -16,10 +22,17 @@ from .views import (
 
 app_name = 'shopapp'
 
+routers = DefaultRouter()
+
+routers.register("products", ProductViewSet)
+routers.register("orders", OrderViewSet)
+
 urlpatterns = [
     path('', ShopIndexView.as_view(), name='index'),
 
     path('groups/', GroupsListView.as_view(), name='groups_list'),
+
+    path('api/', include(routers.urls)),
 
     path('products/', ProductListView.as_view(), name='products_list'),
     path('products/export', ProductDataExportView.as_view(), name='products_export'),
