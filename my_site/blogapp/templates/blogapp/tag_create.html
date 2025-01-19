@@ -1,0 +1,33 @@
+{% extends 'blogapp/base.html' %}
+
+{% block title %}
+Tag create
+{% endblock %}
+
+{% block body %}
+
+<h1>Create tag</h1>
+
+<div>
+
+    <form method="post">
+
+        {% csrf_token %}
+
+        {{ form.as_p }}
+
+        <button type="submit">
+            Create
+        </button>
+
+    </form>
+
+</div>
+
+<div>
+    <a href="{% url 'blogapp:tags_list' %}">
+        Back to tags list
+    </a>
+</div>
+
+{% endblock %}

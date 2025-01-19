@@ -1,4 +1,3 @@
-
 """
 В этом модуле лежат различные наборы представлений.
 
@@ -29,7 +28,6 @@ from .serializors import ProductSerializer, OrderSerializer
 
 @extend_schema(description="Product views CRUD")
 class ProductViewSet(ModelViewSet):
-
     """
     Набор представлений для действий над Product,
     Полный CRUD сущностей товара
@@ -203,6 +201,7 @@ class OrdersListView(LoginRequiredMixin, ListView):
         Order.objects.
         select_related("user").
         prefetch_related("products")
+        .all()
     )
 
 
@@ -215,22 +214,22 @@ class OrderDetailsView(PermissionRequiredMixin, DetailView):
         prefetch_related("products")
     )
 
-    def get(self, request: HttpRequest, *args, **kwargs) -> JsonResponse:
-        order = self.get_object()
-
-        order_data = {
-            "order_id": order.pk,
-            "delivery_address": order.delivery_address,
-            "promocode": order.promocode,
-            "created_at": order.created_at,
-            "user": str(order.user),
-            "products": [product for product in order.products.all()]
-        }
-
-        return JsonResponse({"Order": order_data})
-
-    def get_context_data(self, **kwargs):
-        return {}
+    # def get(self, request: HttpRequest, *args, **kwargs) -> JsonResponse:
+    #     order = self.get_object()
+    #
+    #     order_data = {
+    #         "order_id": order.pk,
+    #         "delivery_address": order.delivery_address,
+    #         "promocode": order.promocode,
+    #         "created_at": order.created_at,
+    #         "user": str(order.user),
+    #         "products": [product for product in order.products.all()]
+    #     }
+    #
+    #     return JsonResponse({"Order": order_data})
+    #
+    # def get_context_data(self, **kwargs):
+    #     return {}
 
 
 class OrderCreateView(PermissionRequiredMixin, CreateView):
@@ -266,13 +265,13 @@ class ProductDataExportView(View):
         products = Product.objects.order_by("pk").all()
 
         products_data = [
-                {
-                    "pk": product.pk,
-                    "name": product.name,
-                    "price": product.price,
-                    "archived": product.archived,
-                }
-                for product in products
+            {
+                "pk": product.pk,
+                "name": product.name,
+                "price": product.price,
+                "archived": product.archived,
+            }
+            for product in products
         ]
 
         return JsonResponse({"products": products_data})

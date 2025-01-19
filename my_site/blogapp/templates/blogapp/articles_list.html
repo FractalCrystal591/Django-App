@@ -1,0 +1,40 @@
+{% extends 'blogapp/base.html' %}
+
+{% block title %}
+Articles List
+{% endblock %}
+
+{% block body %}
+
+{% if not articles %}
+Not articles yet
+
+{% else %}
+
+{% for article in articles %}
+
+<p>{{ article.title }}</p>
+
+<p>{{ article.content }}</p>
+
+<p>{{ article.pub_date }}</p>
+
+<p>{{ article.author }}</p>
+
+<p>{{ article.category }}</p>
+
+<p>{{ article.tag }}</p>
+
+<br>
+
+{% endfor %}
+
+{% endif %}
+
+<div>
+    <a href="{% url 'blogapp:article_create' %}">
+        Create article
+    </a>
+</div>
+
+{% endblock %}

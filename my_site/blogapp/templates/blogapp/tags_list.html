@@ -1,0 +1,32 @@
+{% extends 'blogapp/base.html' %}
+
+{% block title %}
+Tags list
+{% endblock %}
+
+{% block body %}
+
+{% if not tags %}
+No tags yet
+
+{% else %}
+<div>
+
+    {% for tag in tags %}
+
+    <p>Name: {{ tag.name }}</p>
+
+    <br>
+    {% endfor %}
+
+</div>
+
+{% endif %}
+
+<div>
+    <a href="{% url 'blogapp:tag_create' %}">
+        Create tag
+    </a>
+</div>
+
+{% endblock %}
