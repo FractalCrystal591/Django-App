@@ -1,0 +1,23 @@
+2025-01-22 07:18:13,200 [INFO] django.utils.autoreload: Watching for file changes with StatReloader
+2025-01-22 07:18:43,132 [WARNING] django.request: Not Found: /
+2025-01-22 07:18:54,970 [WARNING] django.request: Not Found: /__debug__/
+2025-01-22 07:20:07,090 [WARNING] django.request: Not Found: /__debug/
+2025-01-22 07:20:13,646 [WARNING] django.request: Not Found: /__debug__/
+2025-01-22 07:20:26,248 [WARNING] django.request: Not Found: /__debug__/history_sidebar/
+2025-01-22 07:33:29,714 [INFO] django.utils.autoreload: /home/zeus/PycharmProjects/python_django/my_site/my_site/settings.py changed, reloading.
+2025-01-22 07:33:30,623 [INFO] django.utils.autoreload: Watching for file changes with StatReloader
+2025-01-22 07:33:31,487 [WARNING] django.request: Not Found: /favicon.ico
+2025-01-22 07:35:14,390 [WARNING] django.request: Not Found: /favicon.ico
+2025-01-22 07:36:51,327 [WARNING] django.request: Not Found: /favicon.ico
+2025-01-22 07:36:53,522 [WARNING] django.request: Not Found: /favicon.ico
+2025-01-22 07:37:00,541 [WARNING] django.request: Not Found: /favicon.ico
+2025-01-22 07:37:32,380 [INFO] shopapp.views: rendering shop index
+2025-01-22 07:37:32,492 [WARNING] django.request: Not Found: /favicon.ico
+2025-01-22 07:37:42,213 [WARNING] django.request: Not Found: /en/
+2025-01-22 07:37:42,321 [WARNING] django.request: Not Found: /favicon.ico
+2025-01-22 07:39:23,351 [INFO] django.utils.autoreload: /home/zeus/PycharmProjects/python_django/my_site/my_site/settings.py changed, reloading.
+2025-01-22 07:39:23,692 [INFO] django.utils.autoreload: Watching for file changes with StatReloader
+2025-01-22 07:39:25,926 [INFO] shopapp.views: rendering shop index
+2025-01-22 14:15:59,872 [INFO] django.utils.autoreload: Watching for file changes with StatReloader
+2025-01-22 14:16:06,019 [WARNING] django.request: Not Found: /
+2025-01-22 14:16:06,318 [WARNING] django.request: Not Found: /favicon.ico
