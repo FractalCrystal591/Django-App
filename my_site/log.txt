@@ -21,3 +21,42 @@
 2025-01-22 14:15:59,872 [INFO] django.utils.autoreload: Watching for file changes with StatReloader
 2025-01-22 14:16:06,019 [WARNING] django.request: Not Found: /
 2025-01-22 14:16:06,318 [WARNING] django.request: Not Found: /favicon.ico
+2025-02-05 06:29:13,808 [INFO] django.utils.autoreload: Watching for file changes with StatReloader
+2025-02-05 06:29:31,595 [WARNING] django.request: Not Found: /
+2025-02-05 06:32:55,194 [INFO] django.utils.autoreload: /home/zeus/PycharmProjects/python_django/my_site/shopapp/views.py changed, reloading.
+2025-02-05 06:32:55,640 [INFO] django.utils.autoreload: Watching for file changes with StatReloader
+2025-02-05 06:33:59,764 [INFO] django.utils.autoreload: /home/zeus/PycharmProjects/python_django/my_site/shopapp/views.py changed, reloading.
+2025-02-05 06:34:00,055 [INFO] django.utils.autoreload: Watching for file changes with StatReloader
+2025-02-05 06:34:01,010 [ERROR] django.request: Internal Server Error: /ru/shop/products/export
+Traceback (most recent call last):
+  File "/home/zeus/.local/lib/python3.10/site-packages/django/core/handlers/exception.py", line 55, in inner
+    response = get_response(request)
+  File "/home/zeus/.local/lib/python3.10/site-packages/django/core/handlers/base.py", line 197, in _get_response
+    response = wrapped_callback(request, *callback_args, **callback_kwargs)
+  File "/home/zeus/.local/lib/python3.10/site-packages/django/views/generic/base.py", line 104, in view
+    return self.dispatch(request, *args, **kwargs)
+  File "/home/zeus/.local/lib/python3.10/site-packages/django/views/generic/base.py", line 143, in dispatch
+    return handler(request, *args, **kwargs)
+  File "/home/zeus/PycharmProjects/python_django/my_site/shopapp/views.py", line 285, in get
+    name = elem["haem"]
+KeyError: 'haem'
+2025-02-05 06:47:36,473 [INFO] django.utils.autoreload: /home/zeus/PycharmProjects/python_django/my_site/my_site/settings.py changed, reloading.
+2025-02-05 06:47:37,401 [INFO] django.utils.autoreload: Watching for file changes with StatReloader
+2025-02-05 06:47:59,260 [WARNING] django.request: Not Found: /favicon.ico
+2025-02-05 06:48:03,397 [ERROR] django.request: Internal Server Error: /ru/shop/products/export
+Traceback (most recent call last):
+  File "/home/zeus/.local/lib/python3.10/site-packages/django/core/handlers/exception.py", line 55, in inner
+    response = get_response(request)
+  File "/home/zeus/.local/lib/python3.10/site-packages/django/core/handlers/base.py", line 197, in _get_response
+    response = wrapped_callback(request, *callback_args, **callback_kwargs)
+  File "/home/zeus/.local/lib/python3.10/site-packages/sentry_sdk/integrations/django/views.py", line 94, in sentry_wrapped_callback
+    return callback(request, *args, **kwargs)
+  File "/home/zeus/.local/lib/python3.10/site-packages/django/views/generic/base.py", line 104, in view
+    return self.dispatch(request, *args, **kwargs)
+  File "/home/zeus/.local/lib/python3.10/site-packages/django/views/generic/base.py", line 143, in dispatch
+    return handler(request, *args, **kwargs)
+  File "/home/zeus/PycharmProjects/python_django/my_site/shopapp/views.py", line 285, in get
+    name = elem["haem"]
+KeyError: 'haem'
+2025-02-05 06:49:49,740 [INFO] django.utils.autoreload: /home/zeus/PycharmProjects/python_django/my_site/shopapp/views.py changed, reloading.
+2025-02-05 06:49:50,540 [INFO] django.utils.autoreload: Watching for file changes with StatReloader

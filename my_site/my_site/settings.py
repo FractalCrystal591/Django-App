@@ -14,6 +14,24 @@ from pathlib import Path
 
 from django.urls import reverse_lazy
 
+import sentry_sdk
+
+sentry_sdk.init(
+    dsn="https://d085a8c39591cd6098f048902524ac73@o4507612304572416.ingest.de.sentry.io/4508765242064976",
+    # Add data like request headers and IP for users,
+    # see https://docs.sentry.io/platforms/python/data-management/data-collected/ for more info
+    # send_default_pii=True,
+    # Set traces_sample_rate to 1.0 to capture 100%
+    # of transactions for tracing.
+    traces_sample_rate=1.0,
+    # _experiments={
+    #     # Set continuous_profiling_auto_start to True
+    #     # to automatically start the profiler on when
+    #     # possible.
+    #     "continuous_profiling_auto_start": True,
+    # },
+)
+
 from django.utils.translation import gettext_lazy as _
 
 # Build paths inside the project like this: BASE_DIR / 'subdir'.
@@ -28,8 +46,18 @@ SECRET_KEY = "django-insecure-)=6=inlt0-ao)5k^h$6yjdgu4zgg@k($whdkgva*v6tvfw)k)0
 # SECURITY WARNING: don't run with debug turned on in production!
 DEBUG = True
 
-ALLOWED_HOSTS = []
-INTERNAL_IPS = ["127.0.0.1", ]
+ALLOWED_HOSTS = ["0.0.0.0", "127.0.0.1"]
+INTERNAL_IPS = ["127.0.0.1",]
+
+if DEBUG:
+    import socket
+    hostname, _, ips = socket.gethostbyname_ex(socket.gethostname())
+
+    INTERNAL_IPS.append("10.0.2.2")
+
+    INTERNAL_IPS.extend(
+        [ip[: ip.rfind(".")] + ".1" for ip in ips]
+    )
 
 # Application definition
 
@@ -138,10 +166,10 @@ LOCALE_PATHS = [
     BASE_DIR / "locale"
 ]
 
-LANGUAGES = [
-    ("en", _("English")),
-    ("ru", _("Russian")),
-]
+# LANGUAGES = [
+#     ("en", _("English")),
+#     ("ru", _("Russian")),
+# ]
 
 # Static files (CSS, JavaScript, Images)
 # https://docs.djangoproject.com/en/5.1/howto/static-files/

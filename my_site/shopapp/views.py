@@ -281,4 +281,9 @@ class ProductDataExportView(View):
             for product in products
         ]
 
+        # elem = products_data[0]
+        # name = elem["name"]
+        #
+        # print("name", name)
+
         return JsonResponse({"products": products_data})
