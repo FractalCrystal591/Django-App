@@ -14,23 +14,23 @@ from pathlib import Path
 
 from django.urls import reverse_lazy
 
-import sentry_sdk
-
-sentry_sdk.init(
-    dsn="https://d085a8c39591cd6098f048902524ac73@o4507612304572416.ingest.de.sentry.io/4508765242064976",
-    # Add data like request headers and IP for users,
-    # see https://docs.sentry.io/platforms/python/data-management/data-collected/ for more info
-    # send_default_pii=True,
-    # Set traces_sample_rate to 1.0 to capture 100%
-    # of transactions for tracing.
-    traces_sample_rate=1.0,
-    # _experiments={
-    #     # Set continuous_profiling_auto_start to True
-    #     # to automatically start the profiler on when
-    #     # possible.
-    #     "continuous_profiling_auto_start": True,
-    # },
-)
+# import sentry_sdk
+#
+# sentry_sdk.init(
+#     dsn="https://d085a8c39591cd6098f048902524ac73@o4507612304572416.ingest.de.sentry.io/4508765242064976",
+#     # Add data like request headers and IP for users,
+#     # see https://docs.sentry.io/platforms/python/data-management/data-collected/ for more info
+#     # send_default_pii=True,
+#     # Set traces_sample_rate to 1.0 to capture 100%
+#     # of transactions for tracing.
+#     traces_sample_rate=1.0,
+#     # _experiments={
+#     #     # Set continuous_profiling_auto_start to True
+#     #     # to automatically start the profiler on when
+#     #     # possible.
+#     #     "continuous_profiling_auto_start": True,
+#     # },
+# )
 
 from django.utils.translation import gettext_lazy as _
 

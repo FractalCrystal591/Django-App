@@ -2,6 +2,7 @@ from django.urls import path
 
 from .views import (
     ArticlesListView,
+    ArticlesDetailsView,
     ArticleCreateView,
     AuthorListView,
     AuthorCreateView,
@@ -9,6 +10,7 @@ from .views import (
     CategoryCreateView,
     TagListView,
     TagCreateView,
+    LatestArticlesView,
 )
 
 app_name = "blogapp"
@@ -16,7 +18,9 @@ app_name = "blogapp"
 urlpatterns = [
 
     path("articles/", ArticlesListView.as_view(), name="articles_list"),
+    path("articles/<int:pk>/", ArticlesDetailsView.as_view(), name="article_details"),
     path("articles/create/", ArticleCreateView.as_view(), name="article_create"),
+    path("articles/latest/feed/", LatestArticlesView(), name="articles_feed"),
 
     path("authors/", AuthorListView.as_view(), name="authors_list"),
     path("authors/create/", AuthorCreateView.as_view(), name="author_create"),

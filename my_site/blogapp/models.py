@@ -1,3 +1,5 @@
+
+from django.urls import reverse
 from django.db import models
 
 
@@ -24,10 +26,13 @@ class Tag(models.Model):
 
 
 class Article(models.Model):
-    title = models.CharField(max_length=200)
-    content = models.TextField()
-    pub_date = models.DateTimeField(auto_now_add=True)
+    title = models.CharField(max_length=100)
+    content = models.TextField(null=True, blank=True)
+    pub_date = models.DateTimeField(null=True, blank=True)
 
     author = models.ForeignKey(Author, on_delete=models.CASCADE)
     category = models.ForeignKey(Category, on_delete=models.CASCADE)
     tag = models.ManyToManyField(Tag)
+
+    def get_absolute_url(self):
+        return reverse("blogapp:article_details", kwargs={"pk": self.pk})

@@ -7,27 +7,27 @@ Articles List
 {% block body %}
 
 {% if not articles %}
-Not articles yet
+No articles yet
 
 {% else %}
 
-{% for article in articles %}
+    <h1>Articles</h1>
 
-<p>{{ article.title }}</p>
+    {% for article in articles %}
 
-<p>{{ article.content }}</p>
+        <div>
 
-<p>{{ article.pub_date }}</p>
+            <p>
+                <a href="{% url 'blogapp:article_details' pk=article.pk %}">{{ article.title }}</a>
+            </p>
 
-<p>{{ article.author }}</p>
+            <p>
+               Published: {{ article.pub_date }}
+            </p>
 
-<p>{{ article.category }}</p>
+        </div>
 
-<p>{{ article.tag }}</p>
-
-<br>
-
-{% endfor %}
+    {% endfor %}
 
 {% endif %}
 
