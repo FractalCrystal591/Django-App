@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="utf-8"?>
+<django-objects version="1.0">
+    <object model="shopapp.product" pk="4">
+        <field name="name" type="CharField">Table</field>
+        <field name="description" type="TextField">A comfortable table
+            With discount!
+        </field>
+        <field name="price" type="DecimalField">2599.00</field>
+        <field name="discount" type="SmallIntegerField">20</field>
+        <field name="created_at" type="DateTimeField">2024-12-15T04:41:37.732595+00:00</field>
+        <field name="archived" type="BooleanField">False</field>
+        <field name="preview" type="FileField"></field>
+        <field name="created_by" rel="ManyToOneRel" to="auth.user">1</field>
+    </object>
+    <object model="shopapp.product" pk="5">
+        <field name="name" type="CharField">Headphones</field>
+        <field name="description" type="TextField">A new headphones
+            (This is not a table)
+        </field>
+        <field name="price" type="DecimalField">199.00</field>
+        <field name="discount" type="SmallIntegerField">15</field>
+        <field name="created_at" type="DateTimeField">2024-12-31T08:22:20.448356+00:00</field>
+        <field name="archived" type="BooleanField">False</field>
+        <field name="preview" type="FileField"></field>
+        <field name="created_by" rel="ManyToOneRel" to="auth.user">1</field>
+    </object>
+    <object model="shopapp.product" pk="6">
+        <field name="name" type="CharField">Smartphone</field>
+        <field name="description" type="TextField">A new Smartphone</field>
+        <field name="price" type="DecimalField">2999.00</field>
+        <field name="discount" type="SmallIntegerField">10</field>
+        <field name="created_at" type="DateTimeField">2025-01-01T13:36:13.450951+00:00</field>
+        <field name="archived" type="BooleanField">False</field>
+        <field name="preview" type="FileField">products/product_None/preview/smartphone.jpg</field>
+        <field name="created_by" rel="ManyToOneRel" to="auth.user">1</field>
+    </object>
+    <object model="shopapp.product" pk="7">
+        <field name="name" type="CharField">Smartphone 1</field>
+        <field name="description" type="TextField"></field>
+        <field name="price" type="DecimalField">199.00</field>
+        <field name="discount" type="SmallIntegerField">10</field>
+        <field name="created_at" type="DateTimeField">2025-01-12T04:57:51.317125+00:00</field>
+        <field name="archived" type="BooleanField">False</field>
+        <field name="preview" type="FileField"></field>
+        <field name="created_by" rel="ManyToOneRel" to="auth.user">4</field>
+    </object>
+    <object model="shopapp.product" pk="8">
+        <field name="name" type="CharField">Smartphone 2</field>
+        <field name="description" type="TextField"></field>
+        <field name="price" type="DecimalField">398.00</field>
+        <field name="discount" type="SmallIntegerField">10</field>
+        <field name="created_at" type="DateTimeField">2025-01-12T04:57:51.317180+00:00</field>
+        <field name="archived" type="BooleanField">False</field>
+        <field name="preview" type="FileField"></field>
+        <field name="created_by" rel="ManyToOneRel" to="auth.user">5</field>
+    </object>
+    <object model="shopapp.product" pk="9">
+        <field name="name" type="CharField">Smartphone 3</field>
+        <field name="description" type="TextField"></field>
+        <field name="price" type="DecimalField">597.00</field>
+        <field name="discount" type="SmallIntegerField">10</field>
+        <field name="created_at" type="DateTimeField">2025-01-12T04:57:51.317202+00:00</field>
+        <field name="archived" type="BooleanField">False</field>
+        <field name="preview" type="FileField"></field>
+        <field name="created_by" rel="ManyToOneRel" to="auth.user">1</field>
+    </object>
+</django-objects>
