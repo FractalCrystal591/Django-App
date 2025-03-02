@@ -61,6 +61,9 @@ class LatestArticlesView(Feed):
     def item_description(self, item: Article):
         return item.content[:200]
 
+    def item_link(self, item: Article):
+        return reverse("blogapp:article_details", kwargs={"pk": item.pk})
+
 
 class AuthorListView(ListView):
     template_name = "blogapp/authors_list.html"

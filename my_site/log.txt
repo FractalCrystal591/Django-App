@@ -1146,3 +1146,471 @@ django.urls.exceptions.NoReverseMatch: Reverse for 'articles_list' with keyword 
 2025-02-27 06:03:37,993 [INFO] django.utils.autoreload: /home/zeus/PycharmProjects/python_django/my_site/blogapp/__init__.py changed, reloading.
 2025-02-27 06:03:38,174 [INFO] django.utils.autoreload: Watching for file changes with StatReloader
 2025-02-27 06:21:41,378 [INFO] django.utils.autoreload: Watching for file changes with StatReloader
+2025-02-27 16:42:00,379 [INFO] django.utils.autoreload: Watching for file changes with StatReloader
+2025-02-27 16:42:13,889 [INFO] django.utils.autoreload: /home/zeus/PycharmProjects/python_django/my_site/my_site/sitemaps.py changed, reloading.
+2025-02-27 16:42:14,249 [INFO] django.utils.autoreload: Watching for file changes with StatReloader
+2025-02-27 16:42:51,938 [INFO] django.utils.autoreload: /home/zeus/PycharmProjects/python_django/my_site/my_site/sitemaps.py changed, reloading.
+2025-02-27 16:42:52,193 [INFO] django.utils.autoreload: Watching for file changes with StatReloader
+2025-02-27 16:44:59,559 [INFO] django.utils.autoreload: Watching for file changes with StatReloader
+2025-02-27 16:47:36,597 [INFO] django.utils.autoreload: Watching for file changes with StatReloader
+                                                                                                                                                 2025-02-28 16:13:40,368 [INFO] django.utils.autoreload: Watching for file changes with StatReloader
+2025-02-28 16:13:56,899 [INFO] django.utils.autoreload: /home/zeus/PycharmProjects/python_django/my_site/my_site/sitemaps.py changed, reloading.
+2025-02-28 16:13:57,154 [INFO] django.utils.autoreload: Watching for file changes with StatReloader
+2025-02-28 16:16:46,251 [INFO] django.utils.autoreload: /home/zeus/PycharmProjects/python_django/my_site/my_site/sitemaps.py changed, reloading.
+2025-02-28 16:16:46,547 [INFO] django.utils.autoreload: Watching for file changes with StatReloader
+2025-02-28 16:17:32,350 [INFO] django.utils.autoreload: /home/zeus/PycharmProjects/python_django/my_site/my_site/sitemaps.py changed, reloading.
+2025-02-28 16:17:32,596 [INFO] django.utils.autoreload: Watching for file changes with StatReloader
+2025-02-28 16:29:50,753 [INFO] django.utils.autoreload: /home/zeus/PycharmProjects/python_django/my_site/my_site/sitemaps.py changed, reloading.
+2025-02-28 16:29:51,039 [INFO] django.utils.autoreload: Watching for file changes with StatReloader
+2025-02-28 16:29:59,263 [INFO] django.utils.autoreload: /home/zeus/PycharmProjects/python_django/my_site/my_site/sitemaps.py changed, reloading.
+2025-02-28 16:29:59,599 [INFO] django.utils.autoreload: Watching for file changes with StatReloader
+2025-02-28 16:30:18,083 [INFO] django.utils.autoreload: /home/zeus/PycharmProjects/python_django/my_site/my_site/sitemaps.py changed, reloading.
+2025-02-28 16:30:18,326 [INFO] django.utils.autoreload: Watching for file changes with StatReloader
+2025-02-28 16:30:46,873 [INFO] django.utils.autoreload: /home/zeus/PycharmProjects/python_django/my_site/my_site/sitemaps.py changed, reloading.
+2025-02-28 16:30:47,114 [INFO] django.utils.autoreload: Watching for file changes with StatReloader
+2025-02-28 16:31:28,873 [INFO] django.utils.autoreload: /home/zeus/PycharmProjects/python_django/my_site/my_site/sitemaps.py changed, reloading.
+2025-02-28 16:31:29,145 [INFO] django.utils.autoreload: Watching for file changes with StatReloader
+2025-02-28 16:31:48,528 [INFO] django.utils.autoreload: /home/zeus/PycharmProjects/python_django/my_site/my_site/sitemaps.py changed, reloading.
+2025-02-28 16:31:48,854 [INFO] django.utils.autoreload: Watching for file changes with StatReloader
+2025-02-28 16:32:03,195 [INFO] django.utils.autoreload: /home/zeus/PycharmProjects/python_django/my_site/my_site/sitemaps.py changed, reloading.
+2025-02-28 16:32:03,453 [INFO] django.utils.autoreload: Watching for file changes with StatReloader
+2025-02-28 16:37:27,414 [INFO] django.utils.autoreload: /home/zeus/PycharmProjects/python_django/my_site/my_site/sitemaps.py changed, reloading.
+2025-02-28 16:37:28,009 [INFO] django.utils.autoreload: Watching for file changes with StatReloader
+2025-02-28 16:37:56,609 [INFO] django.utils.autoreload: /home/zeus/PycharmProjects/python_django/my_site/my_site/sitemaps.py changed, reloading.
+2025-02-28 16:37:56,950 [INFO] django.utils.autoreload: Watching for file changes with StatReloader
+2025-02-28 16:39:07,172 [INFO] django.utils.autoreload: Watching for file changes with StatReloader
+2025-02-28 16:53:59,848 [INFO] django.utils.autoreload: Watching for file changes with StatReloader
+2025-02-28 16:57:36,238 [INFO] django.utils.autoreload: Watching for file changes with StatReloader
+2025-02-28 16:59:21,185 [INFO] django.utils.autoreload: /home/zeus/PycharmProjects/python_django/my_site/my_site/sitemaps.py changed, reloading.
+2025-02-28 16:59:21,436 [INFO] django.utils.autoreload: Watching for file changes with StatReloader
+2025-02-28 17:01:13,385 [INFO] django.utils.autoreload: /home/zeus/PycharmProjects/python_django/my_site/my_site/sitemaps.py changed, reloading.
+2025-02-28 17:01:13,644 [INFO] django.utils.autoreload: Watching for file changes with StatReloader
+                                                                                                                                                                                                                                                     2025-03-01 08:26:25,917 [INFO] django.utils.autoreload: Watching for file changes with StatReloader
+2025-03-01 08:34:36,242 [INFO] django.utils.autoreload: /home/zeus/PycharmProjects/python_django/my_site/my_site/settings.py changed, reloading.
+2025-03-01 08:34:36,472 [INFO] django.utils.autoreload: Watching for file changes with StatReloader
+2025-03-01 08:34:42,814 [INFO] django.utils.autoreload: Watching for file changes with StatReloader
+2025-03-01 08:34:50,996 [INFO] django.utils.autoreload: /home/zeus/PycharmProjects/python_django/my_site/my_site/settings.py changed, reloading.
+2025-03-01 08:34:51,220 [INFO] django.utils.autoreload: Watching for file changes with StatReloader
+2025-03-01 08:50:47,673 [INFO] django.utils.autoreload: Watching for file changes with StatReloader
+2025-03-01 09:01:16,145 [INFO] django.utils.autoreload: Watching for file changes with StatReloader
+2025-03-01 09:01:24,375 [INFO] django.utils.autoreload: /home/zeus/PycharmProjects/python_django/my_site/my_site/sitemaps.py changed, reloading.
+2025-03-01 09:01:24,612 [INFO] django.utils.autoreload: Watching for file changes with StatReloader
+2025-03-01 11:58:58,964 [INFO] django.utils.autoreload: /home/zeus/PycharmProjects/python_django/my_site/blogapp/views.py changed, reloading.
+2025-03-01 11:58:59,497 [INFO] django.utils.autoreload: Watching for file changes with StatReloader
+2025-03-01 11:59:03,701 [WARNING] django.request: Not Found: /
+2025-03-01 11:59:03,702 [WARNING] django.request: Not Found: /
+2025-03-01 14:47:11,968 [ERROR] django.request: Internal Server Error: /sitemap.xml
+Traceback (most recent call last):
+  File "/home/zeus/.local/lib/python3.10/site-packages/django/core/handlers/exception.py", line 55, in inner
+    response = get_response(request)
+  File "/home/zeus/.local/lib/python3.10/site-packages/django/core/handlers/base.py", line 220, in _get_response
+    response = response.render()
+  File "/home/zeus/.local/lib/python3.10/site-packages/django/template/response.py", line 114, in render
+    self.content = self.rendered_content
+  File "/home/zeus/.local/lib/python3.10/site-packages/django/template/response.py", line 90, in rendered_content
+    template = self.resolve_template(self.template_name)
+  File "/home/zeus/.local/lib/python3.10/site-packages/django/template/response.py", line 74, in resolve_template
+    return get_template(template, using=self.using)
+  File "/home/zeus/.local/lib/python3.10/site-packages/django/template/loader.py", line 19, in get_template
+    raise TemplateDoesNotExist(template_name, chain=chain)
+django.template.exceptions.TemplateDoesNotExist: sitemap.xml
+2025-03-01 14:48:06,025 [INFO] django.utils.autoreload: /home/zeus/PycharmProjects/python_django/my_site/my_site/settings.py changed, reloading.
+2025-03-01 14:48:06,634 [INFO] django.utils.autoreload: Watching for file changes with StatReloader
+2025-03-01 14:48:32,008 [INFO] django.utils.autoreload: /home/zeus/PycharmProjects/python_django/my_site/my_site/settings.py changed, reloading.
+2025-03-01 14:48:32,376 [INFO] django.utils.autoreload: Watching for file changes with StatReloader
+2025-03-01 15:50:18,482 [INFO] django.utils.autoreload: Watching for file changes with StatReloader
+2025-03-01 15:50:26,810 [INFO] django.utils.autoreload: /home/zeus/PycharmProjects/python_django/my_site/my_site/sitemaps.py changed, reloading.
+2025-03-01 15:50:27,065 [INFO] django.utils.autoreload: Watching for file changes with StatReloader
+2025-03-01 15:50:33,008 [WARNING] django.request: Not Found: /
+2025-03-01 15:52:57,563 [INFO] django.utils.autoreload: /home/zeus/PycharmProjects/python_django/my_site/shopapp/urls.py changed, reloading.
+2025-03-01 15:52:57,838 [INFO] django.utils.autoreload: Watching for file changes with StatReloader
+2025-03-02 12:31:00,344 [INFO] django.utils.autoreload: Watching for file changes with StatReloader
+2025-03-02 12:31:05,195 [WARNING] django.request: Not Found: /
+2025-03-02 12:31:05,511 [WARNING] django.request: Not Found: /favicon.ico
+2025-03-02 12:51:47,514 [INFO] django.utils.autoreload: /home/zeus/PycharmProjects/python_django/my_site/shopapp/admin.py changed, reloading.
+2025-03-02 12:51:48,385 [INFO] django.utils.autoreload: Watching for file changes with StatReloader
+2025-03-02 13:00:42,902 [INFO] django.utils.autoreload: /home/zeus/PycharmProjects/python_django/my_site/shopapp/admin.py changed, reloading.
+2025-03-02 13:00:43,265 [INFO] django.utils.autoreload: Watching for file changes with StatReloader
+2025-03-02 13:01:07,563 [INFO] django.utils.autoreload: Watching for file changes with StatReloader
+2025-03-02 13:01:26,080 [INFO] django.utils.autoreload: Watching for file changes with StatReloader
+2025-03-02 13:03:47,125 [INFO] django.utils.autoreload: /home/zeus/PycharmProjects/python_django/my_site/shopapp/admin.py changed, reloading.
+2025-03-02 13:03:47,518 [INFO] django.utils.autoreload: Watching for file changes with StatReloader
+2025-03-02 13:04:15,207 [INFO] django.utils.autoreload: /home/zeus/PycharmProjects/python_django/my_site/shopapp/admin.py changed, reloading.
+2025-03-02 13:04:15,493 [INFO] django.utils.autoreload: Watching for file changes with StatReloader
+2025-03-02 13:06:46,267 [INFO] django.utils.autoreload: Watching for file changes with StatReloader
+2025-03-02 13:06:49,514 [WARNING] django.request: Not Found: /
+2025-03-02 13:09:25,616 [INFO] django.utils.autoreload: /home/zeus/PycharmProjects/python_django/my_site/shopapp/admin.py changed, reloading.
+2025-03-02 13:09:25,885 [INFO] django.utils.autoreload: Watching for file changes with StatReloader
+2025-03-02 13:09:28,404 [ERROR] django.request: Internal Server Error: /admin/shopapp/order/import_orders_csv/
+Traceback (most recent call last):
+  File "/home/zeus/.local/lib/python3.10/site-packages/django/core/handlers/exception.py", line 55, in inner
+    response = get_response(request)
+  File "/home/zeus/.local/lib/python3.10/site-packages/django/core/handlers/base.py", line 197, in _get_response
+    response = wrapped_callback(request, *callback_args, **callback_kwargs)
+  File "/home/zeus/PycharmProjects/python_django/my_site/shopapp/admin.py", line 147, in import_csv
+    return render("admin/csv_form.html", context)
+  File "/home/zeus/.local/lib/python3.10/site-packages/django/shortcuts.py", line 25, in render
+    content = loader.render_to_string(template_name, context, request, using=using)
+  File "/home/zeus/.local/lib/python3.10/site-packages/django/template/loader.py", line 61, in render_to_string
+    template = get_template(template_name, using=using)
+  File "/home/zeus/.local/lib/python3.10/site-packages/django/template/loader.py", line 15, in get_template
+    return engine.get_template(template_name)
+  File "/home/zeus/.local/lib/python3.10/site-packages/django/template/backends/django.py", line 79, in get_template
+    return Template(self.engine.get_template(template_name), self)
+  File "/home/zeus/.local/lib/python3.10/site-packages/django/template/engine.py", line 177, in get_template
+    template, origin = self.find_template(template_name)
+  File "/home/zeus/.local/lib/python3.10/site-packages/django/template/engine.py", line 159, in find_template
+    template = loader.get_template(name, skip=skip)
+  File "/home/zeus/.local/lib/python3.10/site-packages/django/template/loaders/cached.py", line 57, in get_template
+    template = super().get_template(template_name, skip)
+  File "/home/zeus/.local/lib/python3.10/site-packages/django/template/loaders/base.py", line 17, in get_template
+    for origin in self.get_template_sources(template_name):
+  File "/home/zeus/.local/lib/python3.10/site-packages/django/template/loaders/cached.py", line 70, in get_template_sources
+    yield from loader.get_template_sources(template_name)
+  File "/home/zeus/.local/lib/python3.10/site-packages/django/template/loaders/filesystem.py", line 35, in get_template_sources
+    name = safe_join(template_dir, template_name)
+  File "/home/zeus/.local/lib/python3.10/site-packages/django/utils/_os.py", line 17, in safe_join
+    final_path = abspath(join(base, *paths))
+  File "/usr/lib/python3.10/posixpath.py", line 90, in join
+    genericpath._check_arg_types('join', a, *p)
+  File "/usr/lib/python3.10/genericpath.py", line 152, in _check_arg_types
+    raise TypeError(f'{funcname}() argument must be str, bytes, or '
+TypeError: join() argument must be str, bytes, or os.PathLike object, not 'dict'
+2025-03-02 13:09:31,637 [ERROR] django.request: Internal Server Error: /admin/shopapp/order/import_orders_csv/
+Traceback (most recent call last):
+  File "/home/zeus/.local/lib/python3.10/site-packages/django/core/handlers/exception.py", line 55, in inner
+    response = get_response(request)
+  File "/home/zeus/.local/lib/python3.10/site-packages/django/core/handlers/base.py", line 197, in _get_response
+    response = wrapped_callback(request, *callback_args, **callback_kwargs)
+  File "/home/zeus/PycharmProjects/python_django/my_site/shopapp/admin.py", line 147, in import_csv
+    return render("admin/csv_form.html", context)
+  File "/home/zeus/.local/lib/python3.10/site-packages/django/shortcuts.py", line 25, in render
+    content = loader.render_to_string(template_name, context, request, using=using)
+  File "/home/zeus/.local/lib/python3.10/site-packages/django/template/loader.py", line 61, in render_to_string
+    template = get_template(template_name, using=using)
+  File "/home/zeus/.local/lib/python3.10/site-packages/django/template/loader.py", line 15, in get_template
+    return engine.get_template(template_name)
+  File "/home/zeus/.local/lib/python3.10/site-packages/django/template/backends/django.py", line 79, in get_template
+    return Template(self.engine.get_template(template_name), self)
+  File "/home/zeus/.local/lib/python3.10/site-packages/django/template/engine.py", line 177, in get_template
+    template, origin = self.find_template(template_name)
+  File "/home/zeus/.local/lib/python3.10/site-packages/django/template/engine.py", line 159, in find_template
+    template = loader.get_template(name, skip=skip)
+  File "/home/zeus/.local/lib/python3.10/site-packages/django/template/loaders/cached.py", line 57, in get_template
+    template = super().get_template(template_name, skip)
+  File "/home/zeus/.local/lib/python3.10/site-packages/django/template/loaders/base.py", line 17, in get_template
+    for origin in self.get_template_sources(template_name):
+  File "/home/zeus/.local/lib/python3.10/site-packages/django/template/loaders/cached.py", line 70, in get_template_sources
+    yield from loader.get_template_sources(template_name)
+  File "/home/zeus/.local/lib/python3.10/site-packages/django/template/loaders/filesystem.py", line 35, in get_template_sources
+    name = safe_join(template_dir, template_name)
+  File "/home/zeus/.local/lib/python3.10/site-packages/django/utils/_os.py", line 17, in safe_join
+    final_path = abspath(join(base, *paths))
+  File "/usr/lib/python3.10/posixpath.py", line 90, in join
+    genericpath._check_arg_types('join', a, *p)
+  File "/usr/lib/python3.10/genericpath.py", line 152, in _check_arg_types
+    raise TypeError(f'{funcname}() argument must be str, bytes, or '
+TypeError: join() argument must be str, bytes, or os.PathLike object, not 'dict'
+2025-03-02 13:11:01,297 [INFO] django.utils.autoreload: /home/zeus/PycharmProjects/python_django/my_site/shopapp/admin.py changed, reloading.
+2025-03-02 13:11:01,625 [INFO] django.utils.autoreload: Watching for file changes with StatReloader
+2025-03-02 13:11:39,277 [WARNING] django.request: Not Found: /favicon.ico
+2025-03-02 13:21:08,637 [INFO] django.utils.autoreload: /home/zeus/PycharmProjects/python_django/my_site/shopapp/common.py changed, reloading.
+2025-03-02 13:21:09,169 [INFO] django.utils.autoreload: Watching for file changes with StatReloader
+2025-03-02 13:24:40,115 [INFO] django.utils.autoreload: /home/zeus/PycharmProjects/python_django/my_site/shopapp/common.py changed, reloading.
+2025-03-02 13:24:40,656 [INFO] django.utils.autoreload: Watching for file changes with StatReloader
+2025-03-02 13:24:45,092 [ERROR] django.request: Internal Server Error: /admin/shopapp/order/import_orders_csv/
+Traceback (most recent call last):
+  File "/home/zeus/.local/lib/python3.10/site-packages/django/core/handlers/exception.py", line 55, in inner
+    response = get_response(request)
+  File "/home/zeus/.local/lib/python3.10/site-packages/django/core/handlers/base.py", line 197, in _get_response
+    response = wrapped_callback(request, *callback_args, **callback_kwargs)
+  File "/home/zeus/PycharmProjects/python_django/my_site/shopapp/admin.py", line 158, in import_csv
+    save_csv_orders(
+  File "/home/zeus/PycharmProjects/python_django/my_site/shopapp/common.py", line 34, in save_csv_orders
+    orders = [
+  File "/home/zeus/PycharmProjects/python_django/my_site/shopapp/common.py", line 35, in <listcomp>
+    Order(**row, user=User.objects.first())
+  File "/home/zeus/.local/lib/python3.10/site-packages/django/db/models/base.py", line 567, in __init__
+    raise TypeError(
+TypeError: Order() got unexpected keyword arguments: 'name', 'description', 'price', 'discount'
+2025-03-02 13:26:44,069 [ERROR] django.request: Internal Server Error: /admin/shopapp/order/import_orders_csv/
+Traceback (most recent call last):
+  File "/home/zeus/.local/lib/python3.10/site-packages/django/core/handlers/exception.py", line 55, in inner
+    response = get_response(request)
+  File "/home/zeus/.local/lib/python3.10/site-packages/django/core/handlers/base.py", line 197, in _get_response
+    response = wrapped_callback(request, *callback_args, **callback_kwargs)
+  File "/home/zeus/PycharmProjects/python_django/my_site/shopapp/admin.py", line 158, in import_csv
+    save_csv_orders(
+  File "/home/zeus/PycharmProjects/python_django/my_site/shopapp/common.py", line 34, in save_csv_orders
+    orders = [
+  File "/home/zeus/PycharmProjects/python_django/my_site/shopapp/common.py", line 35, in <listcomp>
+    Order(**row, user=User.objects.first())
+TypeError: keywords must be strings
+2025-03-02 13:27:04,841 [ERROR] django.request: Internal Server Error: /admin/shopapp/order/import_orders_csv/
+Traceback (most recent call last):
+  File "/home/zeus/.local/lib/python3.10/site-packages/django/core/handlers/exception.py", line 55, in inner
+    response = get_response(request)
+  File "/home/zeus/.local/lib/python3.10/site-packages/django/core/handlers/base.py", line 197, in _get_response
+    response = wrapped_callback(request, *callback_args, **callback_kwargs)
+  File "/home/zeus/PycharmProjects/python_django/my_site/shopapp/admin.py", line 158, in import_csv
+    save_csv_orders(
+  File "/home/zeus/PycharmProjects/python_django/my_site/shopapp/common.py", line 34, in save_csv_orders
+    orders = [
+  File "/home/zeus/PycharmProjects/python_django/my_site/shopapp/common.py", line 35, in <listcomp>
+    Order(**row, user=User.objects.first())
+  File "/home/zeus/.local/lib/python3.10/site-packages/django/db/models/base.py", line 564, in __init__
+    _setattr(self, prop, value)
+  File "/home/zeus/.local/lib/python3.10/site-packages/django/db/models/fields/related_descriptors.py", line 665, in __set__
+    raise TypeError(
+TypeError: Direct assignment to the forward side of a many-to-many set is prohibited. Use products.set() instead.
+2025-03-02 13:27:08,848 [ERROR] django.request: Internal Server Error: /admin/shopapp/order/import_orders_csv/
+Traceback (most recent call last):
+  File "/home/zeus/.local/lib/python3.10/site-packages/django/core/handlers/exception.py", line 55, in inner
+    response = get_response(request)
+  File "/home/zeus/.local/lib/python3.10/site-packages/django/core/handlers/base.py", line 197, in _get_response
+    response = wrapped_callback(request, *callback_args, **callback_kwargs)
+  File "/home/zeus/PycharmProjects/python_django/my_site/shopapp/admin.py", line 158, in import_csv
+    save_csv_orders(
+  File "/home/zeus/PycharmProjects/python_django/my_site/shopapp/common.py", line 34, in save_csv_orders
+    orders = [
+  File "/home/zeus/PycharmProjects/python_django/my_site/shopapp/common.py", line 35, in <listcomp>
+    Order(**row, user=User.objects.first())
+  File "/home/zeus/.local/lib/python3.10/site-packages/django/db/models/base.py", line 564, in __init__
+    _setattr(self, prop, value)
+  File "/home/zeus/.local/lib/python3.10/site-packages/django/db/models/fields/related_descriptors.py", line 665, in __set__
+    raise TypeError(
+TypeError: Direct assignment to the forward side of a many-to-many set is prohibited. Use products.set() instead.
+2025-03-02 13:27:46,600 [INFO] django.utils.autoreload: /home/zeus/PycharmProjects/python_django/my_site/shopapp/common.py changed, reloading.
+2025-03-02 13:27:47,170 [INFO] django.utils.autoreload: Watching for file changes with StatReloader
+2025-03-02 13:27:48,358 [ERROR] django.request: Internal Server Error: /admin/shopapp/order/import_orders_csv/
+Traceback (most recent call last):
+  File "/home/zeus/.local/lib/python3.10/site-packages/django/core/handlers/exception.py", line 55, in inner
+    response = get_response(request)
+  File "/home/zeus/.local/lib/python3.10/site-packages/django/core/handlers/base.py", line 197, in _get_response
+    response = wrapped_callback(request, *callback_args, **callback_kwargs)
+  File "/home/zeus/PycharmProjects/python_django/my_site/shopapp/admin.py", line 158, in import_csv
+    save_csv_orders(
+  File "/home/zeus/PycharmProjects/python_django/my_site/shopapp/common.py", line 34, in save_csv_orders
+    orders = [
+  File "/home/zeus/PycharmProjects/python_django/my_site/shopapp/common.py", line 35, in <listcomp>
+    Order(**row)
+  File "/home/zeus/.local/lib/python3.10/site-packages/django/db/models/base.py", line 564, in __init__
+    _setattr(self, prop, value)
+  File "/home/zeus/.local/lib/python3.10/site-packages/django/db/models/fields/related_descriptors.py", line 665, in __set__
+    raise TypeError(
+TypeError: Direct assignment to the forward side of a many-to-many set is prohibited. Use products.set() instead.
+2025-03-02 13:27:50,798 [ERROR] django.request: Internal Server Error: /admin/shopapp/order/import_orders_csv/
+Traceback (most recent call last):
+  File "/home/zeus/.local/lib/python3.10/site-packages/django/core/handlers/exception.py", line 55, in inner
+    response = get_response(request)
+  File "/home/zeus/.local/lib/python3.10/site-packages/django/core/handlers/base.py", line 197, in _get_response
+    response = wrapped_callback(request, *callback_args, **callback_kwargs)
+  File "/home/zeus/PycharmProjects/python_django/my_site/shopapp/admin.py", line 158, in import_csv
+    save_csv_orders(
+  File "/home/zeus/PycharmProjects/python_django/my_site/shopapp/common.py", line 34, in save_csv_orders
+    orders = [
+  File "/home/zeus/PycharmProjects/python_django/my_site/shopapp/common.py", line 35, in <listcomp>
+    Order(**row)
+  File "/home/zeus/.local/lib/python3.10/site-packages/django/db/models/base.py", line 564, in __init__
+    _setattr(self, prop, value)
+  File "/home/zeus/.local/lib/python3.10/site-packages/django/db/models/fields/related_descriptors.py", line 665, in __set__
+    raise TypeError(
+TypeError: Direct assignment to the forward side of a many-to-many set is prohibited. Use products.set() instead.
+2025-03-02 13:28:05,788 [INFO] django.utils.autoreload: /home/zeus/PycharmProjects/python_django/my_site/shopapp/common.py changed, reloading.
+2025-03-02 13:28:06,054 [INFO] django.utils.autoreload: Watching for file changes with StatReloader
+2025-03-02 13:28:07,258 [ERROR] django.request: Internal Server Error: /admin/shopapp/order/import_orders_csv/
+Traceback (most recent call last):
+  File "/home/zeus/.local/lib/python3.10/site-packages/django/core/handlers/exception.py", line 55, in inner
+    response = get_response(request)
+  File "/home/zeus/.local/lib/python3.10/site-packages/django/core/handlers/base.py", line 197, in _get_response
+    response = wrapped_callback(request, *callback_args, **callback_kwargs)
+  File "/home/zeus/PycharmProjects/python_django/my_site/shopapp/admin.py", line 158, in import_csv
+    save_csv_orders(
+  File "/home/zeus/PycharmProjects/python_django/my_site/shopapp/common.py", line 34, in save_csv_orders
+    orders = [
+  File "/home/zeus/PycharmProjects/python_django/my_site/shopapp/common.py", line 35, in <listcomp>
+    Order(**row, user=User.objects.first())
+  File "/home/zeus/.local/lib/python3.10/site-packages/django/db/models/base.py", line 564, in __init__
+    _setattr(self, prop, value)
+  File "/home/zeus/.local/lib/python3.10/site-packages/django/db/models/fields/related_descriptors.py", line 665, in __set__
+    raise TypeError(
+TypeError: Direct assignment to the forward side of a many-to-many set is prohibited. Use products.set() instead.
+2025-03-02 13:28:11,496 [ERROR] django.request: Internal Server Error: /admin/shopapp/order/import_orders_csv/
+Traceback (most recent call last):
+  File "/home/zeus/.local/lib/python3.10/site-packages/django/core/handlers/exception.py", line 55, in inner
+    response = get_response(request)
+  File "/home/zeus/.local/lib/python3.10/site-packages/django/core/handlers/base.py", line 197, in _get_response
+    response = wrapped_callback(request, *callback_args, **callback_kwargs)
+  File "/home/zeus/PycharmProjects/python_django/my_site/shopapp/admin.py", line 158, in import_csv
+    save_csv_orders(
+  File "/home/zeus/PycharmProjects/python_django/my_site/shopapp/common.py", line 34, in save_csv_orders
+    orders = [
+  File "/home/zeus/PycharmProjects/python_django/my_site/shopapp/common.py", line 35, in <listcomp>
+    Order(**row, user=User.objects.first())
+  File "/home/zeus/.local/lib/python3.10/site-packages/django/db/models/base.py", line 564, in __init__
+    _setattr(self, prop, value)
+  File "/home/zeus/.local/lib/python3.10/site-packages/django/db/models/fields/related_descriptors.py", line 665, in __set__
+    raise TypeError(
+TypeError: Direct assignment to the forward side of a many-to-many set is prohibited. Use products.set() instead.
+2025-03-02 13:30:17,082 [INFO] django.utils.autoreload: /home/zeus/PycharmProjects/python_django/my_site/shopapp/common.py changed, reloading.
+2025-03-02 13:30:17,341 [INFO] django.utils.autoreload: Watching for file changes with StatReloader
+2025-03-02 13:30:18,250 [ERROR] django.request: Internal Server Error: /admin/shopapp/order/import_orders_csv/
+Traceback (most recent call last):
+  File "/home/zeus/.local/lib/python3.10/site-packages/django/core/handlers/exception.py", line 55, in inner
+    response = get_response(request)
+  File "/home/zeus/.local/lib/python3.10/site-packages/django/core/handlers/base.py", line 197, in _get_response
+    response = wrapped_callback(request, *callback_args, **callback_kwargs)
+  File "/home/zeus/PycharmProjects/python_django/my_site/shopapp/admin.py", line 158, in import_csv
+    save_csv_orders(
+  File "/home/zeus/PycharmProjects/python_django/my_site/shopapp/common.py", line 34, in save_csv_orders
+    orders = [
+  File "/home/zeus/PycharmProjects/python_django/my_site/shopapp/common.py", line 35, in <listcomp>
+    Order(**row)
+  File "/home/zeus/.local/lib/python3.10/site-packages/django/db/models/base.py", line 564, in __init__
+    _setattr(self, prop, value)
+  File "/home/zeus/.local/lib/python3.10/site-packages/django/db/models/fields/related_descriptors.py", line 665, in __set__
+    raise TypeError(
+TypeError: Direct assignment to the forward side of a many-to-many set is prohibited. Use products.set() instead.
+2025-03-02 13:30:24,285 [ERROR] django.request: Internal Server Error: /admin/shopapp/order/import_orders_csv/
+Traceback (most recent call last):
+  File "/home/zeus/.local/lib/python3.10/site-packages/django/core/handlers/exception.py", line 55, in inner
+    response = get_response(request)
+  File "/home/zeus/.local/lib/python3.10/site-packages/django/core/handlers/base.py", line 197, in _get_response
+    response = wrapped_callback(request, *callback_args, **callback_kwargs)
+  File "/home/zeus/PycharmProjects/python_django/my_site/shopapp/admin.py", line 158, in import_csv
+    save_csv_orders(
+  File "/home/zeus/PycharmProjects/python_django/my_site/shopapp/common.py", line 34, in save_csv_orders
+    orders = [
+  File "/home/zeus/PycharmProjects/python_django/my_site/shopapp/common.py", line 35, in <listcomp>
+    Order(**row)
+  File "/home/zeus/.local/lib/python3.10/site-packages/django/db/models/base.py", line 564, in __init__
+    _setattr(self, prop, value)
+  File "/home/zeus/.local/lib/python3.10/site-packages/django/db/models/fields/related_descriptors.py", line 665, in __set__
+    raise TypeError(
+TypeError: Direct assignment to the forward side of a many-to-many set is prohibited. Use products.set() instead.
+2025-03-02 13:32:35,315 [INFO] django.utils.autoreload: /home/zeus/PycharmProjects/python_django/my_site/shopapp/common.py changed, reloading.
+2025-03-02 13:32:35,616 [INFO] django.utils.autoreload: Watching for file changes with StatReloader
+2025-03-02 13:32:46,820 [ERROR] django.request: Internal Server Error: /admin/shopapp/order/import-orders-csv/
+Traceback (most recent call last):
+  File "/home/zeus/.local/lib/python3.10/site-packages/django/core/handlers/exception.py", line 55, in inner
+    response = get_response(request)
+  File "/home/zeus/.local/lib/python3.10/site-packages/django/core/handlers/base.py", line 197, in _get_response
+    response = wrapped_callback(request, *callback_args, **callback_kwargs)
+  File "/home/zeus/PycharmProjects/python_django/my_site/shopapp/admin.py", line 158, in import_csv
+    save_csv_orders(
+  File "/home/zeus/PycharmProjects/python_django/my_site/shopapp/common.py", line 34, in save_csv_orders
+    orders = [
+  File "/home/zeus/PycharmProjects/python_django/my_site/shopapp/common.py", line 35, in <listcomp>
+    Order(**row, user=User.objects.first())
+  File "/home/zeus/.local/lib/python3.10/site-packages/django/db/models/base.py", line 564, in __init__
+    _setattr(self, prop, value)
+  File "/home/zeus/.local/lib/python3.10/site-packages/django/db/models/fields/related_descriptors.py", line 665, in __set__
+    raise TypeError(
+TypeError: Direct assignment to the forward side of a many-to-many set is prohibited. Use products.set() instead.
+2025-03-02 13:38:18,435 [INFO] django.utils.autoreload: /home/zeus/PycharmProjects/python_django/my_site/shopapp/admin.py changed, reloading.
+2025-03-02 13:38:18,885 [INFO] django.utils.autoreload: Watching for file changes with StatReloader
+2025-03-02 13:38:48,815 [ERROR] django.request: Internal Server Error: /admin/shopapp/order/import-orders-csv/
+Traceback (most recent call last):
+  File "/home/zeus/.local/lib/python3.10/site-packages/django/core/handlers/exception.py", line 55, in inner
+    response = get_response(request)
+  File "/home/zeus/.local/lib/python3.10/site-packages/django/core/handlers/base.py", line 197, in _get_response
+    response = wrapped_callback(request, *callback_args, **callback_kwargs)
+  File "/home/zeus/PycharmProjects/python_django/my_site/shopapp/admin.py", line 158, in import_csv
+    save_csv_orders(
+  File "/home/zeus/PycharmProjects/python_django/my_site/shopapp/common.py", line 34, in save_csv_orders
+    orders = [
+  File "/home/zeus/PycharmProjects/python_django/my_site/shopapp/common.py", line 35, in <listcomp>
+    Order(**row, user=User.objects.first())
+  File "/home/zeus/.local/lib/python3.10/site-packages/django/db/models/base.py", line 564, in __init__
+    _setattr(self, prop, value)
+  File "/home/zeus/.local/lib/python3.10/site-packages/django/db/models/fields/related_descriptors.py", line 665, in __set__
+    raise TypeError(
+TypeError: Direct assignment to the forward side of a many-to-many set is prohibited. Use products.set() instead.
+2025-03-02 13:52:45,203 [INFO] django.utils.autoreload: /home/zeus/PycharmProjects/python_django/my_site/shopapp/common.py changed, reloading.
+2025-03-02 13:52:46,602 [INFO] django.utils.autoreload: Watching for file changes with StatReloader
+2025-03-02 13:52:57,201 [INFO] django.utils.autoreload: /home/zeus/PycharmProjects/python_django/my_site/shopapp/common.py changed, reloading.
+2025-03-02 13:52:57,661 [INFO] django.utils.autoreload: Watching for file changes with StatReloader
+2025-03-02 13:53:25,262 [INFO] django.utils.autoreload: /home/zeus/PycharmProjects/python_django/my_site/shopapp/common.py changed, reloading.
+2025-03-02 13:53:25,664 [INFO] django.utils.autoreload: Watching for file changes with StatReloader
+2025-03-02 13:53:39,080 [INFO] django.utils.autoreload: /home/zeus/PycharmProjects/python_django/my_site/shopapp/common.py changed, reloading.
+2025-03-02 13:53:39,533 [INFO] django.utils.autoreload: Watching for file changes with StatReloader
+2025-03-02 13:53:50,035 [INFO] django.utils.autoreload: /home/zeus/PycharmProjects/python_django/my_site/shopapp/common.py changed, reloading.
+2025-03-02 13:53:50,444 [INFO] django.utils.autoreload: Watching for file changes with StatReloader
+2025-03-02 13:54:14,959 [INFO] django.utils.autoreload: /home/zeus/PycharmProjects/python_django/my_site/shopapp/common.py changed, reloading.
+2025-03-02 13:54:15,241 [INFO] django.utils.autoreload: Watching for file changes with StatReloader
+2025-03-02 13:54:40,869 [INFO] django.utils.autoreload: /home/zeus/PycharmProjects/python_django/my_site/shopapp/common.py changed, reloading.
+2025-03-02 13:54:41,136 [INFO] django.utils.autoreload: Watching for file changes with StatReloader
+2025-03-02 13:54:48,446 [INFO] django.utils.autoreload: /home/zeus/PycharmProjects/python_django/my_site/shopapp/common.py changed, reloading.
+2025-03-02 13:54:48,699 [INFO] django.utils.autoreload: Watching for file changes with StatReloader
+2025-03-02 13:55:28,419 [INFO] django.utils.autoreload: /home/zeus/PycharmProjects/python_django/my_site/shopapp/common.py changed, reloading.
+2025-03-02 13:55:28,724 [INFO] django.utils.autoreload: Watching for file changes with StatReloader
+2025-03-02 13:56:02,390 [INFO] django.utils.autoreload: /home/zeus/PycharmProjects/python_django/my_site/shopapp/common.py changed, reloading.
+2025-03-02 13:56:02,716 [INFO] django.utils.autoreload: Watching for file changes with StatReloader
+2025-03-02 13:56:16,112 [WARNING] django.request: Not Found: /favicon.ico
+2025-03-02 13:56:21,613 [WARNING] django.request: Not Found: /favicon.ico
+2025-03-02 13:56:26,213 [ERROR] django.request: Internal Server Error: /admin/shopapp/order/import-orders-csv/
+Traceback (most recent call last):
+  File "/home/zeus/.local/lib/python3.10/site-packages/django/core/handlers/exception.py", line 55, in inner
+    response = get_response(request)
+  File "/home/zeus/.local/lib/python3.10/site-packages/django/core/handlers/base.py", line 197, in _get_response
+    response = wrapped_callback(request, *callback_args, **callback_kwargs)
+  File "/home/zeus/PycharmProjects/python_django/my_site/shopapp/admin.py", line 158, in import_csv
+    save_csv_orders(
+  File "/home/zeus/PycharmProjects/python_django/my_site/shopapp/common.py", line 38, in save_csv_orders
+    order = Order(**row, user=User.objects.first())
+  File "/home/zeus/.local/lib/python3.10/site-packages/django/db/models/base.py", line 564, in __init__
+    _setattr(self, prop, value)
+  File "/home/zeus/.local/lib/python3.10/site-packages/django/db/models/fields/related_descriptors.py", line 665, in __set__
+    raise TypeError(
+TypeError: Direct assignment to the forward side of a many-to-many set is prohibited. Use products.set() instead.
+2025-03-02 13:57:20,073 [INFO] django.utils.autoreload: /home/zeus/PycharmProjects/python_django/my_site/shopapp/common.py changed, reloading.
+2025-03-02 13:57:20,464 [INFO] django.utils.autoreload: Watching for file changes with StatReloader
+2025-03-02 13:57:37,616 [ERROR] django.request: Internal Server Error: /admin/shopapp/order/import-orders-csv/
+Traceback (most recent call last):
+  File "/home/zeus/.local/lib/python3.10/site-packages/django/core/handlers/exception.py", line 55, in inner
+    response = get_response(request)
+  File "/home/zeus/.local/lib/python3.10/site-packages/django/core/handlers/base.py", line 197, in _get_response
+    response = wrapped_callback(request, *callback_args, **callback_kwargs)
+  File "/home/zeus/PycharmProjects/python_django/my_site/shopapp/admin.py", line 158, in import_csv
+    save_csv_orders(
+  File "/home/zeus/PycharmProjects/python_django/my_site/shopapp/common.py", line 38, in save_csv_orders
+    order = Order(**row, user=User.objects.first())
+  File "/home/zeus/.local/lib/python3.10/site-packages/django/db/models/base.py", line 564, in __init__
+    _setattr(self, prop, value)
+  File "/home/zeus/.local/lib/python3.10/site-packages/django/db/models/fields/related_descriptors.py", line 665, in __set__
+    raise TypeError(
+TypeError: Direct assignment to the forward side of a many-to-many set is prohibited. Use products.set() instead.
+2025-03-02 13:57:39,955 [ERROR] django.request: Internal Server Error: /admin/shopapp/order/import-orders-csv/
+Traceback (most recent call last):
+  File "/home/zeus/.local/lib/python3.10/site-packages/django/core/handlers/exception.py", line 55, in inner
+    response = get_response(request)
+  File "/home/zeus/.local/lib/python3.10/site-packages/django/core/handlers/base.py", line 197, in _get_response
+    response = wrapped_callback(request, *callback_args, **callback_kwargs)
+  File "/home/zeus/PycharmProjects/python_django/my_site/shopapp/admin.py", line 158, in import_csv
+    save_csv_orders(
+  File "/home/zeus/PycharmProjects/python_django/my_site/shopapp/common.py", line 38, in save_csv_orders
+    order = Order(**row, user=User.objects.first())
+  File "/home/zeus/.local/lib/python3.10/site-packages/django/db/models/base.py", line 564, in __init__
+    _setattr(self, prop, value)
+  File "/home/zeus/.local/lib/python3.10/site-packages/django/db/models/fields/related_descriptors.py", line 665, in __set__
+    raise TypeError(
+TypeError: Direct assignment to the forward side of a many-to-many set is prohibited. Use products.set() instead.
+2025-03-02 13:58:23,663 [INFO] django.utils.autoreload: /home/zeus/PycharmProjects/python_django/my_site/shopapp/common.py changed, reloading.
+2025-03-02 13:58:24,037 [INFO] django.utils.autoreload: Watching for file changes with StatReloader
+2025-03-02 13:58:25,522 [ERROR] django.request: Internal Server Error: /admin/shopapp/order/import-orders-csv/
+Traceback (most recent call last):
+  File "/home/zeus/.local/lib/python3.10/site-packages/django/core/handlers/exception.py", line 55, in inner
+    response = get_response(request)
+  File "/home/zeus/.local/lib/python3.10/site-packages/django/core/handlers/base.py", line 197, in _get_response
+    response = wrapped_callback(request, *callback_args, **callback_kwargs)
+  File "/home/zeus/PycharmProjects/python_django/my_site/shopapp/admin.py", line 158, in import_csv
+    save_csv_orders(
+  File "/home/zeus/PycharmProjects/python_django/my_site/shopapp/common.py", line 34, in save_csv_orders
+    orders = [
+  File "/home/zeus/PycharmProjects/python_django/my_site/shopapp/common.py", line 35, in <listcomp>
+    Order(**row, user=User.objects.first())
+  File "/home/zeus/.local/lib/python3.10/site-packages/django/db/models/base.py", line 564, in __init__
+    _setattr(self, prop, value)
+  File "/home/zeus/.local/lib/python3.10/site-packages/django/db/models/fields/related_descriptors.py", line 665, in __set__
+    raise TypeError(
+TypeError: Direct assignment to the forward side of a many-to-many set is prohibited. Use products.set() instead.

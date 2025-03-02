@@ -1,10 +1,10 @@
 
-from django.contrib.sitemaps.views import sitemap
+from django.contrib.sitemaps import Sitemap
 
 from .models import Article
 
 
-class BlogSitemap(sitemap):
+class BlogSitemap(Sitemap):
     changefreg = "never"
     priority = 0.5
 

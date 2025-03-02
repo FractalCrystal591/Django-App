@@ -11,6 +11,7 @@ from csv import DictWriter
 
 from django.contrib.auth.mixins import LoginRequiredMixin, PermissionRequiredMixin
 from django.contrib.auth.models import Group
+from django.contrib.syndication.views import Feed
 from django.urls import reverse_lazy
 from django.http import HttpResponse, HttpRequest, HttpResponseRedirect, JsonResponse
 from django.shortcuts import render, redirect, reverse, get_object_or_404
@@ -34,6 +35,28 @@ from .common import save_csv_products
 from .serializors import ProductSerializer, OrderSerializer
 
 log = logging.getLogger(__name__)
+
+
+class LatestProductFeed(Feed):
+    title = "Latest Products"
+    description = "Updates on changes and addition products"
+    link = reverse_lazy("shopapp:products_list")
+
+    def items(self):
+        return (
+            Product.objects
+            .filter(archived=False, created_at__isnull=False)
+            .order_by("-created_at")[:5]
+        )
+
+    def item_title(self, item: Product):
+        return item.name
+
+    def item_description(self, item: Product):
+        return item.description[:100]
+
+    def item_link(self, item: Product):
+        return reverse("shopapp:product_details", kwargs={"pk": item.pk})
 
 
 @extend_schema(description="Product views CRUD")
