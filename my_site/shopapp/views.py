@@ -10,14 +10,17 @@ from timeit import default_timer
 from csv import DictWriter
 
 from django.contrib.auth.mixins import LoginRequiredMixin, PermissionRequiredMixin
-from django.contrib.auth.models import Group
+from django.contrib.auth.models import Group, User
 from django.contrib.syndication.views import Feed
 from django.urls import reverse_lazy
+from django.core.cache import cache
+from django.utils.decorators import method_decorator
 from django.http import HttpResponse, HttpRequest, HttpResponseRedirect, JsonResponse
 from django.shortcuts import render, redirect, reverse, get_object_or_404
 from django.views.generic import (TemplateView, ListView, DetailView, CreateView,
                                   UpdateView, DeleteView)
 from django.views import View
+from django.views.decorators.cache import cache_page
 from django_filters.rest_framework import DjangoFilterBackend
 
 from rest_framework.viewsets import ModelViewSet
@@ -90,6 +93,11 @@ class ProductViewSet(ModelViewSet):
         "price",
         "discount",
     ]
+
+    @method_decorator(cache_page(60 * 2))
+    def list(self, *args, **kwargs):
+        # print("Hello products list")
+        return super().list(*args, **kwargs)
 
     @extend_schema(
         summary="Get product by ID",
@@ -170,6 +178,8 @@ class OrderViewSet(ModelViewSet):
 
 
 class ShopIndexView(View):
+
+    # @method_decorator(cache_page(60 * 2))
     def get(self, request: HttpRequest) -> HttpResponse:
         products = [
             ('Laptop', 1999),
@@ -185,6 +195,8 @@ class ShopIndexView(View):
 
         log.debug("Products for shop index: %s", products)
         log.info("rendering shop index")
+
+        print("shop index context", context)
 
         return render(request, 'shopapp/shop-index.html', context=context)
 
@@ -350,9 +362,33 @@ class ProductDataExportView(View):
             for product in products
         ]
 
-        # elem = products_data[0]
-        # name = elem["name"]
-        #
-        # print("name", name)
-
         return JsonResponse({"products": products_data})
+
+
+class UserOrdersListView(LoginRequiredMixin, ListView):
+    model = Order
+    owner = None
+    template_name = "shopapp/user_orders_list.html"
+
+    def get_queryset(self):
+        owner: User = get_object_or_404(User, pk=self.kwargs["user_id"])
+        queryset = super().get_queryset()
+
+        self.owner = owner
+
+        queryset = (
+            queryset
+            .select_related("user")
+            .prefetch_related("products")
+            .order_by("pk")
+            .filter(user=self.owner)
+            .all()
+        )
+
+        return queryset
+
+    def get_context_data(self, *args, **kwargs):
+        context = super().get_context_data(*args, **kwargs)
+        context.update(owner=self.owner)
+
+        return context

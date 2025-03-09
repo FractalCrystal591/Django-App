@@ -1614,3 +1614,1865 @@ Traceback (most recent call last):
   File "/home/zeus/.local/lib/python3.10/site-packages/django/db/models/fields/related_descriptors.py", line 665, in __set__
     raise TypeError(
 TypeError: Direct assignment to the forward side of a many-to-many set is prohibited. Use products.set() instead.
+2025-03-04 14:30:44,398 [INFO] django.utils.autoreload: Watching for file changes with StatReloader
+2025-03-04 14:30:51,497 [WARNING] django.request: Not Found: /
+2025-03-04 14:30:56,053 [INFO] shopapp.views: rendering shop index
+2025-03-04 14:32:43,886 [INFO] django.utils.autoreload: /home/zeus/PycharmProjects/python_django/my_site/my_site/settings.py changed, reloading.
+2025-03-04 14:32:44,504 [INFO] django.utils.autoreload: Watching for file changes with StatReloader
+2025-03-04 14:32:50,571 [INFO] shopapp.views: rendering shop index
+2025-03-04 14:33:20,755 [INFO] shopapp.views: rendering shop index
+                                                                                                                                                 2025-03-05 12:39:11,889 [INFO] django.utils.autoreload: Watching for file changes with StatReloader
+2025-03-05 12:39:18,272 [WARNING] django.request: Not Found: /
+2025-03-05 12:39:18,751 [WARNING] django.request: Not Found: /favicon.ico
+2025-03-05 12:39:51,458 [WARNING] django.request: Not Found: /myauth
+2025-03-05 12:39:58,255 [WARNING] django.request: Not Found: /accounts
+2025-03-05 12:40:01,845 [WARNING] django.request: Not Found: /accounts/
+2025-03-05 12:40:15,463 [WARNING] django.request: Not Found: /myauth/
+2025-03-05 12:40:39,115 [WARNING] django.request: Not Found: /accounts/cookie-get/
+2025-03-05 12:40:57,961 [WARNING] django.request: Not Found: /api/shopapp/
+2025-03-05 12:41:44,187 [WARNING] django.request: Not Found: /myauth/cookie-get/
+2025-03-05 12:43:04,537 [WARNING] django.request: Not Found: /accounts/
+2025-03-05 12:44:50,152 [INFO] django.utils.autoreload: /home/zeus/PycharmProjects/python_django/my_site/my_site/settings.py changed, reloading.
+2025-03-05 12:44:50,548 [INFO] django.utils.autoreload: Watching for file changes with StatReloader
+2025-03-05 12:45:26,444 [INFO] django.utils.autoreload: /home/zeus/PycharmProjects/python_django/my_site/myauth/views.py changed, reloading.
+2025-03-05 12:45:26,756 [INFO] django.utils.autoreload: Watching for file changes with StatReloader
+2025-03-05 12:49:23,441 [INFO] django.utils.autoreload: /home/zeus/PycharmProjects/python_django/my_site/shopapp/urls.py changed, reloading.
+2025-03-05 12:49:23,725 [INFO] django.utils.autoreload: Watching for file changes with StatReloader
+2025-03-05 12:49:27,117 [INFO] shopapp.views: rendering shop index
+2025-03-05 13:02:36,119 [INFO] django.utils.autoreload: /home/zeus/PycharmProjects/python_django/my_site/requestdataapp/middlewares.py changed, reloading.
+2025-03-05 13:02:38,105 [INFO] django.utils.autoreload: Watching for file changes with StatReloader
+2025-03-05 13:05:01,524 [INFO] django.utils.autoreload: /home/zeus/PycharmProjects/python_django/my_site/my_site/settings.py changed, reloading.
+2025-03-05 13:05:01,809 [INFO] django.utils.autoreload: Watching for file changes with StatReloader
+2025-03-05 13:05:02,317 [INFO] shopapp.views: rendering shop index
+2025-03-05 14:43:07,088 [INFO] django.utils.autoreload: /home/zeus/PycharmProjects/python_django/my_site/shopapp/views.py changed, reloading.
+2025-03-05 14:43:08,422 [INFO] django.utils.autoreload: Watching for file changes with StatReloader
+2025-03-05 14:45:18,633 [INFO] django.utils.autoreload: /home/zeus/PycharmProjects/python_django/my_site/shopapp/views.py changed, reloading.
+2025-03-05 14:45:19,185 [INFO] django.utils.autoreload: Watching for file changes with StatReloader
+2025-03-05 14:45:54,959 [INFO] shopapp.views: rendering shop index
+2025-03-05 14:45:55,606 [INFO] shopapp.views: rendering shop index
+2025-03-05 14:45:56,136 [INFO] shopapp.views: rendering shop index
+2025-03-05 14:45:56,637 [INFO] shopapp.views: rendering shop index
+2025-03-05 14:45:57,045 [INFO] shopapp.views: rendering shop index
+2025-03-05 14:45:57,340 [INFO] shopapp.views: rendering shop index
+2025-03-05 14:46:59,960 [INFO] django.utils.autoreload: /home/zeus/PycharmProjects/python_django/my_site/shopapp/views.py changed, reloading.
+2025-03-05 14:47:00,276 [INFO] django.utils.autoreload: Watching for file changes with StatReloader
+2025-03-05 14:47:00,632 [INFO] shopapp.views: rendering shop index
+2025-03-06 12:21:39,093 [INFO] django.utils.autoreload: Watching for file changes with StatReloader
+2025-03-06 12:21:45,281 [WARNING] django.request: Not Found: /
+2025-03-06 12:21:45,599 [WARNING] django.request: Not Found: /favicon.ico
+2025-03-06 12:21:54,730 [INFO] shopapp.views: rendering shop index
+2025-03-06 12:21:56,944 [INFO] shopapp.views: rendering shop index
+2025-03-06 12:21:57,615 [INFO] shopapp.views: rendering shop index
+2025-03-06 12:21:58,699 [INFO] shopapp.views: rendering shop index
+2025-03-06 12:22:57,196 [INFO] shopapp.views: rendering shop index
+2025-03-06 12:22:58,245 [INFO] shopapp.views: rendering shop index
+2025-03-06 12:23:13,511 [INFO] shopapp.views: rendering shop index
+2025-03-06 12:23:15,230 [INFO] shopapp.views: rendering shop index
+2025-03-06 12:23:16,727 [INFO] shopapp.views: rendering shop index
+2025-03-06 12:23:19,598 [INFO] shopapp.views: rendering shop index
+2025-03-06 12:23:21,852 [INFO] shopapp.views: rendering shop index
+2025-03-06 12:23:23,590 [INFO] shopapp.views: rendering shop index
+2025-03-06 12:23:25,422 [INFO] shopapp.views: rendering shop index
+2025-03-06 12:23:31,710 [INFO] shopapp.views: rendering shop index
+2025-03-06 12:23:35,244 [INFO] shopapp.views: rendering shop index
+2025-03-06 12:23:36,359 [INFO] shopapp.views: rendering shop index
+2025-03-06 12:24:54,280 [INFO] shopapp.views: rendering shop index
+2025-03-06 12:24:55,239 [INFO] shopapp.views: rendering shop index
+2025-03-06 12:24:56,011 [INFO] shopapp.views: rendering shop index
+2025-03-06 12:25:09,751 [INFO] shopapp.views: rendering shop index
+2025-03-06 12:25:10,576 [INFO] shopapp.views: rendering shop index
+2025-03-06 12:25:11,407 [INFO] shopapp.views: rendering shop index
+2025-03-06 12:25:12,238 [INFO] shopapp.views: rendering shop index
+2025-03-06 12:25:18,309 [INFO] shopapp.views: rendering shop index
+2025-03-06 12:46:54,285 [INFO] shopapp.views: rendering shop index
+2025-03-07 10:08:45,061 [INFO] django.utils.autoreload: Watching for file changes with StatReloader
+2025-03-07 10:12:03,510 [INFO] django.utils.autoreload: /home/zeus/PycharmProjects/python_django/my_site/shopapp/views.py changed, reloading.
+2025-03-07 10:12:03,843 [INFO] django.utils.autoreload: Watching for file changes with StatReloader
+2025-03-07 10:12:09,299 [WARNING] django.request: Not Found: /
+2025-03-07 10:12:09,716 [WARNING] django.request: Not Found: /favicon.ico
+2025-03-07 10:17:46,071 [INFO] django.utils.autoreload: /home/zeus/PycharmProjects/python_django/my_site/my_site/settings.py changed, reloading.
+2025-03-07 10:17:46,660 [INFO] django.utils.autoreload: Watching for file changes with StatReloader
+2025-03-09 07:47:37,958 [INFO] django.utils.autoreload: Watching for file changes with StatReloader
+2025-03-09 07:47:42,560 [WARNING] django.request: Not Found: /
+2025-03-09 07:47:42,749 [WARNING] django.request: Not Found: /favicon.ico
+2025-03-09 07:47:55,764 [INFO] shopapp.views: rendering shop index
+2025-03-09 07:48:13,772 [WARNING] django.request: Not Found: /en/shop/orders/user_orders_list/
+2025-03-09 07:48:41,331 [INFO] django.utils.autoreload: /home/zeus/PycharmProjects/python_django/my_site/shopapp/urls.py changed, reloading.
+2025-03-09 07:48:41,814 [INFO] django.utils.autoreload: Watching for file changes with StatReloader
+2025-03-09 07:48:47,493 [INFO] shopapp.views: rendering shop index
+2025-03-09 07:49:09,033 [WARNING] django.request: Not Found: /en/shop/orders/user_orders_list/
+2025-03-09 07:49:09,577 [WARNING] django.request: Not Found: /en/shop/orders/user_orders_list/
+2025-03-09 07:50:03,308 [INFO] django.utils.autoreload: /home/zeus/PycharmProjects/python_django/my_site/shopapp/views.py changed, reloading.
+2025-03-09 07:50:03,604 [INFO] django.utils.autoreload: Watching for file changes with StatReloader
+2025-03-09 07:50:04,502 [WARNING] django.request: Not Found: /en/shop/orders/user_orders_list/
+2025-03-09 07:50:05,155 [WARNING] django.request: Not Found: /en/shop/orders/user_orders_list/
+2025-03-09 07:50:05,693 [WARNING] django.request: Not Found: /en/shop/orders/user_orders_list/
+2025-03-09 07:50:06,347 [WARNING] django.request: Not Found: /en/shop/orders/user_orders_list/
+2025-03-09 07:50:56,366 [WARNING] django.request: Not Found: /en/shop/orders/user_orders_list/
+2025-03-09 07:50:56,584 [INFO] django.utils.autoreload: /home/zeus/PycharmProjects/python_django/my_site/shopapp/urls.py changed, reloading.
+2025-03-09 07:50:56,876 [INFO] django.utils.autoreload: Watching for file changes with StatReloader
+2025-03-09 07:50:57,740 [WARNING] django.request: Not Found: /favicon.ico
+2025-03-09 07:51:25,217 [ERROR] django.request: Internal Server Error: /en/shop/orders/user_orders_list/
+Traceback (most recent call last):
+  File "/home/zeus/.local/lib/python3.10/site-packages/django/core/handlers/exception.py", line 55, in inner
+    response = get_response(request)
+  File "/home/zeus/.local/lib/python3.10/site-packages/django/core/handlers/base.py", line 197, in _get_response
+    response = wrapped_callback(request, *callback_args, **callback_kwargs)
+  File "/home/zeus/.local/lib/python3.10/site-packages/django/views/generic/base.py", line 104, in view
+    return self.dispatch(request, *args, **kwargs)
+  File "/home/zeus/.local/lib/python3.10/site-packages/django/contrib/auth/mixins.py", line 73, in dispatch
+    return super().dispatch(request, *args, **kwargs)
+  File "/home/zeus/.local/lib/python3.10/site-packages/django/views/generic/base.py", line 143, in dispatch
+    return handler(request, *args, **kwargs)
+  File "/home/zeus/.local/lib/python3.10/site-packages/django/views/generic/list.py", line 154, in get
+    self.object_list = self.get_queryset()
+  File "/home/zeus/PycharmProjects/python_django/my_site/shopapp/views.py", line 374, in get_queryset
+    owner: User = get_object_or_404(User, pk=self.kwargs["user_id"])
+KeyError: 'user_id'
+2025-03-09 07:51:25,294 [WARNING] django.request: Not Found: /favicon.ico
+2025-03-09 07:52:04,115 [INFO] django.utils.autoreload: /home/zeus/PycharmProjects/python_django/my_site/shopapp/views.py changed, reloading.
+2025-03-09 07:52:04,601 [INFO] django.utils.autoreload: Watching for file changes with StatReloader
+2025-03-09 07:52:05,472 [ERROR] django.request: Internal Server Error: /en/shop/orders/user_orders_list/
+Traceback (most recent call last):
+  File "/home/zeus/.local/lib/python3.10/site-packages/django/core/handlers/exception.py", line 55, in inner
+    response = get_response(request)
+  File "/home/zeus/.local/lib/python3.10/site-packages/django/core/handlers/base.py", line 197, in _get_response
+    response = wrapped_callback(request, *callback_args, **callback_kwargs)
+  File "/home/zeus/.local/lib/python3.10/site-packages/django/views/generic/base.py", line 104, in view
+    return self.dispatch(request, *args, **kwargs)
+  File "/home/zeus/.local/lib/python3.10/site-packages/django/contrib/auth/mixins.py", line 73, in dispatch
+    return super().dispatch(request, *args, **kwargs)
+  File "/home/zeus/.local/lib/python3.10/site-packages/django/views/generic/base.py", line 143, in dispatch
+    return handler(request, *args, **kwargs)
+  File "/home/zeus/.local/lib/python3.10/site-packages/django/views/generic/list.py", line 154, in get
+    self.object_list = self.get_queryset()
+  File "/home/zeus/PycharmProjects/python_django/my_site/shopapp/views.py", line 374, in get_queryset
+    owner: User = get_object_or_404(User, pk=self.kwargs["id"])
+KeyError: 'id'
+2025-03-09 07:52:06,221 [ERROR] django.request: Internal Server Error: /en/shop/orders/user_orders_list/
+Traceback (most recent call last):
+  File "/home/zeus/.local/lib/python3.10/site-packages/django/core/handlers/exception.py", line 55, in inner
+    response = get_response(request)
+  File "/home/zeus/.local/lib/python3.10/site-packages/django/core/handlers/base.py", line 197, in _get_response
+    response = wrapped_callback(request, *callback_args, **callback_kwargs)
+  File "/home/zeus/.local/lib/python3.10/site-packages/django/views/generic/base.py", line 104, in view
+    return self.dispatch(request, *args, **kwargs)
+  File "/home/zeus/.local/lib/python3.10/site-packages/django/contrib/auth/mixins.py", line 73, in dispatch
+    return super().dispatch(request, *args, **kwargs)
+  File "/home/zeus/.local/lib/python3.10/site-packages/django/views/generic/base.py", line 143, in dispatch
+    return handler(request, *args, **kwargs)
+  File "/home/zeus/.local/lib/python3.10/site-packages/django/views/generic/list.py", line 154, in get
+    self.object_list = self.get_queryset()
+  File "/home/zeus/PycharmProjects/python_django/my_site/shopapp/views.py", line 374, in get_queryset
+    owner: User = get_object_or_404(User, pk=self.kwargs["id"])
+KeyError: 'id'
+2025-03-09 07:52:15,125 [INFO] django.utils.autoreload: /home/zeus/PycharmProjects/python_django/my_site/shopapp/views.py changed, reloading.
+2025-03-09 07:52:15,663 [INFO] django.utils.autoreload: Watching for file changes with StatReloader
+2025-03-09 07:52:16,180 [ERROR] django.request: Internal Server Error: /en/shop/orders/user_orders_list/
+Traceback (most recent call last):
+  File "/home/zeus/.local/lib/python3.10/site-packages/django/core/handlers/exception.py", line 55, in inner
+    response = get_response(request)
+  File "/home/zeus/.local/lib/python3.10/site-packages/django/core/handlers/base.py", line 197, in _get_response
+    response = wrapped_callback(request, *callback_args, **callback_kwargs)
+  File "/home/zeus/.local/lib/python3.10/site-packages/django/views/generic/base.py", line 104, in view
+    return self.dispatch(request, *args, **kwargs)
+  File "/home/zeus/.local/lib/python3.10/site-packages/django/contrib/auth/mixins.py", line 73, in dispatch
+    return super().dispatch(request, *args, **kwargs)
+  File "/home/zeus/.local/lib/python3.10/site-packages/django/views/generic/base.py", line 143, in dispatch
+    return handler(request, *args, **kwargs)
+  File "/home/zeus/.local/lib/python3.10/site-packages/django/views/generic/list.py", line 154, in get
+    self.object_list = self.get_queryset()
+  File "/home/zeus/PycharmProjects/python_django/my_site/shopapp/views.py", line 374, in get_queryset
+    owner: User = get_object_or_404(User, pk=self.kwargs["pk"])
+KeyError: 'pk'
+2025-03-09 07:52:16,942 [ERROR] django.request: Internal Server Error: /en/shop/orders/user_orders_list/
+Traceback (most recent call last):
+  File "/home/zeus/.local/lib/python3.10/site-packages/django/core/handlers/exception.py", line 55, in inner
+    response = get_response(request)
+  File "/home/zeus/.local/lib/python3.10/site-packages/django/core/handlers/base.py", line 197, in _get_response
+    response = wrapped_callback(request, *callback_args, **callback_kwargs)
+  File "/home/zeus/.local/lib/python3.10/site-packages/django/views/generic/base.py", line 104, in view
+    return self.dispatch(request, *args, **kwargs)
+  File "/home/zeus/.local/lib/python3.10/site-packages/django/contrib/auth/mixins.py", line 73, in dispatch
+    return super().dispatch(request, *args, **kwargs)
+  File "/home/zeus/.local/lib/python3.10/site-packages/django/views/generic/base.py", line 143, in dispatch
+    return handler(request, *args, **kwargs)
+  File "/home/zeus/.local/lib/python3.10/site-packages/django/views/generic/list.py", line 154, in get
+    self.object_list = self.get_queryset()
+  File "/home/zeus/PycharmProjects/python_django/my_site/shopapp/views.py", line 374, in get_queryset
+    owner: User = get_object_or_404(User, pk=self.kwargs["pk"])
+KeyError: 'pk'
+2025-03-09 07:52:53,606 [INFO] django.utils.autoreload: /home/zeus/PycharmProjects/python_django/my_site/shopapp/views.py changed, reloading.
+2025-03-09 07:52:54,246 [INFO] django.utils.autoreload: Watching for file changes with StatReloader
+2025-03-09 07:52:54,660 [ERROR] django.request: Internal Server Error: /en/shop/orders/user_orders_list/
+Traceback (most recent call last):
+  File "/home/zeus/.local/lib/python3.10/site-packages/django/core/handlers/exception.py", line 55, in inner
+    response = get_response(request)
+  File "/home/zeus/.local/lib/python3.10/site-packages/django/core/handlers/base.py", line 197, in _get_response
+    response = wrapped_callback(request, *callback_args, **callback_kwargs)
+  File "/home/zeus/.local/lib/python3.10/site-packages/django/views/generic/base.py", line 104, in view
+    return self.dispatch(request, *args, **kwargs)
+  File "/home/zeus/.local/lib/python3.10/site-packages/django/contrib/auth/mixins.py", line 73, in dispatch
+    return super().dispatch(request, *args, **kwargs)
+  File "/home/zeus/.local/lib/python3.10/site-packages/django/views/generic/base.py", line 143, in dispatch
+    return handler(request, *args, **kwargs)
+  File "/home/zeus/.local/lib/python3.10/site-packages/django/views/generic/list.py", line 154, in get
+    self.object_list = self.get_queryset()
+  File "/home/zeus/PycharmProjects/python_django/my_site/shopapp/views.py", line 374, in get_queryset
+    owner: User = get_object_or_404(User, pk=self.kwargs["id_user"])
+KeyError: 'id_user'
+2025-03-09 07:52:55,508 [ERROR] django.request: Internal Server Error: /en/shop/orders/user_orders_list/
+Traceback (most recent call last):
+  File "/home/zeus/.local/lib/python3.10/site-packages/django/core/handlers/exception.py", line 55, in inner
+    response = get_response(request)
+  File "/home/zeus/.local/lib/python3.10/site-packages/django/core/handlers/base.py", line 197, in _get_response
+    response = wrapped_callback(request, *callback_args, **callback_kwargs)
+  File "/home/zeus/.local/lib/python3.10/site-packages/django/views/generic/base.py", line 104, in view
+    return self.dispatch(request, *args, **kwargs)
+  File "/home/zeus/.local/lib/python3.10/site-packages/django/contrib/auth/mixins.py", line 73, in dispatch
+    return super().dispatch(request, *args, **kwargs)
+  File "/home/zeus/.local/lib/python3.10/site-packages/django/views/generic/base.py", line 143, in dispatch
+    return handler(request, *args, **kwargs)
+  File "/home/zeus/.local/lib/python3.10/site-packages/django/views/generic/list.py", line 154, in get
+    self.object_list = self.get_queryset()
+  File "/home/zeus/PycharmProjects/python_django/my_site/shopapp/views.py", line 374, in get_queryset
+    owner: User = get_object_or_404(User, pk=self.kwargs["id_user"])
+KeyError: 'id_user'
+2025-03-09 07:53:06,843 [INFO] django.utils.autoreload: /home/zeus/PycharmProjects/python_django/my_site/shopapp/views.py changed, reloading.
+2025-03-09 07:53:07,352 [INFO] django.utils.autoreload: Watching for file changes with StatReloader
+2025-03-09 07:53:30,038 [INFO] django.utils.autoreload: /home/zeus/PycharmProjects/python_django/my_site/shopapp/views.py changed, reloading.
+2025-03-09 07:53:30,356 [INFO] django.utils.autoreload: Watching for file changes with StatReloader
+2025-03-09 07:53:30,842 [ERROR] django.request: Internal Server Error: /en/shop/orders/user_orders_list/
+Traceback (most recent call last):
+  File "/home/zeus/.local/lib/python3.10/site-packages/django/core/handlers/exception.py", line 55, in inner
+    response = get_response(request)
+  File "/home/zeus/.local/lib/python3.10/site-packages/django/core/handlers/base.py", line 197, in _get_response
+    response = wrapped_callback(request, *callback_args, **callback_kwargs)
+  File "/home/zeus/.local/lib/python3.10/site-packages/django/views/generic/base.py", line 104, in view
+    return self.dispatch(request, *args, **kwargs)
+  File "/home/zeus/.local/lib/python3.10/site-packages/django/contrib/auth/mixins.py", line 73, in dispatch
+    return super().dispatch(request, *args, **kwargs)
+  File "/home/zeus/.local/lib/python3.10/site-packages/django/views/generic/base.py", line 143, in dispatch
+    return handler(request, *args, **kwargs)
+  File "/home/zeus/.local/lib/python3.10/site-packages/django/views/generic/list.py", line 154, in get
+    self.object_list = self.get_queryset()
+  File "/home/zeus/PycharmProjects/python_django/my_site/shopapp/views.py", line 374, in get_queryset
+    owner: User = get_object_or_404(User, pk=self.kwargs[1])
+KeyError: 1
+2025-03-09 07:53:31,492 [ERROR] django.request: Internal Server Error: /en/shop/orders/user_orders_list/
+Traceback (most recent call last):
+  File "/home/zeus/.local/lib/python3.10/site-packages/django/core/handlers/exception.py", line 55, in inner
+    response = get_response(request)
+  File "/home/zeus/.local/lib/python3.10/site-packages/django/core/handlers/base.py", line 197, in _get_response
+    response = wrapped_callback(request, *callback_args, **callback_kwargs)
+  File "/home/zeus/.local/lib/python3.10/site-packages/django/views/generic/base.py", line 104, in view
+    return self.dispatch(request, *args, **kwargs)
+  File "/home/zeus/.local/lib/python3.10/site-packages/django/contrib/auth/mixins.py", line 73, in dispatch
+    return super().dispatch(request, *args, **kwargs)
+  File "/home/zeus/.local/lib/python3.10/site-packages/django/views/generic/base.py", line 143, in dispatch
+    return handler(request, *args, **kwargs)
+  File "/home/zeus/.local/lib/python3.10/site-packages/django/views/generic/list.py", line 154, in get
+    self.object_list = self.get_queryset()
+  File "/home/zeus/PycharmProjects/python_django/my_site/shopapp/views.py", line 374, in get_queryset
+    owner: User = get_object_or_404(User, pk=self.kwargs[1])
+KeyError: 1
+2025-03-09 07:54:20,318 [INFO] django.utils.autoreload: /home/zeus/PycharmProjects/python_django/my_site/shopapp/views.py changed, reloading.
+2025-03-09 07:54:20,634 [INFO] django.utils.autoreload: Watching for file changes with StatReloader
+2025-03-09 07:55:00,537 [INFO] django.utils.autoreload: /home/zeus/PycharmProjects/python_django/my_site/shopapp/views.py changed, reloading.
+2025-03-09 07:55:01,061 [INFO] django.utils.autoreload: Watching for file changes with StatReloader
+2025-03-09 07:55:02,679 [ERROR] django.request: Internal Server Error: /en/shop/orders/user_orders_list/
+Traceback (most recent call last):
+  File "/home/zeus/.local/lib/python3.10/site-packages/django/core/handlers/exception.py", line 55, in inner
+    response = get_response(request)
+  File "/home/zeus/.local/lib/python3.10/site-packages/django/core/handlers/base.py", line 197, in _get_response
+    response = wrapped_callback(request, *callback_args, **callback_kwargs)
+  File "/home/zeus/.local/lib/python3.10/site-packages/django/views/generic/base.py", line 104, in view
+    return self.dispatch(request, *args, **kwargs)
+  File "/home/zeus/.local/lib/python3.10/site-packages/django/contrib/auth/mixins.py", line 73, in dispatch
+    return super().dispatch(request, *args, **kwargs)
+  File "/home/zeus/.local/lib/python3.10/site-packages/django/views/generic/base.py", line 143, in dispatch
+    return handler(request, *args, **kwargs)
+  File "/home/zeus/.local/lib/python3.10/site-packages/django/views/generic/list.py", line 154, in get
+    self.object_list = self.get_queryset()
+  File "/home/zeus/PycharmProjects/python_django/my_site/shopapp/views.py", line 374, in get_queryset
+    owner: User = get_object_or_404(User, pk=self.kwargs["auth_user.id"])
+KeyError: 'auth_user.id'
+2025-03-09 07:55:03,860 [ERROR] django.request: Internal Server Error: /en/shop/orders/user_orders_list/
+Traceback (most recent call last):
+  File "/home/zeus/.local/lib/python3.10/site-packages/django/core/handlers/exception.py", line 55, in inner
+    response = get_response(request)
+  File "/home/zeus/.local/lib/python3.10/site-packages/django/core/handlers/base.py", line 197, in _get_response
+    response = wrapped_callback(request, *callback_args, **callback_kwargs)
+  File "/home/zeus/.local/lib/python3.10/site-packages/django/views/generic/base.py", line 104, in view
+    return self.dispatch(request, *args, **kwargs)
+  File "/home/zeus/.local/lib/python3.10/site-packages/django/contrib/auth/mixins.py", line 73, in dispatch
+    return super().dispatch(request, *args, **kwargs)
+  File "/home/zeus/.local/lib/python3.10/site-packages/django/views/generic/base.py", line 143, in dispatch
+    return handler(request, *args, **kwargs)
+  File "/home/zeus/.local/lib/python3.10/site-packages/django/views/generic/list.py", line 154, in get
+    self.object_list = self.get_queryset()
+  File "/home/zeus/PycharmProjects/python_django/my_site/shopapp/views.py", line 374, in get_queryset
+    owner: User = get_object_or_404(User, pk=self.kwargs["auth_user.id"])
+KeyError: 'auth_user.id'
+2025-03-09 07:55:27,402 [INFO] django.utils.autoreload: /home/zeus/PycharmProjects/python_django/my_site/shopapp/views.py changed, reloading.
+2025-03-09 07:55:28,396 [INFO] django.utils.autoreload: Watching for file changes with StatReloader
+2025-03-09 07:55:29,263 [ERROR] django.request: Internal Server Error: /en/shop/orders/user_orders_list/
+Traceback (most recent call last):
+  File "/home/zeus/.local/lib/python3.10/site-packages/django/core/handlers/exception.py", line 55, in inner
+    response = get_response(request)
+  File "/home/zeus/.local/lib/python3.10/site-packages/django/core/handlers/base.py", line 197, in _get_response
+    response = wrapped_callback(request, *callback_args, **callback_kwargs)
+  File "/home/zeus/.local/lib/python3.10/site-packages/django/views/generic/base.py", line 104, in view
+    return self.dispatch(request, *args, **kwargs)
+  File "/home/zeus/.local/lib/python3.10/site-packages/django/contrib/auth/mixins.py", line 73, in dispatch
+    return super().dispatch(request, *args, **kwargs)
+  File "/home/zeus/.local/lib/python3.10/site-packages/django/views/generic/base.py", line 143, in dispatch
+    return handler(request, *args, **kwargs)
+  File "/home/zeus/.local/lib/python3.10/site-packages/django/views/generic/list.py", line 154, in get
+    self.object_list = self.get_queryset()
+  File "/home/zeus/PycharmProjects/python_django/my_site/shopapp/views.py", line 374, in get_queryset
+    owner: User = get_object_or_404(User, pk=self.kwargs["user.id"])
+KeyError: 'user.id'
+2025-03-09 07:55:58,409 [INFO] django.utils.autoreload: /home/zeus/PycharmProjects/python_django/my_site/shopapp/views.py changed, reloading.
+2025-03-09 07:55:58,936 [INFO] django.utils.autoreload: Watching for file changes with StatReloader
+2025-03-09 07:55:59,852 [ERROR] django.request: Internal Server Error: /en/shop/orders/user_orders_list/
+Traceback (most recent call last):
+  File "/home/zeus/.local/lib/python3.10/site-packages/django/core/handlers/exception.py", line 55, in inner
+    response = get_response(request)
+  File "/home/zeus/.local/lib/python3.10/site-packages/django/core/handlers/base.py", line 197, in _get_response
+    response = wrapped_callback(request, *callback_args, **callback_kwargs)
+  File "/home/zeus/.local/lib/python3.10/site-packages/django/views/generic/base.py", line 104, in view
+    return self.dispatch(request, *args, **kwargs)
+  File "/home/zeus/.local/lib/python3.10/site-packages/django/contrib/auth/mixins.py", line 73, in dispatch
+    return super().dispatch(request, *args, **kwargs)
+  File "/home/zeus/.local/lib/python3.10/site-packages/django/views/generic/base.py", line 143, in dispatch
+    return handler(request, *args, **kwargs)
+  File "/home/zeus/.local/lib/python3.10/site-packages/django/views/generic/list.py", line 154, in get
+    self.object_list = self.get_queryset()
+  File "/home/zeus/PycharmProjects/python_django/my_site/shopapp/views.py", line 374, in get_queryset
+    owner: User = get_object_or_404(User)
+  File "/home/zeus/.local/lib/python3.10/site-packages/django/shortcuts.py", line 86, in get_object_or_404
+    return queryset.get(*args, **kwargs)
+  File "/home/zeus/.local/lib/python3.10/site-packages/django/db/models/query.py", line 652, in get
+    raise self.model.MultipleObjectsReturned(
+django.contrib.auth.models.User.MultipleObjectsReturned: get() returned more than one User -- it returned 3!
+2025-03-09 07:56:38,834 [INFO] django.utils.autoreload: /home/zeus/PycharmProjects/python_django/my_site/shopapp/views.py changed, reloading.
+2025-03-09 07:56:39,557 [INFO] django.utils.autoreload: Watching for file changes with StatReloader
+2025-03-09 07:57:57,837 [INFO] django.utils.autoreload: /home/zeus/PycharmProjects/python_django/my_site/shopapp/views.py changed, reloading.
+2025-03-09 07:57:58,342 [INFO] django.utils.autoreload: Watching for file changes with StatReloader
+2025-03-09 07:57:58,966 [ERROR] django.request: Internal Server Error: /en/shop/orders/user_orders_list/
+Traceback (most recent call last):
+  File "/home/zeus/.local/lib/python3.10/site-packages/django/template/base.py", line 510, in parse
+    compile_func = self.tags[command]
+KeyError: 'endblock'
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/home/zeus/.local/lib/python3.10/site-packages/django/core/handlers/exception.py", line 55, in inner
+    response = get_response(request)
+  File "/home/zeus/.local/lib/python3.10/site-packages/django/core/handlers/base.py", line 220, in _get_response
+    response = response.render()
+  File "/home/zeus/.local/lib/python3.10/site-packages/django/template/response.py", line 114, in render
+    self.content = self.rendered_content
+  File "/home/zeus/.local/lib/python3.10/site-packages/django/template/response.py", line 90, in rendered_content
+    template = self.resolve_template(self.template_name)
+  File "/home/zeus/.local/lib/python3.10/site-packages/django/template/response.py", line 72, in resolve_template
+    return select_template(template, using=self.using)
+  File "/home/zeus/.local/lib/python3.10/site-packages/django/template/loader.py", line 42, in select_template
+    return engine.get_template(template_name)
+  File "/home/zeus/.local/lib/python3.10/site-packages/django/template/backends/django.py", line 79, in get_template
+    return Template(self.engine.get_template(template_name), self)
+  File "/home/zeus/.local/lib/python3.10/site-packages/django/template/engine.py", line 177, in get_template
+    template, origin = self.find_template(template_name)
+  File "/home/zeus/.local/lib/python3.10/site-packages/django/template/engine.py", line 159, in find_template
+    template = loader.get_template(name, skip=skip)
+  File "/home/zeus/.local/lib/python3.10/site-packages/django/template/loaders/cached.py", line 57, in get_template
+    template = super().get_template(template_name, skip)
+  File "/home/zeus/.local/lib/python3.10/site-packages/django/template/loaders/base.py", line 28, in get_template
+    return Template(
+  File "/home/zeus/.local/lib/python3.10/site-packages/django/template/base.py", line 154, in __init__
+    self.nodelist = self.compile_nodelist()
+  File "/home/zeus/.local/lib/python3.10/site-packages/django/template/base.py", line 196, in compile_nodelist
+    nodelist = parser.parse()
+  File "/home/zeus/.local/lib/python3.10/site-packages/django/template/base.py", line 518, in parse
+    raise self.error(token, e)
+  File "/home/zeus/.local/lib/python3.10/site-packages/django/template/base.py", line 516, in parse
+    compiled_result = compile_func(self, token)
+  File "/home/zeus/.local/lib/python3.10/site-packages/django/template/loader_tags.py", line 295, in do_extends
+    nodelist = parser.parse()
+  File "/home/zeus/.local/lib/python3.10/site-packages/django/template/base.py", line 518, in parse
+    raise self.error(token, e)
+  File "/home/zeus/.local/lib/python3.10/site-packages/django/template/base.py", line 516, in parse
+    compiled_result = compile_func(self, token)
+  File "/home/zeus/.local/lib/python3.10/site-packages/django/template/defaulttags.py", line 962, in do_if
+    nodelist = parser.parse(("elif", "else", "endif"))
+  File "/home/zeus/.local/lib/python3.10/site-packages/django/template/base.py", line 518, in parse
+    raise self.error(token, e)
+  File "/home/zeus/.local/lib/python3.10/site-packages/django/template/base.py", line 516, in parse
+    compiled_result = compile_func(self, token)
+  File "/home/zeus/.local/lib/python3.10/site-packages/django/template/loader_tags.py", line 234, in do_block
+    nodelist = parser.parse(("endblock",))
+  File "/home/zeus/.local/lib/python3.10/site-packages/django/template/base.py", line 518, in parse
+    raise self.error(token, e)
+  File "/home/zeus/.local/lib/python3.10/site-packages/django/template/base.py", line 516, in parse
+    compiled_result = compile_func(self, token)
+  File "/home/zeus/.local/lib/python3.10/site-packages/django/template/defaulttags.py", line 962, in do_if
+    nodelist = parser.parse(("elif", "else", "endif"))
+  File "/home/zeus/.local/lib/python3.10/site-packages/django/template/base.py", line 512, in parse
+    self.invalid_block_tag(token, command, parse_until)
+  File "/home/zeus/.local/lib/python3.10/site-packages/django/template/base.py", line 563, in invalid_block_tag
+    raise self.error(
+django.template.exceptions.TemplateSyntaxError: Invalid block tag on line 14: 'endblock', expected 'elif', 'else' or 'endif'. Did you forget to register or load this tag?
+2025-03-09 07:59:04,260 [ERROR] django.request: Internal Server Error: /en/shop/orders/user_orders_list/
+Traceback (most recent call last):
+  File "/home/zeus/.local/lib/python3.10/site-packages/django/template/base.py", line 510, in parse
+    compile_func = self.tags[command]
+KeyError: 'endblock'
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/home/zeus/.local/lib/python3.10/site-packages/django/core/handlers/exception.py", line 55, in inner
+    response = get_response(request)
+  File "/home/zeus/.local/lib/python3.10/site-packages/django/core/handlers/base.py", line 220, in _get_response
+    response = response.render()
+  File "/home/zeus/.local/lib/python3.10/site-packages/django/template/response.py", line 114, in render
+    self.content = self.rendered_content
+  File "/home/zeus/.local/lib/python3.10/site-packages/django/template/response.py", line 90, in rendered_content
+    template = self.resolve_template(self.template_name)
+  File "/home/zeus/.local/lib/python3.10/site-packages/django/template/response.py", line 72, in resolve_template
+    return select_template(template, using=self.using)
+  File "/home/zeus/.local/lib/python3.10/site-packages/django/template/loader.py", line 42, in select_template
+    return engine.get_template(template_name)
+  File "/home/zeus/.local/lib/python3.10/site-packages/django/template/backends/django.py", line 79, in get_template
+    return Template(self.engine.get_template(template_name), self)
+  File "/home/zeus/.local/lib/python3.10/site-packages/django/template/engine.py", line 177, in get_template
+    template, origin = self.find_template(template_name)
+  File "/home/zeus/.local/lib/python3.10/site-packages/django/template/engine.py", line 159, in find_template
+    template = loader.get_template(name, skip=skip)
+  File "/home/zeus/.local/lib/python3.10/site-packages/django/template/loaders/cached.py", line 57, in get_template
+    template = super().get_template(template_name, skip)
+  File "/home/zeus/.local/lib/python3.10/site-packages/django/template/loaders/base.py", line 28, in get_template
+    return Template(
+  File "/home/zeus/.local/lib/python3.10/site-packages/django/template/base.py", line 154, in __init__
+    self.nodelist = self.compile_nodelist()
+  File "/home/zeus/.local/lib/python3.10/site-packages/django/template/base.py", line 196, in compile_nodelist
+    nodelist = parser.parse()
+  File "/home/zeus/.local/lib/python3.10/site-packages/django/template/base.py", line 518, in parse
+    raise self.error(token, e)
+  File "/home/zeus/.local/lib/python3.10/site-packages/django/template/base.py", line 516, in parse
+    compiled_result = compile_func(self, token)
+  File "/home/zeus/.local/lib/python3.10/site-packages/django/template/loader_tags.py", line 295, in do_extends
+    nodelist = parser.parse()
+  File "/home/zeus/.local/lib/python3.10/site-packages/django/template/base.py", line 518, in parse
+    raise self.error(token, e)
+  File "/home/zeus/.local/lib/python3.10/site-packages/django/template/base.py", line 516, in parse
+    compiled_result = compile_func(self, token)
+  File "/home/zeus/.local/lib/python3.10/site-packages/django/template/loader_tags.py", line 234, in do_block
+    nodelist = parser.parse(("endblock",))
+  File "/home/zeus/.local/lib/python3.10/site-packages/django/template/base.py", line 518, in parse
+    raise self.error(token, e)
+  File "/home/zeus/.local/lib/python3.10/site-packages/django/template/base.py", line 516, in parse
+    compiled_result = compile_func(self, token)
+  File "/home/zeus/.local/lib/python3.10/site-packages/django/template/defaulttags.py", line 962, in do_if
+    nodelist = parser.parse(("elif", "else", "endif"))
+  File "/home/zeus/.local/lib/python3.10/site-packages/django/template/base.py", line 512, in parse
+    self.invalid_block_tag(token, command, parse_until)
+  File "/home/zeus/.local/lib/python3.10/site-packages/django/template/base.py", line 563, in invalid_block_tag
+    raise self.error(
+django.template.exceptions.TemplateSyntaxError: Invalid block tag on line 12: 'endblock', expected 'elif', 'else' or 'endif'. Did you forget to register or load this tag?
+2025-03-09 07:59:04,397 [WARNING] django.request: Not Found: /favicon.ico
+2025-03-09 07:59:41,452 [ERROR] django.request: Internal Server Error: /en/shop/orders/user_orders_list/
+Traceback (most recent call last):
+  File "/home/zeus/.local/lib/python3.10/site-packages/django/template/backends/django.py", line 107, in render
+    return self.template.render(context)
+  File "/home/zeus/.local/lib/python3.10/site-packages/django/template/base.py", line 171, in render
+    return self._render(context)
+  File "/home/zeus/.local/lib/python3.10/site-packages/django/test/utils.py", line 114, in instrumented_test_render
+    return self.nodelist.render(context)
+  File "/home/zeus/.local/lib/python3.10/site-packages/django/template/base.py", line 1008, in render
+    return SafeString("".join([node.render_annotated(context) for node in self]))
+  File "/home/zeus/.local/lib/python3.10/site-packages/django/template/base.py", line 1008, in <listcomp>
+    return SafeString("".join([node.render_annotated(context) for node in self]))
+  File "/home/zeus/.local/lib/python3.10/site-packages/django/template/base.py", line 969, in render_annotated
+    return self.render(context)
+  File "/home/zeus/.local/lib/python3.10/site-packages/django/template/loader_tags.py", line 134, in render
+    compiled_parent = self.get_parent(context)
+  File "/home/zeus/.local/lib/python3.10/site-packages/django/template/loader_tags.py", line 131, in get_parent
+    return self.find_template(parent, context)
+  File "/home/zeus/.local/lib/python3.10/site-packages/django/template/loader_tags.py", line 109, in find_template
+    template, origin = context.template.engine.find_template(
+  File "/home/zeus/.local/lib/python3.10/site-packages/django/template/engine.py", line 163, in find_template
+    raise TemplateDoesNotExist(name, tried=tried)
+django.template.exceptions.TemplateDoesNotExist: base.html
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/home/zeus/.local/lib/python3.10/site-packages/django/core/handlers/exception.py", line 55, in inner
+    response = get_response(request)
+  File "/home/zeus/.local/lib/python3.10/site-packages/django/core/handlers/base.py", line 220, in _get_response
+    response = response.render()
+  File "/home/zeus/.local/lib/python3.10/site-packages/django/template/response.py", line 114, in render
+    self.content = self.rendered_content
+  File "/home/zeus/.local/lib/python3.10/site-packages/django/template/response.py", line 92, in rendered_content
+    return template.render(context, self._request)
+  File "/home/zeus/.local/lib/python3.10/site-packages/django/template/backends/django.py", line 109, in render
+    reraise(exc, self.backend)
+  File "/home/zeus/.local/lib/python3.10/site-packages/django/template/backends/django.py", line 130, in reraise
+    raise new from exc
+django.template.exceptions.TemplateDoesNotExist: base.html
+2025-03-09 07:59:41,624 [WARNING] django.request: Not Found: /favicon.ico
+2025-03-09 08:00:30,100 [WARNING] django.request: Not Found: /favicon.ico
+2025-03-09 08:01:26,023 [ERROR] django.request: Internal Server Error: /en/shop/orders/user_orders_list/
+Traceback (most recent call last):
+  File "/home/zeus/.local/lib/python3.10/site-packages/django/template/base.py", line 510, in parse
+    compile_func = self.tags[command]
+KeyError: 'endif'
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/home/zeus/.local/lib/python3.10/site-packages/django/core/handlers/exception.py", line 55, in inner
+    response = get_response(request)
+  File "/home/zeus/.local/lib/python3.10/site-packages/django/core/handlers/base.py", line 220, in _get_response
+    response = response.render()
+  File "/home/zeus/.local/lib/python3.10/site-packages/django/template/response.py", line 114, in render
+    self.content = self.rendered_content
+  File "/home/zeus/.local/lib/python3.10/site-packages/django/template/response.py", line 90, in rendered_content
+    template = self.resolve_template(self.template_name)
+  File "/home/zeus/.local/lib/python3.10/site-packages/django/template/response.py", line 72, in resolve_template
+    return select_template(template, using=self.using)
+  File "/home/zeus/.local/lib/python3.10/site-packages/django/template/loader.py", line 42, in select_template
+    return engine.get_template(template_name)
+  File "/home/zeus/.local/lib/python3.10/site-packages/django/template/backends/django.py", line 79, in get_template
+    return Template(self.engine.get_template(template_name), self)
+  File "/home/zeus/.local/lib/python3.10/site-packages/django/template/engine.py", line 177, in get_template
+    template, origin = self.find_template(template_name)
+  File "/home/zeus/.local/lib/python3.10/site-packages/django/template/engine.py", line 159, in find_template
+    template = loader.get_template(name, skip=skip)
+  File "/home/zeus/.local/lib/python3.10/site-packages/django/template/loaders/cached.py", line 57, in get_template
+    template = super().get_template(template_name, skip)
+  File "/home/zeus/.local/lib/python3.10/site-packages/django/template/loaders/base.py", line 28, in get_template
+    return Template(
+  File "/home/zeus/.local/lib/python3.10/site-packages/django/template/base.py", line 154, in __init__
+    self.nodelist = self.compile_nodelist()
+  File "/home/zeus/.local/lib/python3.10/site-packages/django/template/base.py", line 196, in compile_nodelist
+    nodelist = parser.parse()
+  File "/home/zeus/.local/lib/python3.10/site-packages/django/template/base.py", line 518, in parse
+    raise self.error(token, e)
+  File "/home/zeus/.local/lib/python3.10/site-packages/django/template/base.py", line 516, in parse
+    compiled_result = compile_func(self, token)
+  File "/home/zeus/.local/lib/python3.10/site-packages/django/template/loader_tags.py", line 295, in do_extends
+    nodelist = parser.parse()
+  File "/home/zeus/.local/lib/python3.10/site-packages/django/template/base.py", line 518, in parse
+    raise self.error(token, e)
+  File "/home/zeus/.local/lib/python3.10/site-packages/django/template/base.py", line 516, in parse
+    compiled_result = compile_func(self, token)
+  File "/home/zeus/.local/lib/python3.10/site-packages/django/template/loader_tags.py", line 234, in do_block
+    nodelist = parser.parse(("endblock",))
+  File "/home/zeus/.local/lib/python3.10/site-packages/django/template/base.py", line 518, in parse
+    raise self.error(token, e)
+  File "/home/zeus/.local/lib/python3.10/site-packages/django/template/base.py", line 516, in parse
+    compiled_result = compile_func(self, token)
+  File "/home/zeus/.local/lib/python3.10/site-packages/django/template/defaulttags.py", line 962, in do_if
+    nodelist = parser.parse(("elif", "else", "endif"))
+  File "/home/zeus/.local/lib/python3.10/site-packages/django/template/base.py", line 518, in parse
+    raise self.error(token, e)
+  File "/home/zeus/.local/lib/python3.10/site-packages/django/template/base.py", line 516, in parse
+    compiled_result = compile_func(self, token)
+  File "/home/zeus/.local/lib/python3.10/site-packages/django/template/defaulttags.py", line 862, in do_for
+    nodelist_loop = parser.parse(
+  File "/home/zeus/.local/lib/python3.10/site-packages/django/template/base.py", line 512, in parse
+    self.invalid_block_tag(token, command, parse_until)
+  File "/home/zeus/.local/lib/python3.10/site-packages/django/template/base.py", line 563, in invalid_block_tag
+    raise self.error(
+django.template.exceptions.TemplateSyntaxError: Invalid block tag on line 14: 'endif', expected 'empty' or 'endfor'. Did you forget to register or load this tag?
+2025-03-09 13:05:11,488 [WARNING] django.request: Not Found: /favicon.ico
+2025-03-09 13:09:48,509 [WARNING] django.request: Not Found: /favicon.ico
+2025-03-09 13:10:00,664 [WARNING] django.request: Not Found: /favicon.ico
+2025-03-09 13:10:20,387 [WARNING] django.request: Not Found: /favicon.ico
+2025-03-09 13:10:50,276 [WARNING] django.request: Not Found: /favicon.ico
+2025-03-09 13:12:12,101 [INFO] django.utils.autoreload: /home/zeus/PycharmProjects/python_django/my_site/shopapp/views.py changed, reloading.
+2025-03-09 13:12:13,022 [INFO] django.utils.autoreload: Watching for file changes with StatReloader
+2025-03-09 13:12:13,948 [ERROR] django.request: Internal Server Error: /en/shop/orders/user_orders_list/
+Traceback (most recent call last):
+  File "/home/zeus/.local/lib/python3.10/site-packages/django/core/handlers/exception.py", line 55, in inner
+    response = get_response(request)
+  File "/home/zeus/.local/lib/python3.10/site-packages/django/core/handlers/base.py", line 197, in _get_response
+    response = wrapped_callback(request, *callback_args, **callback_kwargs)
+  File "/home/zeus/.local/lib/python3.10/site-packages/django/views/generic/base.py", line 104, in view
+    return self.dispatch(request, *args, **kwargs)
+  File "/home/zeus/.local/lib/python3.10/site-packages/django/contrib/auth/mixins.py", line 73, in dispatch
+    return super().dispatch(request, *args, **kwargs)
+  File "/home/zeus/.local/lib/python3.10/site-packages/django/views/generic/base.py", line 143, in dispatch
+    return handler(request, *args, **kwargs)
+  File "/home/zeus/.local/lib/python3.10/site-packages/django/views/generic/list.py", line 154, in get
+    self.object_list = self.get_queryset()
+  File "/home/zeus/PycharmProjects/python_django/my_site/shopapp/views.py", line 374, in get_queryset
+    owner: User = get_object_or_404(User, pk=self.kwargs["user_id"])
+KeyError: 'user_id'
+2025-03-09 13:13:14,720 [WARNING] django.request: Not Found: /favicon.ico
+2025-03-09 13:13:20,241 [WARNING] django.request: Not Found: /favicon.ico
+2025-03-09 13:13:28,277 [ERROR] django.request: Internal Server Error: /en/shop/orders/user_orders_list/
+Traceback (most recent call last):
+  File "/home/zeus/.local/lib/python3.10/site-packages/django/core/handlers/exception.py", line 55, in inner
+    response = get_response(request)
+  File "/home/zeus/.local/lib/python3.10/site-packages/django/core/handlers/base.py", line 197, in _get_response
+    response = wrapped_callback(request, *callback_args, **callback_kwargs)
+  File "/home/zeus/.local/lib/python3.10/site-packages/django/views/generic/base.py", line 104, in view
+    return self.dispatch(request, *args, **kwargs)
+  File "/home/zeus/.local/lib/python3.10/site-packages/django/contrib/auth/mixins.py", line 73, in dispatch
+    return super().dispatch(request, *args, **kwargs)
+  File "/home/zeus/.local/lib/python3.10/site-packages/django/views/generic/base.py", line 143, in dispatch
+    return handler(request, *args, **kwargs)
+  File "/home/zeus/.local/lib/python3.10/site-packages/django/views/generic/list.py", line 154, in get
+    self.object_list = self.get_queryset()
+  File "/home/zeus/PycharmProjects/python_django/my_site/shopapp/views.py", line 374, in get_queryset
+    owner: User = get_object_or_404(User, pk=self.kwargs["user_id"])
+KeyError: 'user_id'
+2025-03-09 13:13:28,804 [ERROR] django.request: Internal Server Error: /en/shop/orders/user_orders_list/
+Traceback (most recent call last):
+  File "/home/zeus/.local/lib/python3.10/site-packages/django/core/handlers/exception.py", line 55, in inner
+    response = get_response(request)
+  File "/home/zeus/.local/lib/python3.10/site-packages/django/core/handlers/base.py", line 197, in _get_response
+    response = wrapped_callback(request, *callback_args, **callback_kwargs)
+  File "/home/zeus/.local/lib/python3.10/site-packages/django/views/generic/base.py", line 104, in view
+    return self.dispatch(request, *args, **kwargs)
+  File "/home/zeus/.local/lib/python3.10/site-packages/django/contrib/auth/mixins.py", line 73, in dispatch
+    return super().dispatch(request, *args, **kwargs)
+  File "/home/zeus/.local/lib/python3.10/site-packages/django/views/generic/base.py", line 143, in dispatch
+    return handler(request, *args, **kwargs)
+  File "/home/zeus/.local/lib/python3.10/site-packages/django/views/generic/list.py", line 154, in get
+    self.object_list = self.get_queryset()
+  File "/home/zeus/PycharmProjects/python_django/my_site/shopapp/views.py", line 374, in get_queryset
+    owner: User = get_object_or_404(User, pk=self.kwargs["user_id"])
+KeyError: 'user_id'
+2025-03-09 13:13:29,210 [ERROR] django.request: Internal Server Error: /en/shop/orders/user_orders_list/
+Traceback (most recent call last):
+  File "/home/zeus/.local/lib/python3.10/site-packages/django/core/handlers/exception.py", line 55, in inner
+    response = get_response(request)
+  File "/home/zeus/.local/lib/python3.10/site-packages/django/core/handlers/base.py", line 197, in _get_response
+    response = wrapped_callback(request, *callback_args, **callback_kwargs)
+  File "/home/zeus/.local/lib/python3.10/site-packages/django/views/generic/base.py", line 104, in view
+    return self.dispatch(request, *args, **kwargs)
+  File "/home/zeus/.local/lib/python3.10/site-packages/django/contrib/auth/mixins.py", line 73, in dispatch
+    return super().dispatch(request, *args, **kwargs)
+  File "/home/zeus/.local/lib/python3.10/site-packages/django/views/generic/base.py", line 143, in dispatch
+    return handler(request, *args, **kwargs)
+  File "/home/zeus/.local/lib/python3.10/site-packages/django/views/generic/list.py", line 154, in get
+    self.object_list = self.get_queryset()
+  File "/home/zeus/PycharmProjects/python_django/my_site/shopapp/views.py", line 374, in get_queryset
+    owner: User = get_object_or_404(User, pk=self.kwargs["user_id"])
+KeyError: 'user_id'
+2025-03-09 13:14:58,718 [INFO] django.utils.autoreload: /home/zeus/PycharmProjects/python_django/my_site/shopapp/views.py changed, reloading.
+2025-03-09 13:14:59,026 [INFO] django.utils.autoreload: Watching for file changes with StatReloader
+2025-03-09 13:14:59,398 [ERROR] django.request: Internal Server Error: /en/shop/orders/user_orders_list/
+Traceback (most recent call last):
+  File "/home/zeus/.local/lib/python3.10/site-packages/django/core/handlers/exception.py", line 55, in inner
+    response = get_response(request)
+  File "/home/zeus/.local/lib/python3.10/site-packages/django/core/handlers/base.py", line 197, in _get_response
+    response = wrapped_callback(request, *callback_args, **callback_kwargs)
+  File "/home/zeus/.local/lib/python3.10/site-packages/django/views/generic/base.py", line 104, in view
+    return self.dispatch(request, *args, **kwargs)
+  File "/home/zeus/.local/lib/python3.10/site-packages/django/contrib/auth/mixins.py", line 73, in dispatch
+    return super().dispatch(request, *args, **kwargs)
+  File "/home/zeus/.local/lib/python3.10/site-packages/django/views/generic/base.py", line 143, in dispatch
+    return handler(request, *args, **kwargs)
+  File "/home/zeus/.local/lib/python3.10/site-packages/django/views/generic/list.py", line 154, in get
+    self.object_list = self.get_queryset()
+  File "/home/zeus/PycharmProjects/python_django/my_site/shopapp/views.py", line 374, in get_queryset
+    owner = get_object_or_404(User, pk=self.kwargs["user_id"])
+KeyError: 'user_id'
+2025-03-09 13:14:59,941 [ERROR] django.request: Internal Server Error: /en/shop/orders/user_orders_list/
+Traceback (most recent call last):
+  File "/home/zeus/.local/lib/python3.10/site-packages/django/core/handlers/exception.py", line 55, in inner
+    response = get_response(request)
+  File "/home/zeus/.local/lib/python3.10/site-packages/django/core/handlers/base.py", line 197, in _get_response
+    response = wrapped_callback(request, *callback_args, **callback_kwargs)
+  File "/home/zeus/.local/lib/python3.10/site-packages/django/views/generic/base.py", line 104, in view
+    return self.dispatch(request, *args, **kwargs)
+  File "/home/zeus/.local/lib/python3.10/site-packages/django/contrib/auth/mixins.py", line 73, in dispatch
+    return super().dispatch(request, *args, **kwargs)
+  File "/home/zeus/.local/lib/python3.10/site-packages/django/views/generic/base.py", line 143, in dispatch
+    return handler(request, *args, **kwargs)
+  File "/home/zeus/.local/lib/python3.10/site-packages/django/views/generic/list.py", line 154, in get
+    self.object_list = self.get_queryset()
+  File "/home/zeus/PycharmProjects/python_django/my_site/shopapp/views.py", line 374, in get_queryset
+    owner = get_object_or_404(User, pk=self.kwargs["user_id"])
+KeyError: 'user_id'
+2025-03-09 13:15:00,439 [ERROR] django.request: Internal Server Error: /en/shop/orders/user_orders_list/
+Traceback (most recent call last):
+  File "/home/zeus/.local/lib/python3.10/site-packages/django/core/handlers/exception.py", line 55, in inner
+    response = get_response(request)
+  File "/home/zeus/.local/lib/python3.10/site-packages/django/core/handlers/base.py", line 197, in _get_response
+    response = wrapped_callback(request, *callback_args, **callback_kwargs)
+  File "/home/zeus/.local/lib/python3.10/site-packages/django/views/generic/base.py", line 104, in view
+    return self.dispatch(request, *args, **kwargs)
+  File "/home/zeus/.local/lib/python3.10/site-packages/django/contrib/auth/mixins.py", line 73, in dispatch
+    return super().dispatch(request, *args, **kwargs)
+  File "/home/zeus/.local/lib/python3.10/site-packages/django/views/generic/base.py", line 143, in dispatch
+    return handler(request, *args, **kwargs)
+  File "/home/zeus/.local/lib/python3.10/site-packages/django/views/generic/list.py", line 154, in get
+    self.object_list = self.get_queryset()
+  File "/home/zeus/PycharmProjects/python_django/my_site/shopapp/views.py", line 374, in get_queryset
+    owner = get_object_or_404(User, pk=self.kwargs["user_id"])
+KeyError: 'user_id'
+2025-03-09 13:15:00,828 [ERROR] django.request: Internal Server Error: /en/shop/orders/user_orders_list/
+Traceback (most recent call last):
+  File "/home/zeus/.local/lib/python3.10/site-packages/django/core/handlers/exception.py", line 55, in inner
+    response = get_response(request)
+  File "/home/zeus/.local/lib/python3.10/site-packages/django/core/handlers/base.py", line 197, in _get_response
+    response = wrapped_callback(request, *callback_args, **callback_kwargs)
+  File "/home/zeus/.local/lib/python3.10/site-packages/django/views/generic/base.py", line 104, in view
+    return self.dispatch(request, *args, **kwargs)
+  File "/home/zeus/.local/lib/python3.10/site-packages/django/contrib/auth/mixins.py", line 73, in dispatch
+    return super().dispatch(request, *args, **kwargs)
+  File "/home/zeus/.local/lib/python3.10/site-packages/django/views/generic/base.py", line 143, in dispatch
+    return handler(request, *args, **kwargs)
+  File "/home/zeus/.local/lib/python3.10/site-packages/django/views/generic/list.py", line 154, in get
+    self.object_list = self.get_queryset()
+  File "/home/zeus/PycharmProjects/python_django/my_site/shopapp/views.py", line 374, in get_queryset
+    owner = get_object_or_404(User, pk=self.kwargs["user_id"])
+KeyError: 'user_id'
+2025-03-09 13:15:22,604 [INFO] django.utils.autoreload: /home/zeus/PycharmProjects/python_django/my_site/shopapp/views.py changed, reloading.
+2025-03-09 13:15:22,892 [INFO] django.utils.autoreload: Watching for file changes with StatReloader
+2025-03-09 13:15:57,602 [ERROR] django.request: Internal Server Error: /en/shop/orders/user_orders_list/
+Traceback (most recent call last):
+  File "/home/zeus/.local/lib/python3.10/site-packages/django/core/handlers/exception.py", line 55, in inner
+    response = get_response(request)
+  File "/home/zeus/.local/lib/python3.10/site-packages/django/core/handlers/base.py", line 197, in _get_response
+    response = wrapped_callback(request, *callback_args, **callback_kwargs)
+  File "/home/zeus/.local/lib/python3.10/site-packages/django/views/generic/base.py", line 104, in view
+    return self.dispatch(request, *args, **kwargs)
+  File "/home/zeus/.local/lib/python3.10/site-packages/django/contrib/auth/mixins.py", line 73, in dispatch
+    return super().dispatch(request, *args, **kwargs)
+  File "/home/zeus/.local/lib/python3.10/site-packages/django/views/generic/base.py", line 143, in dispatch
+    return handler(request, *args, **kwargs)
+  File "/home/zeus/.local/lib/python3.10/site-packages/django/views/generic/list.py", line 154, in get
+    self.object_list = self.get_queryset()
+  File "/home/zeus/PycharmProjects/python_django/my_site/shopapp/views.py", line 374, in get_queryset
+    owner: User = get_object_or_404(User, pk=self.kwargs["id"])
+KeyError: 'user_id'
+2025-03-09 13:15:57,735 [INFO] django.utils.autoreload: /home/zeus/PycharmProjects/python_django/my_site/shopapp/views.py changed, reloading.
+2025-03-09 13:15:58,030 [INFO] django.utils.autoreload: Watching for file changes with StatReloader
+2025-03-09 13:15:58,300 [ERROR] django.request: Internal Server Error: /en/shop/orders/user_orders_list/
+Traceback (most recent call last):
+  File "/home/zeus/.local/lib/python3.10/site-packages/django/core/handlers/exception.py", line 55, in inner
+    response = get_response(request)
+  File "/home/zeus/.local/lib/python3.10/site-packages/django/core/handlers/base.py", line 197, in _get_response
+    response = wrapped_callback(request, *callback_args, **callback_kwargs)
+  File "/home/zeus/.local/lib/python3.10/site-packages/django/views/generic/base.py", line 104, in view
+    return self.dispatch(request, *args, **kwargs)
+  File "/home/zeus/.local/lib/python3.10/site-packages/django/contrib/auth/mixins.py", line 73, in dispatch
+    return super().dispatch(request, *args, **kwargs)
+  File "/home/zeus/.local/lib/python3.10/site-packages/django/views/generic/base.py", line 143, in dispatch
+    return handler(request, *args, **kwargs)
+  File "/home/zeus/.local/lib/python3.10/site-packages/django/views/generic/list.py", line 154, in get
+    self.object_list = self.get_queryset()
+  File "/home/zeus/PycharmProjects/python_django/my_site/shopapp/views.py", line 374, in get_queryset
+    owner: User = get_object_or_404(User, pk=self.kwargs["id"])
+KeyError: 'id'
+2025-03-09 13:15:59,289 [ERROR] django.request: Internal Server Error: /en/shop/orders/user_orders_list/
+Traceback (most recent call last):
+  File "/home/zeus/.local/lib/python3.10/site-packages/django/core/handlers/exception.py", line 55, in inner
+    response = get_response(request)
+  File "/home/zeus/.local/lib/python3.10/site-packages/django/core/handlers/base.py", line 197, in _get_response
+    response = wrapped_callback(request, *callback_args, **callback_kwargs)
+  File "/home/zeus/.local/lib/python3.10/site-packages/django/views/generic/base.py", line 104, in view
+    return self.dispatch(request, *args, **kwargs)
+  File "/home/zeus/.local/lib/python3.10/site-packages/django/contrib/auth/mixins.py", line 73, in dispatch
+    return super().dispatch(request, *args, **kwargs)
+  File "/home/zeus/.local/lib/python3.10/site-packages/django/views/generic/base.py", line 143, in dispatch
+    return handler(request, *args, **kwargs)
+  File "/home/zeus/.local/lib/python3.10/site-packages/django/views/generic/list.py", line 154, in get
+    self.object_list = self.get_queryset()
+  File "/home/zeus/PycharmProjects/python_django/my_site/shopapp/views.py", line 374, in get_queryset
+    owner: User = get_object_or_404(User, pk=self.kwargs["id"])
+KeyError: 'id'
+2025-03-09 13:16:05,289 [ERROR] django.request: Internal Server Error: /en/shop/orders/user_orders_list/
+Traceback (most recent call last):
+  File "/home/zeus/.local/lib/python3.10/site-packages/django/core/handlers/exception.py", line 55, in inner
+    response = get_response(request)
+  File "/home/zeus/.local/lib/python3.10/site-packages/django/core/handlers/base.py", line 197, in _get_response
+    response = wrapped_callback(request, *callback_args, **callback_kwargs)
+  File "/home/zeus/.local/lib/python3.10/site-packages/django/views/generic/base.py", line 104, in view
+    return self.dispatch(request, *args, **kwargs)
+  File "/home/zeus/.local/lib/python3.10/site-packages/django/contrib/auth/mixins.py", line 73, in dispatch
+    return super().dispatch(request, *args, **kwargs)
+  File "/home/zeus/.local/lib/python3.10/site-packages/django/views/generic/base.py", line 143, in dispatch
+    return handler(request, *args, **kwargs)
+  File "/home/zeus/.local/lib/python3.10/site-packages/django/views/generic/list.py", line 154, in get
+    self.object_list = self.get_queryset()
+  File "/home/zeus/PycharmProjects/python_django/my_site/shopapp/views.py", line 374, in get_queryset
+    owner: User = get_object_or_404(User, pk=self.kwargs["pk"])
+KeyError: 'id'
+2025-03-09 13:16:05,534 [INFO] django.utils.autoreload: /home/zeus/PycharmProjects/python_django/my_site/shopapp/views.py changed, reloading.
+2025-03-09 13:16:05,830 [INFO] django.utils.autoreload: Watching for file changes with StatReloader
+2025-03-09 13:16:06,529 [ERROR] django.request: Internal Server Error: /en/shop/orders/user_orders_list/
+Traceback (most recent call last):
+  File "/home/zeus/.local/lib/python3.10/site-packages/django/core/handlers/exception.py", line 55, in inner
+    response = get_response(request)
+  File "/home/zeus/.local/lib/python3.10/site-packages/django/core/handlers/base.py", line 197, in _get_response
+    response = wrapped_callback(request, *callback_args, **callback_kwargs)
+  File "/home/zeus/.local/lib/python3.10/site-packages/django/views/generic/base.py", line 104, in view
+    return self.dispatch(request, *args, **kwargs)
+  File "/home/zeus/.local/lib/python3.10/site-packages/django/contrib/auth/mixins.py", line 73, in dispatch
+    return super().dispatch(request, *args, **kwargs)
+  File "/home/zeus/.local/lib/python3.10/site-packages/django/views/generic/base.py", line 143, in dispatch
+    return handler(request, *args, **kwargs)
+  File "/home/zeus/.local/lib/python3.10/site-packages/django/views/generic/list.py", line 154, in get
+    self.object_list = self.get_queryset()
+  File "/home/zeus/PycharmProjects/python_django/my_site/shopapp/views.py", line 374, in get_queryset
+    owner: User = get_object_or_404(User, pk=self.kwargs["pk"])
+KeyError: 'pk'
+2025-03-09 13:16:06,945 [ERROR] django.request: Internal Server Error: /en/shop/orders/user_orders_list/
+Traceback (most recent call last):
+  File "/home/zeus/.local/lib/python3.10/site-packages/django/core/handlers/exception.py", line 55, in inner
+    response = get_response(request)
+  File "/home/zeus/.local/lib/python3.10/site-packages/django/core/handlers/base.py", line 197, in _get_response
+    response = wrapped_callback(request, *callback_args, **callback_kwargs)
+  File "/home/zeus/.local/lib/python3.10/site-packages/django/views/generic/base.py", line 104, in view
+    return self.dispatch(request, *args, **kwargs)
+  File "/home/zeus/.local/lib/python3.10/site-packages/django/contrib/auth/mixins.py", line 73, in dispatch
+    return super().dispatch(request, *args, **kwargs)
+  File "/home/zeus/.local/lib/python3.10/site-packages/django/views/generic/base.py", line 143, in dispatch
+    return handler(request, *args, **kwargs)
+  File "/home/zeus/.local/lib/python3.10/site-packages/django/views/generic/list.py", line 154, in get
+    self.object_list = self.get_queryset()
+  File "/home/zeus/PycharmProjects/python_django/my_site/shopapp/views.py", line 374, in get_queryset
+    owner: User = get_object_or_404(User, pk=self.kwargs["pk"])
+KeyError: 'pk'
+2025-03-09 13:16:21,401 [INFO] django.utils.autoreload: /home/zeus/PycharmProjects/python_django/my_site/shopapp/views.py changed, reloading.
+2025-03-09 13:16:21,908 [INFO] django.utils.autoreload: Watching for file changes with StatReloader
+2025-03-09 13:16:22,772 [ERROR] django.request: Internal Server Error: /en/shop/orders/user_orders_list/
+Traceback (most recent call last):
+  File "/home/zeus/.local/lib/python3.10/site-packages/django/core/handlers/exception.py", line 55, in inner
+    response = get_response(request)
+  File "/home/zeus/.local/lib/python3.10/site-packages/django/core/handlers/base.py", line 197, in _get_response
+    response = wrapped_callback(request, *callback_args, **callback_kwargs)
+  File "/home/zeus/.local/lib/python3.10/site-packages/django/views/generic/base.py", line 104, in view
+    return self.dispatch(request, *args, **kwargs)
+  File "/home/zeus/.local/lib/python3.10/site-packages/django/contrib/auth/mixins.py", line 73, in dispatch
+    return super().dispatch(request, *args, **kwargs)
+  File "/home/zeus/.local/lib/python3.10/site-packages/django/views/generic/base.py", line 143, in dispatch
+    return handler(request, *args, **kwargs)
+  File "/home/zeus/.local/lib/python3.10/site-packages/django/views/generic/list.py", line 154, in get
+    self.object_list = self.get_queryset()
+  File "/home/zeus/PycharmProjects/python_django/my_site/shopapp/views.py", line 374, in get_queryset
+    owner: User = get_object_or_404(User, pk=self.kwargs["username"])
+KeyError: 'username'
+2025-03-09 13:16:23,181 [ERROR] django.request: Internal Server Error: /en/shop/orders/user_orders_list/
+Traceback (most recent call last):
+  File "/home/zeus/.local/lib/python3.10/site-packages/django/core/handlers/exception.py", line 55, in inner
+    response = get_response(request)
+  File "/home/zeus/.local/lib/python3.10/site-packages/django/core/handlers/base.py", line 197, in _get_response
+    response = wrapped_callback(request, *callback_args, **callback_kwargs)
+  File "/home/zeus/.local/lib/python3.10/site-packages/django/views/generic/base.py", line 104, in view
+    return self.dispatch(request, *args, **kwargs)
+  File "/home/zeus/.local/lib/python3.10/site-packages/django/contrib/auth/mixins.py", line 73, in dispatch
+    return super().dispatch(request, *args, **kwargs)
+  File "/home/zeus/.local/lib/python3.10/site-packages/django/views/generic/base.py", line 143, in dispatch
+    return handler(request, *args, **kwargs)
+  File "/home/zeus/.local/lib/python3.10/site-packages/django/views/generic/list.py", line 154, in get
+    self.object_list = self.get_queryset()
+  File "/home/zeus/PycharmProjects/python_django/my_site/shopapp/views.py", line 374, in get_queryset
+    owner: User = get_object_or_404(User, pk=self.kwargs["username"])
+KeyError: 'username'
+2025-03-09 13:17:44,688 [INFO] django.utils.autoreload: /home/zeus/PycharmProjects/python_django/my_site/shopapp/views.py changed, reloading.
+2025-03-09 13:17:46,373 [INFO] django.utils.autoreload: Watching for file changes with StatReloader
+2025-03-09 13:17:46,875 [ERROR] django.request: Internal Server Error: /en/shop/orders/user_orders_list/
+Traceback (most recent call last):
+  File "/home/zeus/.local/lib/python3.10/site-packages/django/core/handlers/exception.py", line 55, in inner
+    response = get_response(request)
+  File "/home/zeus/.local/lib/python3.10/site-packages/django/core/handlers/base.py", line 197, in _get_response
+    response = wrapped_callback(request, *callback_args, **callback_kwargs)
+  File "/home/zeus/.local/lib/python3.10/site-packages/django/views/generic/base.py", line 104, in view
+    return self.dispatch(request, *args, **kwargs)
+  File "/home/zeus/.local/lib/python3.10/site-packages/django/contrib/auth/mixins.py", line 73, in dispatch
+    return super().dispatch(request, *args, **kwargs)
+  File "/home/zeus/.local/lib/python3.10/site-packages/django/views/generic/base.py", line 143, in dispatch
+    return handler(request, *args, **kwargs)
+  File "/home/zeus/.local/lib/python3.10/site-packages/django/views/generic/list.py", line 154, in get
+    self.object_list = self.get_queryset()
+  File "/home/zeus/PycharmProjects/python_django/my_site/shopapp/views.py", line 374, in get_queryset
+    owner = User.objects.filter(pk=self.kwargs["id_user"])
+KeyError: 'id_user'
+2025-03-09 13:17:47,099 [WARNING] django.request: Not Found: /favicon.ico
+2025-03-09 13:17:47,703 [ERROR] django.request: Internal Server Error: /en/shop/orders/user_orders_list/
+Traceback (most recent call last):
+  File "/home/zeus/.local/lib/python3.10/site-packages/django/core/handlers/exception.py", line 55, in inner
+    response = get_response(request)
+  File "/home/zeus/.local/lib/python3.10/site-packages/django/core/handlers/base.py", line 197, in _get_response
+    response = wrapped_callback(request, *callback_args, **callback_kwargs)
+  File "/home/zeus/.local/lib/python3.10/site-packages/django/views/generic/base.py", line 104, in view
+    return self.dispatch(request, *args, **kwargs)
+  File "/home/zeus/.local/lib/python3.10/site-packages/django/contrib/auth/mixins.py", line 73, in dispatch
+    return super().dispatch(request, *args, **kwargs)
+  File "/home/zeus/.local/lib/python3.10/site-packages/django/views/generic/base.py", line 143, in dispatch
+    return handler(request, *args, **kwargs)
+  File "/home/zeus/.local/lib/python3.10/site-packages/django/views/generic/list.py", line 154, in get
+    self.object_list = self.get_queryset()
+  File "/home/zeus/PycharmProjects/python_django/my_site/shopapp/views.py", line 374, in get_queryset
+    owner = User.objects.filter(pk=self.kwargs["id_user"])
+KeyError: 'id_user'
+2025-03-09 13:17:48,676 [ERROR] django.request: Internal Server Error: /en/shop/orders/user_orders_list/
+Traceback (most recent call last):
+  File "/home/zeus/.local/lib/python3.10/site-packages/django/core/handlers/exception.py", line 55, in inner
+    response = get_response(request)
+  File "/home/zeus/.local/lib/python3.10/site-packages/django/core/handlers/base.py", line 197, in _get_response
+    response = wrapped_callback(request, *callback_args, **callback_kwargs)
+  File "/home/zeus/.local/lib/python3.10/site-packages/django/views/generic/base.py", line 104, in view
+    return self.dispatch(request, *args, **kwargs)
+  File "/home/zeus/.local/lib/python3.10/site-packages/django/contrib/auth/mixins.py", line 73, in dispatch
+    return super().dispatch(request, *args, **kwargs)
+  File "/home/zeus/.local/lib/python3.10/site-packages/django/views/generic/base.py", line 143, in dispatch
+    return handler(request, *args, **kwargs)
+  File "/home/zeus/.local/lib/python3.10/site-packages/django/views/generic/list.py", line 154, in get
+    self.object_list = self.get_queryset()
+  File "/home/zeus/PycharmProjects/python_django/my_site/shopapp/views.py", line 374, in get_queryset
+    owner = User.objects.filter(pk=self.kwargs["id_user"])
+KeyError: 'id_user'
+2025-03-09 13:18:24,310 [INFO] django.utils.autoreload: /home/zeus/PycharmProjects/python_django/my_site/shopapp/views.py changed, reloading.
+2025-03-09 13:18:24,804 [INFO] django.utils.autoreload: Watching for file changes with StatReloader
+2025-03-09 13:18:25,720 [ERROR] django.request: Internal Server Error: /en/shop/orders/user_orders_list/
+Traceback (most recent call last):
+  File "/home/zeus/.local/lib/python3.10/site-packages/django/core/handlers/exception.py", line 55, in inner
+    response = get_response(request)
+  File "/home/zeus/.local/lib/python3.10/site-packages/django/core/handlers/base.py", line 197, in _get_response
+    response = wrapped_callback(request, *callback_args, **callback_kwargs)
+  File "/home/zeus/.local/lib/python3.10/site-packages/django/views/generic/base.py", line 104, in view
+    return self.dispatch(request, *args, **kwargs)
+  File "/home/zeus/.local/lib/python3.10/site-packages/django/contrib/auth/mixins.py", line 73, in dispatch
+    return super().dispatch(request, *args, **kwargs)
+  File "/home/zeus/.local/lib/python3.10/site-packages/django/views/generic/base.py", line 143, in dispatch
+    return handler(request, *args, **kwargs)
+  File "/home/zeus/.local/lib/python3.10/site-packages/django/views/generic/list.py", line 154, in get
+    self.object_list = self.get_queryset()
+  File "/home/zeus/PycharmProjects/python_django/my_site/shopapp/views.py", line 375, in get_queryset
+    owner = User.objects.filter(pk=self.kwargs["id_user"])
+KeyError: 'id_user'
+2025-03-09 13:19:44,246 [INFO] django.utils.autoreload: /home/zeus/PycharmProjects/python_django/my_site/shopapp/views.py changed, reloading.
+2025-03-09 13:19:44,567 [INFO] django.utils.autoreload: Watching for file changes with StatReloader
+2025-03-09 13:20:17,289 [INFO] django.utils.autoreload: /home/zeus/PycharmProjects/python_django/my_site/shopapp/views.py changed, reloading.
+2025-03-09 13:20:17,584 [INFO] django.utils.autoreload: Watching for file changes with StatReloader
+2025-03-09 13:20:38,123 [INFO] django.utils.autoreload: /home/zeus/PycharmProjects/python_django/my_site/shopapp/views.py changed, reloading.
+2025-03-09 13:20:38,444 [INFO] django.utils.autoreload: Watching for file changes with StatReloader
+2025-03-09 13:20:38,767 [ERROR] django.request: Internal Server Error: /en/shop/orders/user_orders_list/
+Traceback (most recent call last):
+  File "/home/zeus/.local/lib/python3.10/site-packages/django/core/handlers/exception.py", line 55, in inner
+    response = get_response(request)
+  File "/home/zeus/.local/lib/python3.10/site-packages/django/core/handlers/base.py", line 197, in _get_response
+    response = wrapped_callback(request, *callback_args, **callback_kwargs)
+  File "/home/zeus/.local/lib/python3.10/site-packages/django/views/generic/base.py", line 104, in view
+    return self.dispatch(request, *args, **kwargs)
+  File "/home/zeus/.local/lib/python3.10/site-packages/django/contrib/auth/mixins.py", line 73, in dispatch
+    return super().dispatch(request, *args, **kwargs)
+  File "/home/zeus/.local/lib/python3.10/site-packages/django/views/generic/base.py", line 143, in dispatch
+    return handler(request, *args, **kwargs)
+  File "/home/zeus/.local/lib/python3.10/site-packages/django/views/generic/list.py", line 154, in get
+    self.object_list = self.get_queryset()
+  File "/home/zeus/PycharmProjects/python_django/my_site/shopapp/views.py", line 374, in get_queryset
+    print("Info", self.kwargs["id_user"])
+KeyError: 'id_user'
+2025-03-09 13:20:39,911 [ERROR] django.request: Internal Server Error: /en/shop/orders/user_orders_list/
+Traceback (most recent call last):
+  File "/home/zeus/.local/lib/python3.10/site-packages/django/core/handlers/exception.py", line 55, in inner
+    response = get_response(request)
+  File "/home/zeus/.local/lib/python3.10/site-packages/django/core/handlers/base.py", line 197, in _get_response
+    response = wrapped_callback(request, *callback_args, **callback_kwargs)
+  File "/home/zeus/.local/lib/python3.10/site-packages/django/views/generic/base.py", line 104, in view
+    return self.dispatch(request, *args, **kwargs)
+  File "/home/zeus/.local/lib/python3.10/site-packages/django/contrib/auth/mixins.py", line 73, in dispatch
+    return super().dispatch(request, *args, **kwargs)
+  File "/home/zeus/.local/lib/python3.10/site-packages/django/views/generic/base.py", line 143, in dispatch
+    return handler(request, *args, **kwargs)
+  File "/home/zeus/.local/lib/python3.10/site-packages/django/views/generic/list.py", line 154, in get
+    self.object_list = self.get_queryset()
+  File "/home/zeus/PycharmProjects/python_django/my_site/shopapp/views.py", line 374, in get_queryset
+    print("Info", self.kwargs["id_user"])
+KeyError: 'id_user'
+2025-03-09 13:21:21,975 [ERROR] django.request: Internal Server Error: /en/shop/orders/user_orders_list/
+Traceback (most recent call last):
+  File "/home/zeus/.local/lib/python3.10/site-packages/django/core/handlers/exception.py", line 55, in inner
+    response = get_response(request)
+  File "/home/zeus/.local/lib/python3.10/site-packages/django/core/handlers/base.py", line 197, in _get_response
+    response = wrapped_callback(request, *callback_args, **callback_kwargs)
+  File "/home/zeus/.local/lib/python3.10/site-packages/django/views/generic/base.py", line 104, in view
+    return self.dispatch(request, *args, **kwargs)
+  File "/home/zeus/.local/lib/python3.10/site-packages/django/contrib/auth/mixins.py", line 73, in dispatch
+    return super().dispatch(request, *args, **kwargs)
+  File "/home/zeus/.local/lib/python3.10/site-packages/django/views/generic/base.py", line 143, in dispatch
+    return handler(request, *args, **kwargs)
+  File "/home/zeus/.local/lib/python3.10/site-packages/django/views/generic/list.py", line 154, in get
+    self.object_list = self.get_queryset()
+  File "/home/zeus/PycharmProjects/python_django/my_site/shopapp/views.py", line 374, in get_queryset
+    owner = User.objects.filter(pk=self.kwargs["id_user"])
+KeyError: 'id_user'
+2025-03-09 13:21:22,265 [INFO] django.utils.autoreload: /home/zeus/PycharmProjects/python_django/my_site/shopapp/views.py changed, reloading.
+2025-03-09 13:21:22,554 [INFO] django.utils.autoreload: Watching for file changes with StatReloader
+2025-03-09 13:21:23,608 [ERROR] django.request: Internal Server Error: /en/shop/orders/user_orders_list/
+Traceback (most recent call last):
+  File "/home/zeus/.local/lib/python3.10/site-packages/django/core/handlers/exception.py", line 55, in inner
+    response = get_response(request)
+  File "/home/zeus/.local/lib/python3.10/site-packages/django/core/handlers/base.py", line 197, in _get_response
+    response = wrapped_callback(request, *callback_args, **callback_kwargs)
+  File "/home/zeus/.local/lib/python3.10/site-packages/django/views/generic/base.py", line 104, in view
+    return self.dispatch(request, *args, **kwargs)
+  File "/home/zeus/.local/lib/python3.10/site-packages/django/contrib/auth/mixins.py", line 73, in dispatch
+    return super().dispatch(request, *args, **kwargs)
+  File "/home/zeus/.local/lib/python3.10/site-packages/django/views/generic/base.py", line 143, in dispatch
+    return handler(request, *args, **kwargs)
+  File "/home/zeus/.local/lib/python3.10/site-packages/django/views/generic/list.py", line 154, in get
+    self.object_list = self.get_queryset()
+  File "/home/zeus/PycharmProjects/python_django/my_site/shopapp/views.py", line 374, in get_queryset
+    owner = User.objects.filter(pk=self.kwargs["id_user"])
+KeyError: 'id_user'
+2025-03-09 15:31:51,756 [ERROR] django.request: Internal Server Error: /en/shop/orders/user_orders_list/
+Traceback (most recent call last):
+  File "/home/zeus/.local/lib/python3.10/site-packages/django/core/handlers/exception.py", line 55, in inner
+    response = get_response(request)
+  File "/home/zeus/.local/lib/python3.10/site-packages/django/core/handlers/base.py", line 197, in _get_response
+    response = wrapped_callback(request, *callback_args, **callback_kwargs)
+  File "/home/zeus/.local/lib/python3.10/site-packages/django/views/generic/base.py", line 104, in view
+    return self.dispatch(request, *args, **kwargs)
+  File "/home/zeus/.local/lib/python3.10/site-packages/django/contrib/auth/mixins.py", line 73, in dispatch
+    return super().dispatch(request, *args, **kwargs)
+  File "/home/zeus/.local/lib/python3.10/site-packages/django/views/generic/base.py", line 143, in dispatch
+    return handler(request, *args, **kwargs)
+  File "/home/zeus/.local/lib/python3.10/site-packages/django/views/generic/list.py", line 154, in get
+    self.object_list = self.get_queryset()
+  File "/home/zeus/PycharmProjects/python_django/my_site/shopapp/views.py", line 374, in get_queryset
+    owner = User.objects.filter(pk=self.kwargs)
+KeyError: 'id_user'
+2025-03-09 15:31:51,864 [INFO] django.utils.autoreload: /home/zeus/PycharmProjects/python_django/my_site/shopapp/views.py changed, reloading.
+2025-03-09 15:31:52,374 [INFO] django.utils.autoreload: Watching for file changes with StatReloader
+2025-03-09 15:31:53,189 [ERROR] django.request: Internal Server Error: /en/shop/orders/user_orders_list/
+Traceback (most recent call last):
+  File "/home/zeus/.local/lib/python3.10/site-packages/django/db/models/fields/__init__.py", line 2123, in get_prep_value
+    return int(value)
+TypeError: int() argument must be a string, a bytes-like object or a real number, not 'dict'
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/home/zeus/.local/lib/python3.10/site-packages/django/core/handlers/exception.py", line 55, in inner
+    response = get_response(request)
+  File "/home/zeus/.local/lib/python3.10/site-packages/django/core/handlers/base.py", line 197, in _get_response
+    response = wrapped_callback(request, *callback_args, **callback_kwargs)
+  File "/home/zeus/.local/lib/python3.10/site-packages/django/views/generic/base.py", line 104, in view
+    return self.dispatch(request, *args, **kwargs)
+  File "/home/zeus/.local/lib/python3.10/site-packages/django/contrib/auth/mixins.py", line 73, in dispatch
+    return super().dispatch(request, *args, **kwargs)
+  File "/home/zeus/.local/lib/python3.10/site-packages/django/views/generic/base.py", line 143, in dispatch
+    return handler(request, *args, **kwargs)
+  File "/home/zeus/.local/lib/python3.10/site-packages/django/views/generic/list.py", line 154, in get
+    self.object_list = self.get_queryset()
+  File "/home/zeus/PycharmProjects/python_django/my_site/shopapp/views.py", line 374, in get_queryset
+    owner = User.objects.filter(pk=self.kwargs)
+  File "/home/zeus/.local/lib/python3.10/site-packages/django/db/models/manager.py", line 87, in manager_method
+    return getattr(self.get_queryset(), name)(*args, **kwargs)
+  File "/home/zeus/.local/lib/python3.10/site-packages/django/db/models/query.py", line 1476, in filter
+    return self._filter_or_exclude(False, args, kwargs)
+  File "/home/zeus/.local/lib/python3.10/site-packages/django/db/models/query.py", line 1494, in _filter_or_exclude
+    clone._filter_or_exclude_inplace(negate, args, kwargs)
+  File "/home/zeus/.local/lib/python3.10/site-packages/django/db/models/query.py", line 1501, in _filter_or_exclude_inplace
+    self._query.add_q(Q(*args, **kwargs))
+  File "/home/zeus/.local/lib/python3.10/site-packages/django/db/models/sql/query.py", line 1609, in add_q
+    clause, _ = self._add_q(q_object, self.used_aliases)
+  File "/home/zeus/.local/lib/python3.10/site-packages/django/db/models/sql/query.py", line 1641, in _add_q
+    child_clause, needed_inner = self.build_filter(
+  File "/home/zeus/.local/lib/python3.10/site-packages/django/db/models/sql/query.py", line 1555, in build_filter
+    condition = self.build_lookup(lookups, col, value)
+  File "/home/zeus/.local/lib/python3.10/site-packages/django/db/models/sql/query.py", line 1385, in build_lookup
+    lookup = lookup_class(lhs, rhs)
+  File "/home/zeus/.local/lib/python3.10/site-packages/django/db/models/lookups.py", line 30, in __init__
+    self.rhs = self.get_prep_lookup()
+  File "/home/zeus/.local/lib/python3.10/site-packages/django/db/models/lookups.py", line 369, in get_prep_lookup
+    return super().get_prep_lookup()
+  File "/home/zeus/.local/lib/python3.10/site-packages/django/db/models/lookups.py", line 88, in get_prep_lookup
+    return self.lhs.output_field.get_prep_value(self.rhs)
+  File "/home/zeus/.local/lib/python3.10/site-packages/django/db/models/fields/__init__.py", line 2125, in get_prep_value
+    raise e.__class__(
+TypeError: Field 'id' expected a number but got {}.
+2025-03-09 15:31:53,839 [ERROR] django.request: Internal Server Error: /en/shop/orders/user_orders_list/
+Traceback (most recent call last):
+  File "/home/zeus/.local/lib/python3.10/site-packages/django/db/models/fields/__init__.py", line 2123, in get_prep_value
+    return int(value)
+TypeError: int() argument must be a string, a bytes-like object or a real number, not 'dict'
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/home/zeus/.local/lib/python3.10/site-packages/django/core/handlers/exception.py", line 55, in inner
+    response = get_response(request)
+  File "/home/zeus/.local/lib/python3.10/site-packages/django/core/handlers/base.py", line 197, in _get_response
+    response = wrapped_callback(request, *callback_args, **callback_kwargs)
+  File "/home/zeus/.local/lib/python3.10/site-packages/django/views/generic/base.py", line 104, in view
+    return self.dispatch(request, *args, **kwargs)
+  File "/home/zeus/.local/lib/python3.10/site-packages/django/contrib/auth/mixins.py", line 73, in dispatch
+    return super().dispatch(request, *args, **kwargs)
+  File "/home/zeus/.local/lib/python3.10/site-packages/django/views/generic/base.py", line 143, in dispatch
+    return handler(request, *args, **kwargs)
+  File "/home/zeus/.local/lib/python3.10/site-packages/django/views/generic/list.py", line 154, in get
+    self.object_list = self.get_queryset()
+  File "/home/zeus/PycharmProjects/python_django/my_site/shopapp/views.py", line 374, in get_queryset
+    owner = User.objects.filter(pk=self.kwargs)
+  File "/home/zeus/.local/lib/python3.10/site-packages/django/db/models/manager.py", line 87, in manager_method
+    return getattr(self.get_queryset(), name)(*args, **kwargs)
+  File "/home/zeus/.local/lib/python3.10/site-packages/django/db/models/query.py", line 1476, in filter
+    return self._filter_or_exclude(False, args, kwargs)
+  File "/home/zeus/.local/lib/python3.10/site-packages/django/db/models/query.py", line 1494, in _filter_or_exclude
+    clone._filter_or_exclude_inplace(negate, args, kwargs)
+  File "/home/zeus/.local/lib/python3.10/site-packages/django/db/models/query.py", line 1501, in _filter_or_exclude_inplace
+    self._query.add_q(Q(*args, **kwargs))
+  File "/home/zeus/.local/lib/python3.10/site-packages/django/db/models/sql/query.py", line 1609, in add_q
+    clause, _ = self._add_q(q_object, self.used_aliases)
+  File "/home/zeus/.local/lib/python3.10/site-packages/django/db/models/sql/query.py", line 1641, in _add_q
+    child_clause, needed_inner = self.build_filter(
+  File "/home/zeus/.local/lib/python3.10/site-packages/django/db/models/sql/query.py", line 1555, in build_filter
+    condition = self.build_lookup(lookups, col, value)
+  File "/home/zeus/.local/lib/python3.10/site-packages/django/db/models/sql/query.py", line 1385, in build_lookup
+    lookup = lookup_class(lhs, rhs)
+  File "/home/zeus/.local/lib/python3.10/site-packages/django/db/models/lookups.py", line 30, in __init__
+    self.rhs = self.get_prep_lookup()
+  File "/home/zeus/.local/lib/python3.10/site-packages/django/db/models/lookups.py", line 369, in get_prep_lookup
+    return super().get_prep_lookup()
+  File "/home/zeus/.local/lib/python3.10/site-packages/django/db/models/lookups.py", line 88, in get_prep_lookup
+    return self.lhs.output_field.get_prep_value(self.rhs)
+  File "/home/zeus/.local/lib/python3.10/site-packages/django/db/models/fields/__init__.py", line 2125, in get_prep_value
+    raise e.__class__(
+TypeError: Field 'id' expected a number but got {}.
+2025-03-09 15:33:25,678 [ERROR] django.request: Internal Server Error: /en/shop/orders/user_orders_list/
+Traceback (most recent call last):
+  File "/home/zeus/.local/lib/python3.10/site-packages/django/db/models/fields/__init__.py", line 2123, in get_prep_value
+    return int(value)
+TypeError: int() argument must be a string, a bytes-like object or a real number, not 'dict'
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/home/zeus/.local/lib/python3.10/site-packages/django/core/handlers/exception.py", line 55, in inner
+    response = get_response(request)
+  File "/home/zeus/.local/lib/python3.10/site-packages/django/core/handlers/base.py", line 197, in _get_response
+    response = wrapped_callback(request, *callback_args, **callback_kwargs)
+  File "/home/zeus/.local/lib/python3.10/site-packages/django/views/generic/base.py", line 104, in view
+    return self.dispatch(request, *args, **kwargs)
+  File "/home/zeus/.local/lib/python3.10/site-packages/django/contrib/auth/mixins.py", line 73, in dispatch
+    return super().dispatch(request, *args, **kwargs)
+  File "/home/zeus/.local/lib/python3.10/site-packages/django/views/generic/base.py", line 143, in dispatch
+    return handler(request, *args, **kwargs)
+  File "/home/zeus/.local/lib/python3.10/site-packages/django/views/generic/list.py", line 154, in get
+    self.object_list = self.get_queryset()
+  File "/home/zeus/PycharmProjects/python_django/my_site/shopapp/views.py", line 374, in get_queryset
+    owner: User = get_object_or_404(User, pk=self.kwargs)
+  File "/home/zeus/.local/lib/python3.10/site-packages/django/db/models/manager.py", line 87, in manager_method
+    return getattr(self.get_queryset(), name)(*args, **kwargs)
+  File "/home/zeus/.local/lib/python3.10/site-packages/django/db/models/query.py", line 1476, in filter
+    return self._filter_or_exclude(False, args, kwargs)
+  File "/home/zeus/.local/lib/python3.10/site-packages/django/db/models/query.py", line 1494, in _filter_or_exclude
+    clone._filter_or_exclude_inplace(negate, args, kwargs)
+  File "/home/zeus/.local/lib/python3.10/site-packages/django/db/models/query.py", line 1501, in _filter_or_exclude_inplace
+    self._query.add_q(Q(*args, **kwargs))
+  File "/home/zeus/.local/lib/python3.10/site-packages/django/db/models/sql/query.py", line 1609, in add_q
+    clause, _ = self._add_q(q_object, self.used_aliases)
+  File "/home/zeus/.local/lib/python3.10/site-packages/django/db/models/sql/query.py", line 1641, in _add_q
+    child_clause, needed_inner = self.build_filter(
+  File "/home/zeus/.local/lib/python3.10/site-packages/django/db/models/sql/query.py", line 1555, in build_filter
+    condition = self.build_lookup(lookups, col, value)
+  File "/home/zeus/.local/lib/python3.10/site-packages/django/db/models/sql/query.py", line 1385, in build_lookup
+    lookup = lookup_class(lhs, rhs)
+  File "/home/zeus/.local/lib/python3.10/site-packages/django/db/models/lookups.py", line 30, in __init__
+    self.rhs = self.get_prep_lookup()
+  File "/home/zeus/.local/lib/python3.10/site-packages/django/db/models/lookups.py", line 369, in get_prep_lookup
+    return super().get_prep_lookup()
+  File "/home/zeus/.local/lib/python3.10/site-packages/django/db/models/lookups.py", line 88, in get_prep_lookup
+    return self.lhs.output_field.get_prep_value(self.rhs)
+  File "/home/zeus/.local/lib/python3.10/site-packages/django/db/models/fields/__init__.py", line 2125, in get_prep_value
+    raise e.__class__(
+TypeError: Field 'id' expected a number but got {}.
+2025-03-09 15:33:25,932 [INFO] django.utils.autoreload: /home/zeus/PycharmProjects/python_django/my_site/shopapp/views.py changed, reloading.
+2025-03-09 15:33:26,566 [INFO] django.utils.autoreload: Watching for file changes with StatReloader
+2025-03-09 15:33:27,544 [ERROR] django.request: Internal Server Error: /en/shop/orders/user_orders_list/
+Traceback (most recent call last):
+  File "/home/zeus/.local/lib/python3.10/site-packages/django/db/models/fields/__init__.py", line 2123, in get_prep_value
+    return int(value)
+TypeError: int() argument must be a string, a bytes-like object or a real number, not 'dict'
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/home/zeus/.local/lib/python3.10/site-packages/django/core/handlers/exception.py", line 55, in inner
+    response = get_response(request)
+  File "/home/zeus/.local/lib/python3.10/site-packages/django/core/handlers/base.py", line 197, in _get_response
+    response = wrapped_callback(request, *callback_args, **callback_kwargs)
+  File "/home/zeus/.local/lib/python3.10/site-packages/django/views/generic/base.py", line 104, in view
+    return self.dispatch(request, *args, **kwargs)
+  File "/home/zeus/.local/lib/python3.10/site-packages/django/contrib/auth/mixins.py", line 73, in dispatch
+    return super().dispatch(request, *args, **kwargs)
+  File "/home/zeus/.local/lib/python3.10/site-packages/django/views/generic/base.py", line 143, in dispatch
+    return handler(request, *args, **kwargs)
+  File "/home/zeus/.local/lib/python3.10/site-packages/django/views/generic/list.py", line 154, in get
+    self.object_list = self.get_queryset()
+  File "/home/zeus/PycharmProjects/python_django/my_site/shopapp/views.py", line 374, in get_queryset
+    owner: User = get_object_or_404(User, pk=self.kwargs)
+  File "/home/zeus/.local/lib/python3.10/site-packages/django/shortcuts.py", line 86, in get_object_or_404
+    return queryset.get(*args, **kwargs)
+  File "/home/zeus/.local/lib/python3.10/site-packages/django/db/models/query.py", line 635, in get
+    clone = self._chain() if self.query.combinator else self.filter(*args, **kwargs)
+  File "/home/zeus/.local/lib/python3.10/site-packages/django/db/models/query.py", line 1476, in filter
+    return self._filter_or_exclude(False, args, kwargs)
+  File "/home/zeus/.local/lib/python3.10/site-packages/django/db/models/query.py", line 1494, in _filter_or_exclude
+    clone._filter_or_exclude_inplace(negate, args, kwargs)
+  File "/home/zeus/.local/lib/python3.10/site-packages/django/db/models/query.py", line 1501, in _filter_or_exclude_inplace
+    self._query.add_q(Q(*args, **kwargs))
+  File "/home/zeus/.local/lib/python3.10/site-packages/django/db/models/sql/query.py", line 1609, in add_q
+    clause, _ = self._add_q(q_object, self.used_aliases)
+  File "/home/zeus/.local/lib/python3.10/site-packages/django/db/models/sql/query.py", line 1641, in _add_q
+    child_clause, needed_inner = self.build_filter(
+  File "/home/zeus/.local/lib/python3.10/site-packages/django/db/models/sql/query.py", line 1555, in build_filter
+    condition = self.build_lookup(lookups, col, value)
+  File "/home/zeus/.local/lib/python3.10/site-packages/django/db/models/sql/query.py", line 1385, in build_lookup
+    lookup = lookup_class(lhs, rhs)
+  File "/home/zeus/.local/lib/python3.10/site-packages/django/db/models/lookups.py", line 30, in __init__
+    self.rhs = self.get_prep_lookup()
+  File "/home/zeus/.local/lib/python3.10/site-packages/django/db/models/lookups.py", line 369, in get_prep_lookup
+    return super().get_prep_lookup()
+  File "/home/zeus/.local/lib/python3.10/site-packages/django/db/models/lookups.py", line 88, in get_prep_lookup
+    return self.lhs.output_field.get_prep_value(self.rhs)
+  File "/home/zeus/.local/lib/python3.10/site-packages/django/db/models/fields/__init__.py", line 2125, in get_prep_value
+    raise e.__class__(
+TypeError: Field 'id' expected a number but got {}.
+2025-03-09 15:34:36,615 [ERROR] django.request: Internal Server Error: /en/shop/orders/user_orders_list/
+Traceback (most recent call last):
+  File "/home/zeus/.local/lib/python3.10/site-packages/django/db/models/fields/__init__.py", line 2123, in get_prep_value
+    return int(value)
+TypeError: int() argument must be a string, a bytes-like object or a real number, not 'dict'
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/home/zeus/.local/lib/python3.10/site-packages/django/core/handlers/exception.py", line 55, in inner
+    response = get_response(request)
+  File "/home/zeus/.local/lib/python3.10/site-packages/django/core/handlers/base.py", line 197, in _get_response
+    response = wrapped_callback(request, *callback_args, **callback_kwargs)
+  File "/home/zeus/.local/lib/python3.10/site-packages/django/views/generic/base.py", line 104, in view
+    return self.dispatch(request, *args, **kwargs)
+  File "/home/zeus/.local/lib/python3.10/site-packages/django/contrib/auth/mixins.py", line 73, in dispatch
+    return super().dispatch(request, *args, **kwargs)
+  File "/home/zeus/.local/lib/python3.10/site-packages/django/views/generic/base.py", line 143, in dispatch
+    return handler(request, *args, **kwargs)
+  File "/home/zeus/.local/lib/python3.10/site-packages/django/views/generic/list.py", line 154, in get
+    self.object_list = self.get_queryset()
+  File "/home/zeus/PycharmProjects/python_django/my_site/shopapp/views.py", line 374, in get_queryset
+    owner: User = get_object_or_404(User, pk=self.kwargs["user_id"])
+  File "/home/zeus/.local/lib/python3.10/site-packages/django/shortcuts.py", line 86, in get_object_or_404
+    return queryset.get(*args, **kwargs)
+  File "/home/zeus/.local/lib/python3.10/site-packages/django/db/models/query.py", line 635, in get
+    clone = self._chain() if self.query.combinator else self.filter(*args, **kwargs)
+  File "/home/zeus/.local/lib/python3.10/site-packages/django/db/models/query.py", line 1476, in filter
+    return self._filter_or_exclude(False, args, kwargs)
+  File "/home/zeus/.local/lib/python3.10/site-packages/django/db/models/query.py", line 1494, in _filter_or_exclude
+    clone._filter_or_exclude_inplace(negate, args, kwargs)
+  File "/home/zeus/.local/lib/python3.10/site-packages/django/db/models/query.py", line 1501, in _filter_or_exclude_inplace
+    self._query.add_q(Q(*args, **kwargs))
+  File "/home/zeus/.local/lib/python3.10/site-packages/django/db/models/sql/query.py", line 1609, in add_q
+    clause, _ = self._add_q(q_object, self.used_aliases)
+  File "/home/zeus/.local/lib/python3.10/site-packages/django/db/models/sql/query.py", line 1641, in _add_q
+    child_clause, needed_inner = self.build_filter(
+  File "/home/zeus/.local/lib/python3.10/site-packages/django/db/models/sql/query.py", line 1555, in build_filter
+    condition = self.build_lookup(lookups, col, value)
+  File "/home/zeus/.local/lib/python3.10/site-packages/django/db/models/sql/query.py", line 1385, in build_lookup
+    lookup = lookup_class(lhs, rhs)
+  File "/home/zeus/.local/lib/python3.10/site-packages/django/db/models/lookups.py", line 30, in __init__
+    self.rhs = self.get_prep_lookup()
+  File "/home/zeus/.local/lib/python3.10/site-packages/django/db/models/lookups.py", line 369, in get_prep_lookup
+    return super().get_prep_lookup()
+  File "/home/zeus/.local/lib/python3.10/site-packages/django/db/models/lookups.py", line 88, in get_prep_lookup
+    return self.lhs.output_field.get_prep_value(self.rhs)
+  File "/home/zeus/.local/lib/python3.10/site-packages/django/db/models/fields/__init__.py", line 2125, in get_prep_value
+    raise e.__class__(
+TypeError: Field 'id' expected a number but got {}.
+2025-03-09 15:34:36,914 [INFO] django.utils.autoreload: /home/zeus/PycharmProjects/python_django/my_site/shopapp/views.py changed, reloading.
+2025-03-09 15:34:37,213 [INFO] django.utils.autoreload: Watching for file changes with StatReloader
+2025-03-09 15:34:37,660 [ERROR] django.request: Internal Server Error: /en/shop/orders/user_orders_list/
+Traceback (most recent call last):
+  File "/home/zeus/.local/lib/python3.10/site-packages/django/core/handlers/exception.py", line 55, in inner
+    response = get_response(request)
+  File "/home/zeus/.local/lib/python3.10/site-packages/django/core/handlers/base.py", line 197, in _get_response
+    response = wrapped_callback(request, *callback_args, **callback_kwargs)
+  File "/home/zeus/.local/lib/python3.10/site-packages/django/views/generic/base.py", line 104, in view
+    return self.dispatch(request, *args, **kwargs)
+  File "/home/zeus/.local/lib/python3.10/site-packages/django/contrib/auth/mixins.py", line 73, in dispatch
+    return super().dispatch(request, *args, **kwargs)
+  File "/home/zeus/.local/lib/python3.10/site-packages/django/views/generic/base.py", line 143, in dispatch
+    return handler(request, *args, **kwargs)
+  File "/home/zeus/.local/lib/python3.10/site-packages/django/views/generic/list.py", line 154, in get
+    self.object_list = self.get_queryset()
+  File "/home/zeus/PycharmProjects/python_django/my_site/shopapp/views.py", line 374, in get_queryset
+    owner: User = get_object_or_404(User, pk=self.kwargs["user_id"])
+KeyError: 'user_id'
+2025-03-09 15:34:38,372 [ERROR] django.request: Internal Server Error: /en/shop/orders/user_orders_list/
+Traceback (most recent call last):
+  File "/home/zeus/.local/lib/python3.10/site-packages/django/core/handlers/exception.py", line 55, in inner
+    response = get_response(request)
+  File "/home/zeus/.local/lib/python3.10/site-packages/django/core/handlers/base.py", line 197, in _get_response
+    response = wrapped_callback(request, *callback_args, **callback_kwargs)
+  File "/home/zeus/.local/lib/python3.10/site-packages/django/views/generic/base.py", line 104, in view
+    return self.dispatch(request, *args, **kwargs)
+  File "/home/zeus/.local/lib/python3.10/site-packages/django/contrib/auth/mixins.py", line 73, in dispatch
+    return super().dispatch(request, *args, **kwargs)
+  File "/home/zeus/.local/lib/python3.10/site-packages/django/views/generic/base.py", line 143, in dispatch
+    return handler(request, *args, **kwargs)
+  File "/home/zeus/.local/lib/python3.10/site-packages/django/views/generic/list.py", line 154, in get
+    self.object_list = self.get_queryset()
+  File "/home/zeus/PycharmProjects/python_django/my_site/shopapp/views.py", line 374, in get_queryset
+    owner: User = get_object_or_404(User, pk=self.kwargs["user_id"])
+KeyError: 'user_id'
+2025-03-09 15:34:38,851 [ERROR] django.request: Internal Server Error: /en/shop/orders/user_orders_list/
+Traceback (most recent call last):
+  File "/home/zeus/.local/lib/python3.10/site-packages/django/core/handlers/exception.py", line 55, in inner
+    response = get_response(request)
+  File "/home/zeus/.local/lib/python3.10/site-packages/django/core/handlers/base.py", line 197, in _get_response
+    response = wrapped_callback(request, *callback_args, **callback_kwargs)
+  File "/home/zeus/.local/lib/python3.10/site-packages/django/views/generic/base.py", line 104, in view
+    return self.dispatch(request, *args, **kwargs)
+  File "/home/zeus/.local/lib/python3.10/site-packages/django/contrib/auth/mixins.py", line 73, in dispatch
+    return super().dispatch(request, *args, **kwargs)
+  File "/home/zeus/.local/lib/python3.10/site-packages/django/views/generic/base.py", line 143, in dispatch
+    return handler(request, *args, **kwargs)
+  File "/home/zeus/.local/lib/python3.10/site-packages/django/views/generic/list.py", line 154, in get
+    self.object_list = self.get_queryset()
+  File "/home/zeus/PycharmProjects/python_django/my_site/shopapp/views.py", line 374, in get_queryset
+    owner: User = get_object_or_404(User, pk=self.kwargs["user_id"])
+KeyError: 'user_id'
+2025-03-09 15:34:59,770 [INFO] django.utils.autoreload: /home/zeus/PycharmProjects/python_django/my_site/shopapp/views.py changed, reloading.
+2025-03-09 15:35:00,078 [INFO] django.utils.autoreload: Watching for file changes with StatReloader
+2025-03-09 15:35:00,680 [ERROR] django.request: Internal Server Error: /en/shop/orders/user_orders_list/
+Traceback (most recent call last):
+  File "/home/zeus/.local/lib/python3.10/site-packages/django/core/handlers/exception.py", line 55, in inner
+    response = get_response(request)
+  File "/home/zeus/.local/lib/python3.10/site-packages/django/core/handlers/base.py", line 197, in _get_response
+    response = wrapped_callback(request, *callback_args, **callback_kwargs)
+  File "/home/zeus/.local/lib/python3.10/site-packages/django/views/generic/base.py", line 104, in view
+    return self.dispatch(request, *args, **kwargs)
+  File "/home/zeus/.local/lib/python3.10/site-packages/django/contrib/auth/mixins.py", line 73, in dispatch
+    return super().dispatch(request, *args, **kwargs)
+  File "/home/zeus/.local/lib/python3.10/site-packages/django/views/generic/base.py", line 143, in dispatch
+    return handler(request, *args, **kwargs)
+  File "/home/zeus/.local/lib/python3.10/site-packages/django/views/generic/list.py", line 154, in get
+    self.object_list = self.get_queryset()
+  File "/home/zeus/PycharmProjects/python_django/my_site/shopapp/views.py", line 374, in get_queryset
+    owner: User = get_object_or_404(User, pk=self.kwargs["user.user_id"])
+KeyError: 'user.user_id'
+2025-03-09 15:35:01,388 [ERROR] django.request: Internal Server Error: /en/shop/orders/user_orders_list/
+Traceback (most recent call last):
+  File "/home/zeus/.local/lib/python3.10/site-packages/django/core/handlers/exception.py", line 55, in inner
+    response = get_response(request)
+  File "/home/zeus/.local/lib/python3.10/site-packages/django/core/handlers/base.py", line 197, in _get_response
+    response = wrapped_callback(request, *callback_args, **callback_kwargs)
+  File "/home/zeus/.local/lib/python3.10/site-packages/django/views/generic/base.py", line 104, in view
+    return self.dispatch(request, *args, **kwargs)
+  File "/home/zeus/.local/lib/python3.10/site-packages/django/contrib/auth/mixins.py", line 73, in dispatch
+    return super().dispatch(request, *args, **kwargs)
+  File "/home/zeus/.local/lib/python3.10/site-packages/django/views/generic/base.py", line 143, in dispatch
+    return handler(request, *args, **kwargs)
+  File "/home/zeus/.local/lib/python3.10/site-packages/django/views/generic/list.py", line 154, in get
+    self.object_list = self.get_queryset()
+  File "/home/zeus/PycharmProjects/python_django/my_site/shopapp/views.py", line 374, in get_queryset
+    owner: User = get_object_or_404(User, pk=self.kwargs["user.user_id"])
+KeyError: 'user.user_id'
+2025-03-09 15:35:08,076 [ERROR] django.request: Internal Server Error: /en/shop/orders/user_orders_list/
+Traceback (most recent call last):
+  File "/home/zeus/.local/lib/python3.10/site-packages/django/core/handlers/exception.py", line 55, in inner
+    response = get_response(request)
+  File "/home/zeus/.local/lib/python3.10/site-packages/django/core/handlers/base.py", line 197, in _get_response
+    response = wrapped_callback(request, *callback_args, **callback_kwargs)
+  File "/home/zeus/.local/lib/python3.10/site-packages/django/views/generic/base.py", line 104, in view
+    return self.dispatch(request, *args, **kwargs)
+  File "/home/zeus/.local/lib/python3.10/site-packages/django/contrib/auth/mixins.py", line 73, in dispatch
+    return super().dispatch(request, *args, **kwargs)
+  File "/home/zeus/.local/lib/python3.10/site-packages/django/views/generic/base.py", line 143, in dispatch
+    return handler(request, *args, **kwargs)
+  File "/home/zeus/.local/lib/python3.10/site-packages/django/views/generic/list.py", line 154, in get
+    self.object_list = self.get_queryset()
+  File "/home/zeus/PycharmProjects/python_django/my_site/shopapp/views.py", line 374, in get_queryset
+    owner: User = get_object_or_404(User, pk=1)
+KeyError: 'user.user_id'
+2025-03-09 15:35:08,497 [INFO] django.utils.autoreload: /home/zeus/PycharmProjects/python_django/my_site/shopapp/views.py changed, reloading.
+2025-03-09 15:35:08,831 [INFO] django.utils.autoreload: Watching for file changes with StatReloader
+2025-03-09 15:35:14,150 [INFO] django.utils.autoreload: /home/zeus/PycharmProjects/python_django/my_site/shopapp/views.py changed, reloading.
+2025-03-09 15:35:14,443 [INFO] django.utils.autoreload: Watching for file changes with StatReloader
+2025-03-09 15:35:14,858 [WARNING] django.request: Not Found: /en/shop/orders/user_orders_list/
+2025-03-09 15:35:15,424 [WARNING] django.request: Not Found: /en/shop/orders/user_orders_list/
+2025-03-09 15:35:17,420 [WARNING] django.request: Not Found: /en/shop/orders/user_orders_list/
+2025-03-09 15:35:17,978 [WARNING] django.request: Not Found: /en/shop/orders/user_orders_list/
+2025-03-09 15:35:22,751 [WARNING] django.request: Not Found: /en/shop/orders/user_orders_list/
+2025-03-09 15:35:22,798 [INFO] django.utils.autoreload: /home/zeus/PycharmProjects/python_django/my_site/shopapp/views.py changed, reloading.
+2025-03-09 15:35:23,115 [INFO] django.utils.autoreload: Watching for file changes with StatReloader
+2025-03-09 15:37:14,890 [INFO] django.utils.autoreload: /home/zeus/PycharmProjects/python_django/my_site/shopapp/views.py changed, reloading.
+2025-03-09 15:37:15,161 [INFO] django.utils.autoreload: Watching for file changes with StatReloader
+2025-03-09 15:37:36,113 [ERROR] django.request: Internal Server Error: /en/shop/orders/user_orders_list/
+Traceback (most recent call last):
+  File "/home/zeus/.local/lib/python3.10/site-packages/django/db/models/fields/__init__.py", line 2123, in get_prep_value
+    return int(value)
+TypeError: int() argument must be a string, a bytes-like object or a real number, not 'UserOrdersListView'
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/home/zeus/.local/lib/python3.10/site-packages/django/core/handlers/exception.py", line 55, in inner
+    response = get_response(request)
+  File "/home/zeus/.local/lib/python3.10/site-packages/django/core/handlers/base.py", line 197, in _get_response
+    response = wrapped_callback(request, *callback_args, **callback_kwargs)
+  File "/home/zeus/.local/lib/python3.10/site-packages/django/views/generic/base.py", line 104, in view
+    return self.dispatch(request, *args, **kwargs)
+  File "/home/zeus/.local/lib/python3.10/site-packages/django/contrib/auth/mixins.py", line 73, in dispatch
+    return super().dispatch(request, *args, **kwargs)
+  File "/home/zeus/.local/lib/python3.10/site-packages/django/views/generic/base.py", line 143, in dispatch
+    return handler(request, *args, **kwargs)
+  File "/home/zeus/.local/lib/python3.10/site-packages/django/views/generic/list.py", line 154, in get
+    self.object_list = self.get_queryset()
+  File "/home/zeus/PycharmProjects/python_django/my_site/shopapp/views.py", line 374, in get_queryset
+    owner: User = get_object_or_404(User, pk=self)
+  File "/home/zeus/.local/lib/python3.10/site-packages/django/shortcuts.py", line 86, in get_object_or_404
+    return queryset.get(*args, **kwargs)
+  File "/home/zeus/.local/lib/python3.10/site-packages/django/db/models/query.py", line 635, in get
+    clone = self._chain() if self.query.combinator else self.filter(*args, **kwargs)
+  File "/home/zeus/.local/lib/python3.10/site-packages/django/db/models/query.py", line 1476, in filter
+    return self._filter_or_exclude(False, args, kwargs)
+  File "/home/zeus/.local/lib/python3.10/site-packages/django/db/models/query.py", line 1494, in _filter_or_exclude
+    clone._filter_or_exclude_inplace(negate, args, kwargs)
+  File "/home/zeus/.local/lib/python3.10/site-packages/django/db/models/query.py", line 1501, in _filter_or_exclude_inplace
+    self._query.add_q(Q(*args, **kwargs))
+  File "/home/zeus/.local/lib/python3.10/site-packages/django/db/models/sql/query.py", line 1609, in add_q
+    clause, _ = self._add_q(q_object, self.used_aliases)
+  File "/home/zeus/.local/lib/python3.10/site-packages/django/db/models/sql/query.py", line 1641, in _add_q
+    child_clause, needed_inner = self.build_filter(
+  File "/home/zeus/.local/lib/python3.10/site-packages/django/db/models/sql/query.py", line 1555, in build_filter
+    condition = self.build_lookup(lookups, col, value)
+  File "/home/zeus/.local/lib/python3.10/site-packages/django/db/models/sql/query.py", line 1385, in build_lookup
+    lookup = lookup_class(lhs, rhs)
+  File "/home/zeus/.local/lib/python3.10/site-packages/django/db/models/lookups.py", line 30, in __init__
+    self.rhs = self.get_prep_lookup()
+  File "/home/zeus/.local/lib/python3.10/site-packages/django/db/models/lookups.py", line 369, in get_prep_lookup
+    return super().get_prep_lookup()
+  File "/home/zeus/.local/lib/python3.10/site-packages/django/db/models/lookups.py", line 88, in get_prep_lookup
+    return self.lhs.output_field.get_prep_value(self.rhs)
+  File "/home/zeus/.local/lib/python3.10/site-packages/django/db/models/fields/__init__.py", line 2125, in get_prep_value
+    raise e.__class__(
+TypeError: Field 'id' expected a number but got <shopapp.views.UserOrdersListView object at 0x75af349d6350>.
+2025-03-09 15:37:36,515 [ERROR] django.request: Internal Server Error: /en/shop/orders/user_orders_list/
+Traceback (most recent call last):
+  File "/home/zeus/.local/lib/python3.10/site-packages/django/db/models/fields/__init__.py", line 2123, in get_prep_value
+    return int(value)
+TypeError: int() argument must be a string, a bytes-like object or a real number, not 'UserOrdersListView'
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/home/zeus/.local/lib/python3.10/site-packages/django/core/handlers/exception.py", line 55, in inner
+    response = get_response(request)
+  File "/home/zeus/.local/lib/python3.10/site-packages/django/core/handlers/base.py", line 197, in _get_response
+    response = wrapped_callback(request, *callback_args, **callback_kwargs)
+  File "/home/zeus/.local/lib/python3.10/site-packages/django/views/generic/base.py", line 104, in view
+    return self.dispatch(request, *args, **kwargs)
+  File "/home/zeus/.local/lib/python3.10/site-packages/django/contrib/auth/mixins.py", line 73, in dispatch
+    return super().dispatch(request, *args, **kwargs)
+  File "/home/zeus/.local/lib/python3.10/site-packages/django/views/generic/base.py", line 143, in dispatch
+    return handler(request, *args, **kwargs)
+  File "/home/zeus/.local/lib/python3.10/site-packages/django/views/generic/list.py", line 154, in get
+    self.object_list = self.get_queryset()
+  File "/home/zeus/PycharmProjects/python_django/my_site/shopapp/views.py", line 374, in get_queryset
+    owner: User = get_object_or_404(User, pk=self)
+  File "/home/zeus/.local/lib/python3.10/site-packages/django/shortcuts.py", line 86, in get_object_or_404
+    return queryset.get(*args, **kwargs)
+  File "/home/zeus/.local/lib/python3.10/site-packages/django/db/models/query.py", line 635, in get
+    clone = self._chain() if self.query.combinator else self.filter(*args, **kwargs)
+  File "/home/zeus/.local/lib/python3.10/site-packages/django/db/models/query.py", line 1476, in filter
+    return self._filter_or_exclude(False, args, kwargs)
+  File "/home/zeus/.local/lib/python3.10/site-packages/django/db/models/query.py", line 1494, in _filter_or_exclude
+    clone._filter_or_exclude_inplace(negate, args, kwargs)
+  File "/home/zeus/.local/lib/python3.10/site-packages/django/db/models/query.py", line 1501, in _filter_or_exclude_inplace
+    self._query.add_q(Q(*args, **kwargs))
+  File "/home/zeus/.local/lib/python3.10/site-packages/django/db/models/sql/query.py", line 1609, in add_q
+    clause, _ = self._add_q(q_object, self.used_aliases)
+  File "/home/zeus/.local/lib/python3.10/site-packages/django/db/models/sql/query.py", line 1641, in _add_q
+    child_clause, needed_inner = self.build_filter(
+  File "/home/zeus/.local/lib/python3.10/site-packages/django/db/models/sql/query.py", line 1555, in build_filter
+    condition = self.build_lookup(lookups, col, value)
+  File "/home/zeus/.local/lib/python3.10/site-packages/django/db/models/sql/query.py", line 1385, in build_lookup
+    lookup = lookup_class(lhs, rhs)
+  File "/home/zeus/.local/lib/python3.10/site-packages/django/db/models/lookups.py", line 30, in __init__
+    self.rhs = self.get_prep_lookup()
+  File "/home/zeus/.local/lib/python3.10/site-packages/django/db/models/lookups.py", line 369, in get_prep_lookup
+    return super().get_prep_lookup()
+  File "/home/zeus/.local/lib/python3.10/site-packages/django/db/models/lookups.py", line 88, in get_prep_lookup
+    return self.lhs.output_field.get_prep_value(self.rhs)
+  File "/home/zeus/.local/lib/python3.10/site-packages/django/db/models/fields/__init__.py", line 2125, in get_prep_value
+    raise e.__class__(
+TypeError: Field 'id' expected a number but got <shopapp.views.UserOrdersListView object at 0x75af344534f0>.
+2025-03-09 15:37:37,188 [ERROR] django.request: Internal Server Error: /en/shop/orders/user_orders_list/
+Traceback (most recent call last):
+  File "/home/zeus/.local/lib/python3.10/site-packages/django/db/models/fields/__init__.py", line 2123, in get_prep_value
+    return int(value)
+TypeError: int() argument must be a string, a bytes-like object or a real number, not 'UserOrdersListView'
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/home/zeus/.local/lib/python3.10/site-packages/django/core/handlers/exception.py", line 55, in inner
+    response = get_response(request)
+  File "/home/zeus/.local/lib/python3.10/site-packages/django/core/handlers/base.py", line 197, in _get_response
+    response = wrapped_callback(request, *callback_args, **callback_kwargs)
+  File "/home/zeus/.local/lib/python3.10/site-packages/django/views/generic/base.py", line 104, in view
+    return self.dispatch(request, *args, **kwargs)
+  File "/home/zeus/.local/lib/python3.10/site-packages/django/contrib/auth/mixins.py", line 73, in dispatch
+    return super().dispatch(request, *args, **kwargs)
+  File "/home/zeus/.local/lib/python3.10/site-packages/django/views/generic/base.py", line 143, in dispatch
+    return handler(request, *args, **kwargs)
+  File "/home/zeus/.local/lib/python3.10/site-packages/django/views/generic/list.py", line 154, in get
+    self.object_list = self.get_queryset()
+  File "/home/zeus/PycharmProjects/python_django/my_site/shopapp/views.py", line 374, in get_queryset
+    owner: User = get_object_or_404(User, pk=self)
+  File "/home/zeus/.local/lib/python3.10/site-packages/django/shortcuts.py", line 86, in get_object_or_404
+    return queryset.get(*args, **kwargs)
+  File "/home/zeus/.local/lib/python3.10/site-packages/django/db/models/query.py", line 635, in get
+    clone = self._chain() if self.query.combinator else self.filter(*args, **kwargs)
+  File "/home/zeus/.local/lib/python3.10/site-packages/django/db/models/query.py", line 1476, in filter
+    return self._filter_or_exclude(False, args, kwargs)
+  File "/home/zeus/.local/lib/python3.10/site-packages/django/db/models/query.py", line 1494, in _filter_or_exclude
+    clone._filter_or_exclude_inplace(negate, args, kwargs)
+  File "/home/zeus/.local/lib/python3.10/site-packages/django/db/models/query.py", line 1501, in _filter_or_exclude_inplace
+    self._query.add_q(Q(*args, **kwargs))
+  File "/home/zeus/.local/lib/python3.10/site-packages/django/db/models/sql/query.py", line 1609, in add_q
+    clause, _ = self._add_q(q_object, self.used_aliases)
+  File "/home/zeus/.local/lib/python3.10/site-packages/django/db/models/sql/query.py", line 1641, in _add_q
+    child_clause, needed_inner = self.build_filter(
+  File "/home/zeus/.local/lib/python3.10/site-packages/django/db/models/sql/query.py", line 1555, in build_filter
+    condition = self.build_lookup(lookups, col, value)
+  File "/home/zeus/.local/lib/python3.10/site-packages/django/db/models/sql/query.py", line 1385, in build_lookup
+    lookup = lookup_class(lhs, rhs)
+  File "/home/zeus/.local/lib/python3.10/site-packages/django/db/models/lookups.py", line 30, in __init__
+    self.rhs = self.get_prep_lookup()
+  File "/home/zeus/.local/lib/python3.10/site-packages/django/db/models/lookups.py", line 369, in get_prep_lookup
+    return super().get_prep_lookup()
+  File "/home/zeus/.local/lib/python3.10/site-packages/django/db/models/lookups.py", line 88, in get_prep_lookup
+    return self.lhs.output_field.get_prep_value(self.rhs)
+  File "/home/zeus/.local/lib/python3.10/site-packages/django/db/models/fields/__init__.py", line 2125, in get_prep_value
+    raise e.__class__(
+TypeError: Field 'id' expected a number but got <shopapp.views.UserOrdersListView object at 0x75af34958820>.
+2025-03-09 15:37:37,892 [ERROR] django.request: Internal Server Error: /en/shop/orders/user_orders_list/
+Traceback (most recent call last):
+  File "/home/zeus/.local/lib/python3.10/site-packages/django/db/models/fields/__init__.py", line 2123, in get_prep_value
+    return int(value)
+TypeError: int() argument must be a string, a bytes-like object or a real number, not 'UserOrdersListView'
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/home/zeus/.local/lib/python3.10/site-packages/django/core/handlers/exception.py", line 55, in inner
+    response = get_response(request)
+  File "/home/zeus/.local/lib/python3.10/site-packages/django/core/handlers/base.py", line 197, in _get_response
+    response = wrapped_callback(request, *callback_args, **callback_kwargs)
+  File "/home/zeus/.local/lib/python3.10/site-packages/django/views/generic/base.py", line 104, in view
+    return self.dispatch(request, *args, **kwargs)
+  File "/home/zeus/.local/lib/python3.10/site-packages/django/contrib/auth/mixins.py", line 73, in dispatch
+    return super().dispatch(request, *args, **kwargs)
+  File "/home/zeus/.local/lib/python3.10/site-packages/django/views/generic/base.py", line 143, in dispatch
+    return handler(request, *args, **kwargs)
+  File "/home/zeus/.local/lib/python3.10/site-packages/django/views/generic/list.py", line 154, in get
+    self.object_list = self.get_queryset()
+  File "/home/zeus/PycharmProjects/python_django/my_site/shopapp/views.py", line 374, in get_queryset
+    owner: User = get_object_or_404(User, pk=self)
+  File "/home/zeus/.local/lib/python3.10/site-packages/django/shortcuts.py", line 86, in get_object_or_404
+    return queryset.get(*args, **kwargs)
+  File "/home/zeus/.local/lib/python3.10/site-packages/django/db/models/query.py", line 635, in get
+    clone = self._chain() if self.query.combinator else self.filter(*args, **kwargs)
+  File "/home/zeus/.local/lib/python3.10/site-packages/django/db/models/query.py", line 1476, in filter
+    return self._filter_or_exclude(False, args, kwargs)
+  File "/home/zeus/.local/lib/python3.10/site-packages/django/db/models/query.py", line 1494, in _filter_or_exclude
+    clone._filter_or_exclude_inplace(negate, args, kwargs)
+  File "/home/zeus/.local/lib/python3.10/site-packages/django/db/models/query.py", line 1501, in _filter_or_exclude_inplace
+    self._query.add_q(Q(*args, **kwargs))
+  File "/home/zeus/.local/lib/python3.10/site-packages/django/db/models/sql/query.py", line 1609, in add_q
+    clause, _ = self._add_q(q_object, self.used_aliases)
+  File "/home/zeus/.local/lib/python3.10/site-packages/django/db/models/sql/query.py", line 1641, in _add_q
+    child_clause, needed_inner = self.build_filter(
+  File "/home/zeus/.local/lib/python3.10/site-packages/django/db/models/sql/query.py", line 1555, in build_filter
+    condition = self.build_lookup(lookups, col, value)
+  File "/home/zeus/.local/lib/python3.10/site-packages/django/db/models/sql/query.py", line 1385, in build_lookup
+    lookup = lookup_class(lhs, rhs)
+  File "/home/zeus/.local/lib/python3.10/site-packages/django/db/models/lookups.py", line 30, in __init__
+    self.rhs = self.get_prep_lookup()
+  File "/home/zeus/.local/lib/python3.10/site-packages/django/db/models/lookups.py", line 369, in get_prep_lookup
+    return super().get_prep_lookup()
+  File "/home/zeus/.local/lib/python3.10/site-packages/django/db/models/lookups.py", line 88, in get_prep_lookup
+    return self.lhs.output_field.get_prep_value(self.rhs)
+  File "/home/zeus/.local/lib/python3.10/site-packages/django/db/models/fields/__init__.py", line 2125, in get_prep_value
+    raise e.__class__(
+TypeError: Field 'id' expected a number but got <shopapp.views.UserOrdersListView object at 0x75af349859c0>.
+2025-03-09 15:37:55,182 [ERROR] django.request: Internal Server Error: /en/shop/orders/user_orders_list/
+Traceback (most recent call last):
+  File "/home/zeus/.local/lib/python3.10/site-packages/django/db/models/fields/__init__.py", line 2123, in get_prep_value
+    return int(value)
+TypeError: int() argument must be a string, a bytes-like object or a real number, not 'UserOrdersListView'
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/home/zeus/.local/lib/python3.10/site-packages/django/core/handlers/exception.py", line 55, in inner
+    response = get_response(request)
+  File "/home/zeus/.local/lib/python3.10/site-packages/django/core/handlers/base.py", line 197, in _get_response
+    response = wrapped_callback(request, *callback_args, **callback_kwargs)
+  File "/home/zeus/.local/lib/python3.10/site-packages/django/views/generic/base.py", line 104, in view
+    return self.dispatch(request, *args, **kwargs)
+  File "/home/zeus/.local/lib/python3.10/site-packages/django/contrib/auth/mixins.py", line 73, in dispatch
+    return super().dispatch(request, *args, **kwargs)
+  File "/home/zeus/.local/lib/python3.10/site-packages/django/views/generic/base.py", line 143, in dispatch
+    return handler(request, *args, **kwargs)
+  File "/home/zeus/.local/lib/python3.10/site-packages/django/views/generic/list.py", line 154, in get
+    self.object_list = self.get_queryset()
+  File "/home/zeus/PycharmProjects/python_django/my_site/shopapp/views.py", line 374, in get_queryset
+    owner: User = get_object_or_404(User, pk=self)
+  File "/home/zeus/.local/lib/python3.10/site-packages/django/shortcuts.py", line 86, in get_object_or_404
+    return queryset.get(*args, **kwargs)
+  File "/home/zeus/.local/lib/python3.10/site-packages/django/db/models/query.py", line 635, in get
+    clone = self._chain() if self.query.combinator else self.filter(*args, **kwargs)
+  File "/home/zeus/.local/lib/python3.10/site-packages/django/db/models/query.py", line 1476, in filter
+    return self._filter_or_exclude(False, args, kwargs)
+  File "/home/zeus/.local/lib/python3.10/site-packages/django/db/models/query.py", line 1494, in _filter_or_exclude
+    clone._filter_or_exclude_inplace(negate, args, kwargs)
+  File "/home/zeus/.local/lib/python3.10/site-packages/django/db/models/query.py", line 1501, in _filter_or_exclude_inplace
+    self._query.add_q(Q(*args, **kwargs))
+  File "/home/zeus/.local/lib/python3.10/site-packages/django/db/models/sql/query.py", line 1609, in add_q
+    clause, _ = self._add_q(q_object, self.used_aliases)
+  File "/home/zeus/.local/lib/python3.10/site-packages/django/db/models/sql/query.py", line 1641, in _add_q
+    child_clause, needed_inner = self.build_filter(
+  File "/home/zeus/.local/lib/python3.10/site-packages/django/db/models/sql/query.py", line 1555, in build_filter
+    condition = self.build_lookup(lookups, col, value)
+  File "/home/zeus/.local/lib/python3.10/site-packages/django/db/models/sql/query.py", line 1385, in build_lookup
+    lookup = lookup_class(lhs, rhs)
+  File "/home/zeus/.local/lib/python3.10/site-packages/django/db/models/lookups.py", line 30, in __init__
+    self.rhs = self.get_prep_lookup()
+  File "/home/zeus/.local/lib/python3.10/site-packages/django/db/models/lookups.py", line 369, in get_prep_lookup
+    return super().get_prep_lookup()
+  File "/home/zeus/.local/lib/python3.10/site-packages/django/db/models/lookups.py", line 88, in get_prep_lookup
+    return self.lhs.output_field.get_prep_value(self.rhs)
+  File "/home/zeus/.local/lib/python3.10/site-packages/django/db/models/fields/__init__.py", line 2125, in get_prep_value
+    raise e.__class__(
+TypeError: Field 'id' expected a number but got <shopapp.views.UserOrdersListView object at 0x75af34450280>.
+2025-03-09 15:37:55,829 [ERROR] django.request: Internal Server Error: /en/shop/orders/user_orders_list/
+Traceback (most recent call last):
+  File "/home/zeus/.local/lib/python3.10/site-packages/django/db/models/fields/__init__.py", line 2123, in get_prep_value
+    return int(value)
+TypeError: int() argument must be a string, a bytes-like object or a real number, not 'UserOrdersListView'
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/home/zeus/.local/lib/python3.10/site-packages/django/core/handlers/exception.py", line 55, in inner
+    response = get_response(request)
+  File "/home/zeus/.local/lib/python3.10/site-packages/django/core/handlers/base.py", line 197, in _get_response
+    response = wrapped_callback(request, *callback_args, **callback_kwargs)
+  File "/home/zeus/.local/lib/python3.10/site-packages/django/views/generic/base.py", line 104, in view
+    return self.dispatch(request, *args, **kwargs)
+  File "/home/zeus/.local/lib/python3.10/site-packages/django/contrib/auth/mixins.py", line 73, in dispatch
+    return super().dispatch(request, *args, **kwargs)
+  File "/home/zeus/.local/lib/python3.10/site-packages/django/views/generic/base.py", line 143, in dispatch
+    return handler(request, *args, **kwargs)
+  File "/home/zeus/.local/lib/python3.10/site-packages/django/views/generic/list.py", line 154, in get
+    self.object_list = self.get_queryset()
+  File "/home/zeus/PycharmProjects/python_django/my_site/shopapp/views.py", line 374, in get_queryset
+    owner: User = get_object_or_404(User, pk=self)
+  File "/home/zeus/.local/lib/python3.10/site-packages/django/shortcuts.py", line 86, in get_object_or_404
+    return queryset.get(*args, **kwargs)
+  File "/home/zeus/.local/lib/python3.10/site-packages/django/db/models/query.py", line 635, in get
+    clone = self._chain() if self.query.combinator else self.filter(*args, **kwargs)
+  File "/home/zeus/.local/lib/python3.10/site-packages/django/db/models/query.py", line 1476, in filter
+    return self._filter_or_exclude(False, args, kwargs)
+  File "/home/zeus/.local/lib/python3.10/site-packages/django/db/models/query.py", line 1494, in _filter_or_exclude
+    clone._filter_or_exclude_inplace(negate, args, kwargs)
+  File "/home/zeus/.local/lib/python3.10/site-packages/django/db/models/query.py", line 1501, in _filter_or_exclude_inplace
+    self._query.add_q(Q(*args, **kwargs))
+  File "/home/zeus/.local/lib/python3.10/site-packages/django/db/models/sql/query.py", line 1609, in add_q
+    clause, _ = self._add_q(q_object, self.used_aliases)
+  File "/home/zeus/.local/lib/python3.10/site-packages/django/db/models/sql/query.py", line 1641, in _add_q
+    child_clause, needed_inner = self.build_filter(
+  File "/home/zeus/.local/lib/python3.10/site-packages/django/db/models/sql/query.py", line 1555, in build_filter
+    condition = self.build_lookup(lookups, col, value)
+  File "/home/zeus/.local/lib/python3.10/site-packages/django/db/models/sql/query.py", line 1385, in build_lookup
+    lookup = lookup_class(lhs, rhs)
+  File "/home/zeus/.local/lib/python3.10/site-packages/django/db/models/lookups.py", line 30, in __init__
+    self.rhs = self.get_prep_lookup()
+  File "/home/zeus/.local/lib/python3.10/site-packages/django/db/models/lookups.py", line 369, in get_prep_lookup
+    return super().get_prep_lookup()
+  File "/home/zeus/.local/lib/python3.10/site-packages/django/db/models/lookups.py", line 88, in get_prep_lookup
+    return self.lhs.output_field.get_prep_value(self.rhs)
+  File "/home/zeus/.local/lib/python3.10/site-packages/django/db/models/fields/__init__.py", line 2125, in get_prep_value
+    raise e.__class__(
+TypeError: Field 'id' expected a number but got <shopapp.views.UserOrdersListView object at 0x75af33fce0b0>.
+2025-03-09 15:37:56,399 [ERROR] django.request: Internal Server Error: /en/shop/orders/user_orders_list/
+Traceback (most recent call last):
+  File "/home/zeus/.local/lib/python3.10/site-packages/django/db/models/fields/__init__.py", line 2123, in get_prep_value
+    return int(value)
+TypeError: int() argument must be a string, a bytes-like object or a real number, not 'UserOrdersListView'
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/home/zeus/.local/lib/python3.10/site-packages/django/core/handlers/exception.py", line 55, in inner
+    response = get_response(request)
+  File "/home/zeus/.local/lib/python3.10/site-packages/django/core/handlers/base.py", line 197, in _get_response
+    response = wrapped_callback(request, *callback_args, **callback_kwargs)
+  File "/home/zeus/.local/lib/python3.10/site-packages/django/views/generic/base.py", line 104, in view
+    return self.dispatch(request, *args, **kwargs)
+  File "/home/zeus/.local/lib/python3.10/site-packages/django/contrib/auth/mixins.py", line 73, in dispatch
+    return super().dispatch(request, *args, **kwargs)
+  File "/home/zeus/.local/lib/python3.10/site-packages/django/views/generic/base.py", line 143, in dispatch
+    return handler(request, *args, **kwargs)
+  File "/home/zeus/.local/lib/python3.10/site-packages/django/views/generic/list.py", line 154, in get
+    self.object_list = self.get_queryset()
+  File "/home/zeus/PycharmProjects/python_django/my_site/shopapp/views.py", line 374, in get_queryset
+    owner: User = get_object_or_404(User, pk=self)
+  File "/home/zeus/.local/lib/python3.10/site-packages/django/shortcuts.py", line 86, in get_object_or_404
+    return queryset.get(*args, **kwargs)
+  File "/home/zeus/.local/lib/python3.10/site-packages/django/db/models/query.py", line 635, in get
+    clone = self._chain() if self.query.combinator else self.filter(*args, **kwargs)
+  File "/home/zeus/.local/lib/python3.10/site-packages/django/db/models/query.py", line 1476, in filter
+    return self._filter_or_exclude(False, args, kwargs)
+  File "/home/zeus/.local/lib/python3.10/site-packages/django/db/models/query.py", line 1494, in _filter_or_exclude
+    clone._filter_or_exclude_inplace(negate, args, kwargs)
+  File "/home/zeus/.local/lib/python3.10/site-packages/django/db/models/query.py", line 1501, in _filter_or_exclude_inplace
+    self._query.add_q(Q(*args, **kwargs))
+  File "/home/zeus/.local/lib/python3.10/site-packages/django/db/models/sql/query.py", line 1609, in add_q
+    clause, _ = self._add_q(q_object, self.used_aliases)
+  File "/home/zeus/.local/lib/python3.10/site-packages/django/db/models/sql/query.py", line 1641, in _add_q
+    child_clause, needed_inner = self.build_filter(
+  File "/home/zeus/.local/lib/python3.10/site-packages/django/db/models/sql/query.py", line 1555, in build_filter
+    condition = self.build_lookup(lookups, col, value)
+  File "/home/zeus/.local/lib/python3.10/site-packages/django/db/models/sql/query.py", line 1385, in build_lookup
+    lookup = lookup_class(lhs, rhs)
+  File "/home/zeus/.local/lib/python3.10/site-packages/django/db/models/lookups.py", line 30, in __init__
+    self.rhs = self.get_prep_lookup()
+  File "/home/zeus/.local/lib/python3.10/site-packages/django/db/models/lookups.py", line 369, in get_prep_lookup
+    return super().get_prep_lookup()
+  File "/home/zeus/.local/lib/python3.10/site-packages/django/db/models/lookups.py", line 88, in get_prep_lookup
+    return self.lhs.output_field.get_prep_value(self.rhs)
+  File "/home/zeus/.local/lib/python3.10/site-packages/django/db/models/fields/__init__.py", line 2125, in get_prep_value
+    raise e.__class__(
+TypeError: Field 'id' expected a number but got <shopapp.views.UserOrdersListView object at 0x75af33fe63b0>.
+2025-03-09 15:37:56,999 [ERROR] django.request: Internal Server Error: /en/shop/orders/user_orders_list/
+Traceback (most recent call last):
+  File "/home/zeus/.local/lib/python3.10/site-packages/django/db/models/fields/__init__.py", line 2123, in get_prep_value
+    return int(value)
+TypeError: int() argument must be a string, a bytes-like object or a real number, not 'UserOrdersListView'
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/home/zeus/.local/lib/python3.10/site-packages/django/core/handlers/exception.py", line 55, in inner
+    response = get_response(request)
+  File "/home/zeus/.local/lib/python3.10/site-packages/django/core/handlers/base.py", line 197, in _get_response
+    response = wrapped_callback(request, *callback_args, **callback_kwargs)
+  File "/home/zeus/.local/lib/python3.10/site-packages/django/views/generic/base.py", line 104, in view
+    return self.dispatch(request, *args, **kwargs)
+  File "/home/zeus/.local/lib/python3.10/site-packages/django/contrib/auth/mixins.py", line 73, in dispatch
+    return super().dispatch(request, *args, **kwargs)
+  File "/home/zeus/.local/lib/python3.10/site-packages/django/views/generic/base.py", line 143, in dispatch
+    return handler(request, *args, **kwargs)
+  File "/home/zeus/.local/lib/python3.10/site-packages/django/views/generic/list.py", line 154, in get
+    self.object_list = self.get_queryset()
+  File "/home/zeus/PycharmProjects/python_django/my_site/shopapp/views.py", line 374, in get_queryset
+    owner: User = get_object_or_404(User, pk=self)
+  File "/home/zeus/.local/lib/python3.10/site-packages/django/shortcuts.py", line 86, in get_object_or_404
+    return queryset.get(*args, **kwargs)
+  File "/home/zeus/.local/lib/python3.10/site-packages/django/db/models/query.py", line 635, in get
+    clone = self._chain() if self.query.combinator else self.filter(*args, **kwargs)
+  File "/home/zeus/.local/lib/python3.10/site-packages/django/db/models/query.py", line 1476, in filter
+    return self._filter_or_exclude(False, args, kwargs)
+  File "/home/zeus/.local/lib/python3.10/site-packages/django/db/models/query.py", line 1494, in _filter_or_exclude
+    clone._filter_or_exclude_inplace(negate, args, kwargs)
+  File "/home/zeus/.local/lib/python3.10/site-packages/django/db/models/query.py", line 1501, in _filter_or_exclude_inplace
+    self._query.add_q(Q(*args, **kwargs))
+  File "/home/zeus/.local/lib/python3.10/site-packages/django/db/models/sql/query.py", line 1609, in add_q
+    clause, _ = self._add_q(q_object, self.used_aliases)
+  File "/home/zeus/.local/lib/python3.10/site-packages/django/db/models/sql/query.py", line 1641, in _add_q
+    child_clause, needed_inner = self.build_filter(
+  File "/home/zeus/.local/lib/python3.10/site-packages/django/db/models/sql/query.py", line 1555, in build_filter
+    condition = self.build_lookup(lookups, col, value)
+  File "/home/zeus/.local/lib/python3.10/site-packages/django/db/models/sql/query.py", line 1385, in build_lookup
+    lookup = lookup_class(lhs, rhs)
+  File "/home/zeus/.local/lib/python3.10/site-packages/django/db/models/lookups.py", line 30, in __init__
+    self.rhs = self.get_prep_lookup()
+  File "/home/zeus/.local/lib/python3.10/site-packages/django/db/models/lookups.py", line 369, in get_prep_lookup
+    return super().get_prep_lookup()
+  File "/home/zeus/.local/lib/python3.10/site-packages/django/db/models/lookups.py", line 88, in get_prep_lookup
+    return self.lhs.output_field.get_prep_value(self.rhs)
+  File "/home/zeus/.local/lib/python3.10/site-packages/django/db/models/fields/__init__.py", line 2125, in get_prep_value
+    raise e.__class__(
+TypeError: Field 'id' expected a number but got <shopapp.views.UserOrdersListView object at 0x75af33e8a530>.
+2025-03-09 15:38:10,262 [INFO] django.utils.autoreload: /home/zeus/PycharmProjects/python_django/my_site/shopapp/views.py changed, reloading.
+2025-03-09 15:38:10,588 [INFO] django.utils.autoreload: Watching for file changes with StatReloader
+2025-03-09 15:42:50,490 [INFO] django.utils.autoreload: /home/zeus/PycharmProjects/python_django/my_site/shopapp/views.py changed, reloading.
+2025-03-09 15:42:50,813 [INFO] django.utils.autoreload: Watching for file changes with StatReloader
+2025-03-09 15:43:20,456 [INFO] django.utils.autoreload: /home/zeus/PycharmProjects/python_django/my_site/shopapp/views.py changed, reloading.
+2025-03-09 15:43:20,791 [INFO] django.utils.autoreload: Watching for file changes with StatReloader
+2025-03-09 15:43:44,383 [INFO] django.utils.autoreload: /home/zeus/PycharmProjects/python_django/my_site/shopapp/views.py changed, reloading.
+2025-03-09 15:43:44,687 [INFO] django.utils.autoreload: Watching for file changes with StatReloader
+2025-03-09 15:44:06,810 [WARNING] django.request: Not Found: /favicon.ico
+2025-03-09 15:44:22,177 [WARNING] django.request: Not Found: /favicon.ico
+2025-03-09 15:48:15,463 [INFO] django.utils.autoreload: /home/zeus/PycharmProjects/python_django/my_site/shopapp/views.py changed, reloading.
+2025-03-09 15:48:15,877 [INFO] django.utils.autoreload: Watching for file changes with StatReloader
+2025-03-09 15:48:16,222 [ERROR] django.request: Internal Server Error: /en/shop/orders/user_orders_list/
+Traceback (most recent call last):
+  File "/home/zeus/.local/lib/python3.10/site-packages/django/core/handlers/exception.py", line 55, in inner
+    response = get_response(request)
+  File "/home/zeus/.local/lib/python3.10/site-packages/django/core/handlers/base.py", line 197, in _get_response
+    response = wrapped_callback(request, *callback_args, **callback_kwargs)
+  File "/home/zeus/.local/lib/python3.10/site-packages/django/views/generic/base.py", line 104, in view
+    return self.dispatch(request, *args, **kwargs)
+  File "/home/zeus/.local/lib/python3.10/site-packages/django/contrib/auth/mixins.py", line 73, in dispatch
+    return super().dispatch(request, *args, **kwargs)
+  File "/home/zeus/.local/lib/python3.10/site-packages/django/views/generic/base.py", line 143, in dispatch
+    return handler(request, *args, **kwargs)
+  File "/home/zeus/.local/lib/python3.10/site-packages/django/views/generic/list.py", line 154, in get
+    self.object_list = self.get_queryset()
+  File "/home/zeus/PycharmProjects/python_django/my_site/shopapp/views.py", line 374, in get_queryset
+    owner: User = get_object_or_404(User, pk=self.kwargs["user_id"])
+KeyError: 'user_id'
+2025-03-09 15:48:17,170 [ERROR] django.request: Internal Server Error: /en/shop/orders/user_orders_list/
+Traceback (most recent call last):
+  File "/home/zeus/.local/lib/python3.10/site-packages/django/core/handlers/exception.py", line 55, in inner
+    response = get_response(request)
+  File "/home/zeus/.local/lib/python3.10/site-packages/django/core/handlers/base.py", line 197, in _get_response
+    response = wrapped_callback(request, *callback_args, **callback_kwargs)
+  File "/home/zeus/.local/lib/python3.10/site-packages/django/views/generic/base.py", line 104, in view
+    return self.dispatch(request, *args, **kwargs)
+  File "/home/zeus/.local/lib/python3.10/site-packages/django/contrib/auth/mixins.py", line 73, in dispatch
+    return super().dispatch(request, *args, **kwargs)
+  File "/home/zeus/.local/lib/python3.10/site-packages/django/views/generic/base.py", line 143, in dispatch
+    return handler(request, *args, **kwargs)
+  File "/home/zeus/.local/lib/python3.10/site-packages/django/views/generic/list.py", line 154, in get
+    self.object_list = self.get_queryset()
+  File "/home/zeus/PycharmProjects/python_django/my_site/shopapp/views.py", line 374, in get_queryset
+    owner: User = get_object_or_404(User, pk=self.kwargs["user_id"])
+KeyError: 'user_id'
+2025-03-09 15:48:17,729 [ERROR] django.request: Internal Server Error: /en/shop/orders/user_orders_list/
+Traceback (most recent call last):
+  File "/home/zeus/.local/lib/python3.10/site-packages/django/core/handlers/exception.py", line 55, in inner
+    response = get_response(request)
+  File "/home/zeus/.local/lib/python3.10/site-packages/django/core/handlers/base.py", line 197, in _get_response
+    response = wrapped_callback(request, *callback_args, **callback_kwargs)
+  File "/home/zeus/.local/lib/python3.10/site-packages/django/views/generic/base.py", line 104, in view
+    return self.dispatch(request, *args, **kwargs)
+  File "/home/zeus/.local/lib/python3.10/site-packages/django/contrib/auth/mixins.py", line 73, in dispatch
+    return super().dispatch(request, *args, **kwargs)
+  File "/home/zeus/.local/lib/python3.10/site-packages/django/views/generic/base.py", line 143, in dispatch
+    return handler(request, *args, **kwargs)
+  File "/home/zeus/.local/lib/python3.10/site-packages/django/views/generic/list.py", line 154, in get
+    self.object_list = self.get_queryset()
+  File "/home/zeus/PycharmProjects/python_django/my_site/shopapp/views.py", line 374, in get_queryset
+    owner: User = get_object_or_404(User, pk=self.kwargs["user_id"])
+KeyError: 'user_id'

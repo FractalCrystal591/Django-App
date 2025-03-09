@@ -8,6 +8,9 @@ from django.views import View
 from django.http import HttpResponse, HttpRequest, JsonResponse
 from django.urls import reverse_lazy
 from django.utils.translation import gettext_lazy as _, ngettext
+from django.views.decorators.cache import cache_page
+
+from random import random
 
 from .models import Profile
 from .forms import UserForm
@@ -120,10 +123,11 @@ def set_cookie_view(request: HttpRequest) -> HttpResponse:
     return response
 
 
+@cache_page(60 * 2)
 def get_cookie_view(request: HttpRequest) -> HttpResponse:
     value = request.COOKIES.get("fizz", "default value")
 
-    return HttpResponse(f"Cookie value: {value!r}")
+    return HttpResponse(f"Cookie value: {value!r} + {random()}")
 
 
 def set_session_view(request: HttpRequest) -> HttpResponse:

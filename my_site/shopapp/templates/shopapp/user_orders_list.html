@@ -1,0 +1,38 @@
+{% extends 'shopapp/base.html' %}
+{% load cache %}
+
+{% block title %}
+    {{ user.username }}'s orders list
+{% endblock %}
+
+{% block body %}
+
+    {% if object_list %}
+
+        {% cache 10 user.username %}
+
+            <div>User: {{ user.username }}</div>
+
+
+            {% for object in object_list %}
+            <br>
+            <div>ID: {{ object.pk }}</div>
+            <div>Delivery address: {{ object.delivery_address }}</div>
+            <div>Promocode: {{ object.promocode }}</div>
+            <div>Created at: {{ object.created_at }}</div>
+            Products in order:
+                    <ul>
+                        {% for product in object.products.all %}
+
+                        <li>{{ product.name }} for {{ product.price }}$</li>
+
+                        {% endfor%}
+                    </ul>
+
+            {% endfor %}
+
+        {% endcache %}
+
+    {% endif %}
+
+{% endblock %}
