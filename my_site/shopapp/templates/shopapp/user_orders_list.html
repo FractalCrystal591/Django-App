@@ -2,36 +2,38 @@
 {% load cache %}
 
 {% block title %}
-    {{ user.username }}'s orders list
+    User orders list
 {% endblock %}
 
 {% block body %}
 
     {% if object_list %}
 
-        {% cache 10 user.username %}
-
-            <div>User: {{ user.username }}</div>
-
+            <h1>User - {{ object_list.user }}, has ordered:</h1>
 
             {% for object in object_list %}
+                {% cache 10 user.username %}
             <br>
-            <div>ID: {{ object.pk }}</div>
-            <div>Delivery address: {{ object.delivery_address }}</div>
-            <div>Promocode: {{ object.promocode }}</div>
-            <div>Created at: {{ object.created_at }}</div>
-            Products in order:
-                    <ul>
-                        {% for product in object.products.all %}
 
-                        <li>{{ product.name }} for {{ product.price }}$</li>
+                    <div>ID: {{ object.pk }}</div>
+                    <div>Delivery address: {{ object.delivery_address }}</div>
+                    <div>Promocode: {{ object.promocode }}</div>
+                    <div>Created at: {{ object.created_at }}</div>
+                    Products in order:
+                            <ul>
+                                {% for product in object.products.all %}
 
-                        {% endfor%}
-                    </ul>
+                                <li>{{ product.name }} for {{ product.price }}$</li>
+
+                                {% endfor%}
+                            </ul>
+
+
+                {% endcache %}
 
             {% endfor %}
 
-        {% endcache %}
+
 
     {% endif %}
 

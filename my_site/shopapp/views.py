@@ -371,7 +371,7 @@ class UserOrdersListView(LoginRequiredMixin, ListView):
     template_name = "shopapp/user_orders_list.html"
 
     def get_queryset(self):
-        owner: User = get_object_or_404(User, pk=self.kwargs["user_id"])
+        owner: User = get_object_or_404(User, pk=self.kwargs["pk"])
         queryset = super().get_queryset()
 
         self.owner = owner
@@ -381,7 +381,7 @@ class UserOrdersListView(LoginRequiredMixin, ListView):
             .select_related("user")
             .prefetch_related("products")
             .order_by("pk")
-            .filter(user=self.owner)
+            .filter(user_id=owner.pk)
             .all()
         )
 
@@ -392,3 +392,25 @@ class UserOrdersListView(LoginRequiredMixin, ListView):
         context.update(owner=self.owner)
 
         return context
+
+
+class UserOrdersDataExportView(View):
+    def get(self, request: HttpRequest) -> JsonResponse:
+
+        current_user = User.objects.filter(pk=self.kwargs["pk"])
+
+        orders = Order.objects.order_by("pk")
+
+        orders_data = [
+            {
+                "pk": order.pk,
+                "delivery_address": order.delivery_address,
+                "promocode": order.promocode,
+                "created_at": order.created_at,
+                "products": order.products,
+                "receipt": order.receipt,
+            }
+            for order in orders
+        ]
+
+        return JsonResponse({"orderss": orders_data})
