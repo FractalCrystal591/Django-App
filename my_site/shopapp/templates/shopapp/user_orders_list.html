@@ -9,15 +9,13 @@
 
     {% if object_list %}
 
-            <h1>User - {{ object_list.user }}, has ordered:</h1>
+            <h1>User - {{ owner.username }}, has ordered:</h1>
 
             {% for object in object_list %}
                 {% cache 10 user.username %}
             <br>
 
-                    <div>ID: {{ object.pk }}</div>
-                    <div>Delivery address: {{ object.delivery_address }}</div>
-                    <div>Promocode: {{ object.promocode }}</div>
+                    <div>Order ID: {{ object.pk }}</div>
                     <div>Created at: {{ object.created_at }}</div>
                     Products in order:
                             <ul>

@@ -4762,3 +4762,31 @@ Traceback (most recent call last):
   File "/home/zeus/.local/lib/python3.10/site-packages/django/views/generic/base.py", line 143, in dispatch
     return handler(request, *args, **kwargs)
 TypeError: UserOrdersDataExportView.get() got an unexpected keyword argument 'pk'
+2025-03-12 03:20:05,449 [INFO] django.utils.autoreload: Watching for file changes with StatReloader
+2025-03-12 03:20:16,332 [WARNING] django.request: Not Found: /
+2025-03-12 03:20:24,009 [WARNING] django.request: Not Found: /en/shop/orders/user_orders_list/
+2025-03-12 03:20:40,372 [ERROR] django.request: Internal Server Error: /en/shop/orders/1/user_orders_list/
+Traceback (most recent call last):
+  File "/home/zeus/.local/lib/python3.10/site-packages/django/core/handlers/exception.py", line 55, in inner
+    response = get_response(request)
+  File "/home/zeus/.local/lib/python3.10/site-packages/django/core/handlers/base.py", line 197, in _get_response
+    response = wrapped_callback(request, *callback_args, **callback_kwargs)
+  File "/home/zeus/.local/lib/python3.10/site-packages/django/views/generic/base.py", line 104, in view
+    return self.dispatch(request, *args, **kwargs)
+  File "/home/zeus/.local/lib/python3.10/site-packages/django/contrib/auth/mixins.py", line 73, in dispatch
+    return super().dispatch(request, *args, **kwargs)
+  File "/home/zeus/.local/lib/python3.10/site-packages/django/views/generic/base.py", line 143, in dispatch
+    return handler(request, *args, **kwargs)
+  File "/home/zeus/.local/lib/python3.10/site-packages/django/views/generic/list.py", line 174, in get
+    context = self.get_context_data()
+  File "/home/zeus/PycharmProjects/python_django/my_site/shopapp/views.py", line 379, in get_context_data
+    context.update(owner=self.owner)
+AttributeError: 'UserOrdersListView' object has no attribute 'owner'
+2025-03-12 03:20:57,821 [INFO] django.utils.autoreload: /home/zeus/PycharmProjects/python_django/my_site/shopapp/views.py changed, reloading.
+2025-03-12 03:20:58,459 [INFO] django.utils.autoreload: Watching for file changes with StatReloader
+2025-03-12 03:23:08,300 [INFO] django.utils.autoreload: /home/zeus/PycharmProjects/python_django/my_site/shopapp/views.py changed, reloading.
+2025-03-12 03:23:08,672 [INFO] django.utils.autoreload: Watching for file changes with StatReloader
+2025-03-12 03:34:09,318 [INFO] django.utils.autoreload: /home/zeus/PycharmProjects/python_django/my_site/shopapp/views.py changed, reloading.
+2025-03-12 03:34:09,855 [INFO] django.utils.autoreload: Watching for file changes with StatReloader
+2025-03-12 03:34:14,839 [WARNING] django.request: Not Found: /en/shop/orders/2/user_orders_list/
+2025-03-12 03:34:45,173 [WARNING] django.request: Not Found: /favicon.ico

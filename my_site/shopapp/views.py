@@ -14,6 +14,7 @@ from django.contrib.auth.models import Group, User
 from django.contrib.syndication.views import Feed
 from django.urls import reverse_lazy
 from django.core.cache import cache
+from django.core.serializers import serialize
 from django.utils.decorators import method_decorator
 from django.http import HttpResponse, HttpRequest, HttpResponseRedirect, JsonResponse
 from django.shortcuts import render, redirect, reverse, get_object_or_404
@@ -367,50 +368,32 @@ class ProductDataExportView(View):
 
 class UserOrdersListView(LoginRequiredMixin, ListView):
     model = Order
-    owner = None
     template_name = "shopapp/user_orders_list.html"
 
     def get_queryset(self):
-        owner: User = get_object_or_404(User, pk=self.kwargs["pk"])
-        queryset = super().get_queryset()
+        self.owner = get_object_or_404(User, pk=self.kwargs["pk"])
 
-        self.owner = owner
-
-        queryset = (
-            queryset
-            .select_related("user")
-            .prefetch_related("products")
-            .order_by("pk")
-            .filter(user_id=owner.pk)
-            .all()
-        )
-
-        return queryset
+        return Order.objects.filter(user=self.owner)
 
     def get_context_data(self, *args, **kwargs):
         context = super().get_context_data(*args, **kwargs)
-        context.update(owner=self.owner)
+        context["owner"] = self.owner
 
         return context
 
 
-class UserOrdersDataExportView(View):
-    def get(self, request: HttpRequest) -> JsonResponse:
+def user_orders_data_export_view(request, pk):
+    user = get_object_or_404(User, pk=pk)
 
-        current_user = User.objects.filter(pk=self.kwargs["pk"])
+    cache_key = f"user_orders_{pk}"
+    cached_data = cache.get(cache_key)
 
-        orders = Order.objects.order_by("pk")
+    if cached_data:
+        return JsonResponse(cached_data, safe=False)
 
-        orders_data = [
-            {
-                "pk": order.pk,
-                "delivery_address": order.delivery_address,
-                "promocode": order.promocode,
-                "created_at": order.created_at,
-                "products": order.products,
-                "receipt": order.receipt,
-            }
-            for order in orders
-        ]
+    order = Order.objects.filter(user=user).order_by("pk")
+    orders_data = serialize("json", order)
 
-        return JsonResponse({"orderss": orders_data})
+    cache.set(cache_key, orders_data, timeout=10)
+
+    return JsonResponse(orders_data, safe=False)
