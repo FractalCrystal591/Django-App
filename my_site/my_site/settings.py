@@ -9,6 +9,7 @@ https://docs.djangoproject.com/en/5.1/topics/settings/
 For the full list of settings and their values, see
 https://docs.djangoproject.com/en/5.1/ref/settings/
 """
+import os.path
 from os import getenv
 import logging.config
 
@@ -57,7 +58,7 @@ DEBUG = getenv("DJANGO_DEBUG", "0") == "1"
 ALLOWED_HOSTS = [
     "127.0.0.1",
     "0.0.0.0",
-] + getenv["DJANGO_ALLOWED_HOSTS", ""].split(",")
+] + getenv("DJANGO_ALLOWED_HOSTS", "").split(",")
 
 INTERNAL_IPS = [
     "127.0.0.1",
@@ -203,7 +204,13 @@ LOCALE_PATHS = [
 # Static files (CSS, JavaScript, Images)
 # https://docs.djangoproject.com/en/5.1/howto/static-files/
 
-STATIC_URL = "static/"
+STATIC_ROOT = os.path.join(BASE_DIR, "staticfiles")
+
+STATICFILES_DIRS = [
+    os.path.join(BASE_DIR, "static")
+]
+
+STATIC_URL = "/static/"
 
 MEDIA_URL = "/media/"
 MEDIA_ROOT = BASE_DIR / "uploads"
@@ -265,7 +272,7 @@ SPECTACULAR_SETTINGS = {
     "SERVE_INCLUDE_SCHEMA": False,
 }
 
-LOGLEVEL = getenv("DJANGO_LOGLEVEL", "upper").upper()
+LOGLEVEL = getenv("DJANGO_LOGLEVEL", "info").upper()
 
 logging.config.dictConfig({
     "version": 1,
@@ -282,7 +289,7 @@ logging.config.dictConfig({
         }
     },
     "loggers": {
-        "": {
+        "root": {
             "level": LOGLEVEL,
             "handlers": ["console",],
         },
