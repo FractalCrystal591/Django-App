@@ -4790,3 +4790,19 @@ AttributeError: 'UserOrdersListView' object has no attribute 'owner'
 2025-03-12 03:34:09,855 [INFO] django.utils.autoreload: Watching for file changes with StatReloader
 2025-03-12 03:34:14,839 [WARNING] django.request: Not Found: /en/shop/orders/2/user_orders_list/
 2025-03-12 03:34:45,173 [WARNING] django.request: Not Found: /favicon.ico
+2025-04-07 17:03:54,689 [INFO] django.utils.autoreload: Watching for file changes with StatReloader
+2025-04-07 17:04:46,050 [INFO] django.utils.autoreload: Watching for file changes with StatReloader
+2025-04-07 17:05:35,271 [INFO] django.utils.autoreload: /home/zeus/PycharmProjects/python_django/my_site/my_site/settings.py changed, reloading.
+2025-04-07 17:05:35,679 [INFO] django.utils.autoreload: Watching for file changes with StatReloader
+2025-04-07 17:07:48,497 [INFO] django.utils.autoreload: Watching for file changes with StatReloader
+2025-04-07 17:08:23,940 [INFO] django.utils.autoreload: Watching for file changes with StatReloader
+2025-04-08 17:17:36,666 [INFO] django.utils.autoreload: Watching for file changes with StatReloader
+2025-04-09 17:11:08,100 [INFO] django.utils.autoreload: Watching for file changes with StatReloader
+2025-04-09 17:18:23,498 [INFO] django.utils.autoreload: Watching for file changes with StatReloader
+2025-04-09 17:24:09,392 [INFO] django.utils.autoreload: Watching for file changes with StatReloader
+2025-04-09 17:30:37,138 [INFO] django.utils.autoreload: Watching for file changes with StatReloader
+2025-04-09 17:31:06,091 [INFO] django.utils.autoreload: Watching for file changes with StatReloader
+2025-04-09 17:31:34,330 [INFO] django.utils.autoreload: Watching for file changes with StatReloader
+                                                                                                    2025-04-10 15:04:35,385 [INFO] django.utils.autoreload: Watching for file changes with StatReloader
+2025-04-10 15:05:20,183 [INFO] django.utils.autoreload: Watching for file changes with StatReloader
+2025-04-10 15:11:37,115 [INFO] django.utils.autoreload: Watching for file changes with StatReloader
